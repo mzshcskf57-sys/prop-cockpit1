@@ -1,10 +1,10 @@
 # Demo-Konten
 
-Stand 08.12. 19:53 Uhr, letzte Kerze bis 08.12. 19:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 08.12. 21:00 Uhr, letzte Kerze bis 08.12. 20:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
-| Vollgas (Hauptkonto) | A15, C, G, E, B | 0 | 0 | 1 | 4.996 $ | ETH Short seit 08.12. 16:00 |
+| Vollgas (Hauptkonto) | A15, C, G, E, B | 0 | 1 | 2 | 5.000 $ | – |
 | Schnell auf allen Coins | A15, C, alle Coins | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 0 | 1 | 5.000 $ | – |
@@ -17,4 +17,5 @@ Stand 08.12. 19:53 Uhr, letzte Kerze bis 08.12. 19:00 Uhr. Start aller Konten: 0
 
 ## Letzte Meldungen des Hauptkontos
 
+- 08.12. 21:00: **Demo: Versuch 1 geplatzt · ETH Short −154 $** Ausstieg 1.442,4 · −1,02 R · Dauer 4 h · Abriss (E)
 - 08.12. 16:57: **Demo: ETH Short eröffnet · Abriss (E)** Einstieg 1.416,3 · Stop 1.442,4 (+1,8 %) · Ziel 1.335,7
