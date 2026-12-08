@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-08T15:57:14.081Z",
- "letzteKerze": "2026-12-08T14:00:00.000Z",
+ "lauf": "2026-12-08T17:01:59.504Z",
+ "letzteKerze": "2026-12-08T15:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4996.8149201675205,
+    "balance": 4996.705804112441,
     "dayFloor": 4850,
     "dayId": 20795,
     "staticFloor": 4850,
@@ -20,7 +20,7 @@
      "ETH"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796738400000
+    "lastBar": 1796742000000
    },
    "pos": [
     {
@@ -45,14 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 3.1850798324791056,
-     "fund": 0,
-     "hh": 1416.3,
-     "age": 0,
-     "lastc": 1416.3,
+     "fund": 0.10911605507966805,
+     "hh": 1410.5,
+     "age": 1,
+     "lastc": 1411.5,
      "be": false,
      "ts": "2026-12-08T15:00:00.000Z",
      "status": "offen",
-     "note": "Große rote Kerze, Schluss am Tief."
+     "note": "Große rote Kerze, Schluss am Tief.",
+     "_adv": 1425.5,
+     "_fav": 1410.5
     }
    ]
   },
@@ -71,7 +73,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796738400000
+    "lastBar": 1796742000000
    },
    "pos": []
   },
@@ -90,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796738400000
+    "lastBar": 1796742000000
    },
    "pos": []
   },
@@ -109,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796738400000
+    "lastBar": 1796742000000
    },
    "pos": []
   },
@@ -128,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796738400000
+    "lastBar": 1796742000000
    },
    "pos": []
   },
@@ -147,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796738400000
+    "lastBar": 1796742000000
    },
    "pos": []
   },
@@ -166,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796738400000
+    "lastBar": 1796742000000
    },
    "pos": []
   },
@@ -185,7 +187,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796738400000
+    "lastBar": 1796742000000
    },
    "pos": []
   },
@@ -204,7 +206,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796738400000
+    "lastBar": 1796742000000
    },
    "pos": []
   },
@@ -223,7 +225,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796738400000
+    "lastBar": 1796742000000
    },
    "pos": []
   }
