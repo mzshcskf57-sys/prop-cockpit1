@@ -1,0 +1,137 @@
+{
+ "BTC": {
+  "bis": "2026-11",
+  "kerzen": 42359,
+  "monate_ohne_datei": 1
+ },
+ "ETH": {
+  "bis": "2026-11",
+  "kerzen": 42359,
+  "monate_ohne_datei": 1
+ },
+ "AAVE": {
+  "bis": "2026-11",
+  "kerzen": 43079,
+  "monate_ohne_datei": 0
+ },
+ "ADA": {
+  "bis": "2026-11",
+  "kerzen": 43079,
+  "monate_ohne_datei": 0
+ },
+ "APT": {
+  "bis": "2026-11",
+  "kerzen": 36094,
+  "monate_ohne_datei": 9
+ },
+ "ARB": {
+  "bis": "2026-11",
+  "kerzen": 32360,
+  "monate_ohne_datei": 14
+ },
+ "ASTER": {
+  "bis": "2026-11",
+  "kerzen": 9372,
+  "monate_ohne_datei": 46
+ },
+ "AVAX": {
+  "bis": "2026-11",
+  "kerzen": 42359,
+  "monate_ohne_datei": 1
+ },
+ "BCH": {
+  "bis": "2026-11",
+  "kerzen": 42359,
+  "monate_ohne_datei": 1
+ },
+ "CRV": {
+  "bis": "2026-11",
+  "kerzen": 43079,
+  "monate_ohne_datei": 0
+ },
+ "DOGE": {
+  "bis": "2026-11",
+  "kerzen": 42359,
+  "monate_ohne_datei": 1
+ },
+ "DOT": {
+  "bis": "2026-11",
+  "kerzen": 43079,
+  "monate_ohne_datei": 0
+ },
+ "ETC": {
+  "bis": "2026-11",
+  "kerzen": 43079,
+  "monate_ohne_datei": 0
+ },
+ "FIL": {
+  "bis": "2026-11",
+  "kerzen": 43079,
+  "monate_ohne_datei": 0
+ },
+ "HBAR": {
+  "bis": "2026-11",
+  "kerzen": 43079,
+  "monate_ohne_datei": 0
+ },
+ "INJ": {
+  "bis": "2026-11",
+  "kerzen": 42359,
+  "monate_ohne_datei": 1
+ },
+ "LDO": {
+  "bis": "2026-11",
+  "kerzen": 39996,
+  "monate_ohne_datei": 4
+ },
+ "LINK": {
+  "bis": "2026-11",
+  "kerzen": 43079,
+  "monate_ohne_datei": 0
+ },
+ "LTC": {
+  "bis": "2026-11",
+  "kerzen": 42359,
+  "monate_ohne_datei": 1
+ },
+ "SUI": {
+  "bis": "2026-11",
+  "kerzen": 31380,
+  "monate_ohne_datei": 16
+ },
+ "TAO": {
+  "bis": "2026-11",
+  "kerzen": 23124,
+  "monate_ohne_datei": 27
+ },
+ "TRUMP": {
+  "bis": "2026-11",
+  "kerzen": 15616,
+  "monate_ohne_datei": 37
+ },
+ "TRX": {
+  "bis": "2026-11",
+  "kerzen": 43079,
+  "monate_ohne_datei": 0
+ },
+ "UNI": {
+  "bis": "2026-11",
+  "kerzen": 43079,
+  "monate_ohne_datei": 0
+ },
+ "BNB": {
+  "bis": "2026-11",
+  "kerzen": 43079,
+  "monate_ohne_datei": 0
+ },
+ "SOL": {
+  "bis": "2026-11",
+  "kerzen": 43079,
+  "monate_ohne_datei": 0
+ },
+ "XRP": {
+  "bis": "2026-11",
+  "kerzen": 43079,
+  "monate_ohne_datei": 0
+ }
+}

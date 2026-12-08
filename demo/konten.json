@@ -1,0 +1,210 @@
+{
+ "v": 1,
+ "lauf": "2026-12-08T13:18:48.501Z",
+ "letzteKerze": "2026-12-08T12:00:00.000Z",
+ "konten": {
+  "k1": {
+   "acc": {
+    "proto": 2,
+    "start": 5000,
+    "balance": 5000,
+    "dayFloor": 4850,
+    "dayId": 20795,
+    "staticFloor": 4850,
+    "target": 5450,
+    "attempt": 1,
+    "passes": 0,
+    "fails": 0,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-08T01:00:00.000Z",
+    "lastBar": 1796731200000
+   },
+   "pos": []
+  },
+  "k2": {
+   "acc": {
+    "proto": 2,
+    "start": 5000,
+    "balance": 5000,
+    "dayFloor": 4850,
+    "dayId": 20795,
+    "staticFloor": 4850,
+    "target": 5450,
+    "attempt": 1,
+    "passes": 0,
+    "fails": 0,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-08T01:00:00.000Z",
+    "lastBar": 1796731200000
+   },
+   "pos": []
+  },
+  "k3": {
+   "acc": {
+    "proto": 2,
+    "start": 5000,
+    "balance": 5000,
+    "dayFloor": 4850,
+    "dayId": 20795,
+    "staticFloor": 4850,
+    "target": 5450,
+    "attempt": 1,
+    "passes": 0,
+    "fails": 0,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-08T01:00:00.000Z",
+    "lastBar": 1796731200000
+   },
+   "pos": []
+  },
+  "k4": {
+   "acc": {
+    "proto": 2,
+    "start": 5000,
+    "balance": 5000,
+    "dayFloor": 4850,
+    "dayId": 20795,
+    "staticFloor": 4850,
+    "target": 5450,
+    "attempt": 1,
+    "passes": 0,
+    "fails": 0,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-08T01:00:00.000Z",
+    "lastBar": 1796731200000
+   },
+   "pos": []
+  },
+  "k5": {
+   "acc": {
+    "proto": 2,
+    "start": 5000,
+    "balance": 5000,
+    "dayFloor": 4850,
+    "dayId": 20795,
+    "staticFloor": 4850,
+    "target": 5450,
+    "attempt": 1,
+    "passes": 0,
+    "fails": 0,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-08T01:00:00.000Z",
+    "lastBar": 1796731200000
+   },
+   "pos": []
+  },
+  "k6": {
+   "acc": {
+    "proto": 2,
+    "start": 5000,
+    "balance": 5000,
+    "dayFloor": 4850,
+    "dayId": 20795,
+    "staticFloor": 4850,
+    "target": 5450,
+    "attempt": 1,
+    "passes": 0,
+    "fails": 0,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-08T01:00:00.000Z",
+    "lastBar": 1796731200000
+   },
+   "pos": []
+  },
+  "k7": {
+   "acc": {
+    "proto": 2,
+    "start": 5000,
+    "balance": 5000,
+    "dayFloor": 4850,
+    "dayId": 20795,
+    "staticFloor": 4850,
+    "target": 5450,
+    "attempt": 1,
+    "passes": 0,
+    "fails": 0,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-08T01:00:00.000Z",
+    "lastBar": 1796731200000
+   },
+   "pos": []
+  },
+  "k8": {
+   "acc": {
+    "proto": 2,
+    "start": 5000,
+    "balance": 5000,
+    "dayFloor": 4850,
+    "dayId": 20795,
+    "staticFloor": 4850,
+    "target": 5450,
+    "attempt": 1,
+    "passes": 0,
+    "fails": 0,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-08T01:00:00.000Z",
+    "lastBar": 1796731200000
+   },
+   "pos": []
+  },
+  "k9": {
+   "acc": {
+    "proto": 2,
+    "start": 5000,
+    "balance": 5000,
+    "dayFloor": 4850,
+    "dayId": 20795,
+    "staticFloor": 4850,
+    "target": 5450,
+    "attempt": 1,
+    "passes": 0,
+    "fails": 0,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-08T01:00:00.000Z",
+    "lastBar": 1796731200000
+   },
+   "pos": []
+  },
+  "k10": {
+   "acc": {
+    "proto": 2,
+    "start": 5000,
+    "balance": 5000,
+    "dayFloor": 4850,
+    "dayId": 20795,
+    "staticFloor": 4850,
+    "target": 5450,
+    "attempt": 1,
+    "passes": 0,
+    "fails": 0,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-08T01:00:00.000Z",
+    "lastBar": 1796731200000
+   },
+   "pos": []
+  }
+ },
+ "queue": [],
+ "meldungen": [],
+ "log": [
+  {
+   "k": "1796731200000-TRX-E",
+   "zeit": "2026-12-08T13:00:00.000Z",
+   "coin": "TRX",
+   "setup": "E",
+   "kurs": 0.26711,
+   "stop": 0.26820167916790455,
+   "top": true
+  }
+ ]
+}
