@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-08T14:57:46.175Z",
- "letzteKerze": "2026-12-08T13:00:00.000Z",
+ "lauf": "2026-12-08T15:57:14.081Z",
+ "letzteKerze": "2026-12-08T14:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 5000,
+    "balance": 4996.8149201675205,
     "dayFloor": 4850,
     "dayId": 20795,
     "staticFloor": 4850,
@@ -15,12 +15,46 @@
     "attempt": 1,
     "passes": 0,
     "fails": 0,
-    "trades": 0,
-    "syms": [],
+    "trades": 1,
+    "syms": [
+     "ETH"
+    ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796734800000
+    "lastBar": 1796738400000
    },
-   "pos": []
+   "pos": [
+    {
+     "id": "1-ETH-1796738400000",
+     "attempt": 1,
+     "sym": "ETH",
+     "side": -1,
+     "setup": "E",
+     "tested": true,
+     "entry": 1416.3,
+     "stop": 1442.4135019992782,
+     "stop0": 1442.4135019992782,
+     "s": 0.01843783237963584,
+     "qty": 5.622184269715289,
+     "notional": 7962.699581197764,
+     "feeSide": 0.0004,
+     "lev": 5,
+     "riskUsd": 150,
+     "tp": null,
+     "tpR": null,
+     "beAt": 0,
+     "rules": 7,
+     "maxHold": 168,
+     "feeOpen": 3.1850798324791056,
+     "fund": 0,
+     "hh": 1416.3,
+     "age": 0,
+     "lastc": 1416.3,
+     "be": false,
+     "ts": "2026-12-08T15:00:00.000Z",
+     "status": "offen",
+     "note": "Große rote Kerze, Schluss am Tief."
+    }
+   ]
   },
   "k2": {
    "acc": {
@@ -37,7 +71,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796734800000
+    "lastBar": 1796738400000
    },
    "pos": []
   },
@@ -56,7 +90,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796734800000
+    "lastBar": 1796738400000
    },
    "pos": []
   },
@@ -75,7 +109,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796734800000
+    "lastBar": 1796738400000
    },
    "pos": []
   },
@@ -94,7 +128,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796734800000
+    "lastBar": 1796738400000
    },
    "pos": []
   },
@@ -113,7 +147,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796734800000
+    "lastBar": 1796738400000
    },
    "pos": []
   },
@@ -132,7 +166,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796734800000
+    "lastBar": 1796738400000
    },
    "pos": []
   },
@@ -151,7 +185,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796734800000
+    "lastBar": 1796738400000
    },
    "pos": []
   },
@@ -170,7 +204,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796734800000
+    "lastBar": 1796738400000
    },
    "pos": []
   },
@@ -189,13 +223,20 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796734800000
+    "lastBar": 1796738400000
    },
    "pos": []
   }
  },
  "queue": [],
- "meldungen": [],
+ "meldungen": [
+  {
+   "titel": "Demo: ETH Short eröffnet · Abriss (E)",
+   "text": "Einstieg 1.416,3 · Stop 1.442,4 (+1,8 %) · Ziel 1.335,7\n5,62 Stück = 7.963 $ · Risiko 150 $ · Versuch 1 · seit 08.12. 16:00 Uhr\nGroße rote Kerze, Schluss am Tief. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
+   "zeit": "08.12. 16:57",
+   "mail": true
+  }
+ ],
  "log": [
   {
    "k": "1796731200000-TRX-E",
@@ -204,6 +245,42 @@
    "setup": "E",
    "kurs": 0.26711,
    "stop": 0.26820167916790455,
+   "top": true
+  },
+  {
+   "k": "1796738400000-ETH-E",
+   "zeit": "2026-12-08T15:00:00.000Z",
+   "coin": "ETH",
+   "setup": "E",
+   "kurs": 1416.3,
+   "stop": 1442.4135019992782,
+   "top": true
+  },
+  {
+   "k": "1796738400000-ENA-E",
+   "zeit": "2026-12-08T15:00:00.000Z",
+   "coin": "ENA",
+   "setup": "E",
+   "kurs": 0.09082,
+   "stop": 0.09340860692206984,
+   "top": false
+  },
+  {
+   "k": "1796738400000-PENGU-E",
+   "zeit": "2026-12-08T15:00:00.000Z",
+   "coin": "PENGU",
+   "setup": "E",
+   "kurs": 0.003313,
+   "stop": 0.003378865426705087,
+   "top": false
+  },
+  {
+   "k": "1796738400000-BNB-E",
+   "zeit": "2026-12-08T15:00:00.000Z",
+   "coin": "BNB",
+   "setup": "E",
+   "kurs": 438.78,
+   "stop": 445.427667028803,
    "top": true
   }
  ]
