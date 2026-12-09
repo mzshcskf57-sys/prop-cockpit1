@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-09T09:01:17.320Z",
- "letzteKerze": "2026-12-09T07:00:00.000Z",
+ "lauf": "2026-12-09T10:39:41.733Z",
+ "letzteKerze": "2026-12-09T09:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4995.471349279734,
+    "balance": 4995.23569208468,
     "dayFloor": 4846.409352358932,
     "dayId": 20796,
     "staticFloor": 4850,
@@ -20,7 +20,7 @@
      "HBAR"
     ],
     "attemptStart": "2026-12-08T19:00:00.000Z",
-    "lastBar": 1796799600000
+    "lastBar": 1796806800000
    },
    "pos": [
     {
@@ -45,16 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 3.4648384105673933,
-     "fund": 1.0638123096974643,
-     "hh": 0.047086,
-     "age": 9,
-     "lastc": 0.047496,
+     "fund": 1.2994695047516185,
+     "hh": 0.046962,
+     "age": 11,
+     "lastc": 0.046985,
      "be": false,
      "ts": "2026-12-08T23:00:00.000Z",
      "status": "offen",
      "note": "Schluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet.",
-     "_adv": 0.047825,
-     "_fav": 0.047168
+     "_adv": 0.047602,
+     "_fav": 0.046962
     }
    ]
   },
@@ -62,7 +62,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.382987993543,
+    "balance": 4997.207724312043,
     "dayFloor": 4850,
     "dayId": 20796,
     "staticFloor": 4850,
@@ -75,7 +75,7 @@
      "ALGO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796799600000
+    "lastBar": 1796806800000
    },
    "pos": [
     {
@@ -100,16 +100,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 2.5299063465152103,
-     "fund": 0.0871056599419141,
+     "fund": 0.2623693414418651,
      "hh": 0.0951,
-     "age": 1,
-     "lastc": 0.093863,
+     "age": 3,
+     "lastc": 0.094646,
      "be": false,
      "ts": "2026-12-09T07:00:00.000Z",
      "status": "offen",
      "note": "Dump −17,2 % und Umkehrkerze. Coin ungetestet.",
-     "_adv": 0.093342,
-     "_fav": 0.0951
+     "_adv": 0.093189,
+     "_fav": 0.094646
     }
    ]
   },
@@ -128,7 +128,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796799600000
+    "lastBar": 1796806800000
    },
    "pos": []
   },
@@ -147,7 +147,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796799600000
+    "lastBar": 1796806800000
    },
    "pos": []
   },
@@ -166,7 +166,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796799600000
+    "lastBar": 1796806800000
    },
    "pos": []
   },
@@ -185,7 +185,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796799600000
+    "lastBar": 1796806800000
    },
    "pos": []
   },
@@ -204,7 +204,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796799600000
+    "lastBar": 1796806800000
    },
    "pos": []
   },
@@ -212,7 +212,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4995.471349279734,
+    "balance": 4995.23569208468,
     "dayFloor": 4846.409352358932,
     "dayId": 20796,
     "staticFloor": 4850,
@@ -225,7 +225,7 @@
      "HBAR"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796799600000
+    "lastBar": 1796806800000
    },
    "pos": [
     {
@@ -250,16 +250,16 @@
      "rules": 6,
      "maxHold": 168,
      "feeOpen": 3.4648384105673933,
-     "fund": 1.0638123096974643,
-     "hh": 0.047086,
-     "age": 9,
-     "lastc": 0.047496,
+     "fund": 1.2994695047516185,
+     "hh": 0.046962,
+     "age": 11,
+     "lastc": 0.046985,
      "be": false,
      "ts": "2026-12-08T23:00:00.000Z",
      "status": "offen",
      "note": "Schluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet.",
-     "_adv": 0.047825,
-     "_fav": 0.047168
+     "_adv": 0.047602,
+     "_fav": 0.046962
     }
    ]
   },
@@ -278,7 +278,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796799600000
+    "lastBar": 1796806800000
    },
    "pos": []
   },
@@ -297,7 +297,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796799600000
+    "lastBar": 1796806800000
    },
    "pos": []
   }
@@ -412,6 +412,15 @@
    "setup": "A15",
    "kurs": 0.093712,
    "stop": 0.09152698355692239,
+   "top": false
+  },
+  {
+   "k": "1796806800000-ALGO-A15",
+   "zeit": "2026-12-09T10:00:00.000Z",
+   "coin": "ALGO",
+   "setup": "A15",
+   "kurs": 0.094646,
+   "stop": 0.09260070367148632,
    "top": false
   }
  ]
