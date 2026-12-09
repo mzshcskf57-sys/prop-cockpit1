@@ -1,11 +1,11 @@
 # Demo-Konten
 
-Stand 09.12. 17:37 Uhr, letzte Kerze bis 09.12. 17:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 09.12. 19:15 Uhr, letzte Kerze bis 09.12. 19:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
 | Vollgas (Hauptkonto) | A15, C, G, E, B | 0 | 2 | 3 | 5.000 $ | – |
-| Schnell auf allen Coins | A15, C, alle Coins | 0 | 0 | 1 | 4.997 $ | ALGO Long seit 09.12. 08:00 |
+| Schnell auf allen Coins | A15, C, alle Coins | 0 | 0 | 1 | 4.996 $ | ALGO Long seit 09.12. 08:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 0 | 1 | 5.000 $ | – |
 | Schwung nur bei starkem BTC | A15, C | 0 | 0 | 1 | 5.000 $ | – |
