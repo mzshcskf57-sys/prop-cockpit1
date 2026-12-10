@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-10T13:32:39.612Z",
- "letzteKerze": "2026-12-10T12:00:00.000Z",
+ "lauf": "2026-12-10T15:37:01.469Z",
+ "letzteKerze": "2026-12-10T14:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 5000,
+    "balance": 4996.637454644989,
     "dayFloor": 4850,
     "dayId": 20797,
     "staticFloor": 4850,
@@ -15,12 +15,46 @@
     "attempt": 3,
     "passes": 0,
     "fails": 2,
-    "trades": 0,
-    "syms": [],
+    "trades": 1,
+    "syms": [
+     "AVAX"
+    ],
     "attemptStart": "2026-12-09T15:00:00.000Z",
-    "lastBar": 1796904000000
+    "lastBar": 1796911200000
    },
-   "pos": []
+   "pos": [
+    {
+     "id": "3-AVAX-1796911200000",
+     "attempt": 3,
+     "sym": "AVAX",
+     "side": -1,
+     "setup": "E",
+     "tested": true,
+     "entry": 5.6714,
+     "stop": 5.770329777590571,
+     "stop0": 5.770329777590571,
+     "s": 0.01744362548763456,
+     "qty": 1482.2377874118017,
+     "notional": 8406.363387527292,
+     "feeSide": 0.0004,
+     "lev": 5,
+     "riskUsd": 150,
+     "tp": null,
+     "tpR": null,
+     "beAt": 0,
+     "rules": 7,
+     "maxHold": 168,
+     "feeOpen": 3.362545355010917,
+     "fund": 0,
+     "hh": 5.6714,
+     "age": 0,
+     "lastc": 5.6714,
+     "be": false,
+     "ts": "2026-12-10T15:00:00.000Z",
+     "status": "offen",
+     "note": "Große rote Kerze, Schluss am Tief."
+    }
+   ]
   },
   "k2": {
    "acc": {
@@ -37,7 +71,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-09T20:00:00.000Z",
-    "lastBar": 1796904000000
+    "lastBar": 1796911200000
    },
    "pos": []
   },
@@ -56,7 +90,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796904000000
+    "lastBar": 1796911200000
    },
    "pos": []
   },
@@ -75,7 +109,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796904000000
+    "lastBar": 1796911200000
    },
    "pos": []
   },
@@ -94,7 +128,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796904000000
+    "lastBar": 1796911200000
    },
    "pos": []
   },
@@ -113,7 +147,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796904000000
+    "lastBar": 1796911200000
    },
    "pos": []
   },
@@ -132,7 +166,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796904000000
+    "lastBar": 1796911200000
    },
    "pos": []
   },
@@ -151,7 +185,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-09T15:00:00.000Z",
-    "lastBar": 1796904000000
+    "lastBar": 1796911200000
    },
    "pos": []
   },
@@ -170,7 +204,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796904000000
+    "lastBar": 1796911200000
    },
    "pos": []
   },
@@ -189,7 +223,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1796904000000
+    "lastBar": 1796911200000
    },
    "pos": []
   }
@@ -218,6 +252,12 @@
    "titel": "Demo: Versuch 2 geplatzt · HBAR Short −155 $",
    "text": "Ausstieg 0,048629 · −1,04 R · Dauer 16 h · Bruch (B)\nKonto 4.845 $ nach 1 Trade in 20 h. Bilanz: 0 bestanden, 2 geplatzt. Der nächste Versuch läuft.",
    "zeit": "09.12. 17:37",
+   "mail": true
+  },
+  {
+   "titel": "Demo: AVAX Short eröffnet · Abriss (E)",
+   "text": "Einstieg 5,6714 · Stop 5,7703 (+1,7 %) · Ziel 5,3655\n1.482 Stück = 8.406 $ · Risiko 150 $ · Versuch 3 · seit 10.12. 16:00 Uhr\nGroße rote Kerze, Schluss am Tief. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
+   "zeit": "10.12. 16:37",
    "mail": true
   }
  ],
@@ -401,6 +441,15 @@
    "kurs": 0.02287,
    "stop": 0.02333070047710156,
    "top": false
+  },
+  {
+   "k": "1796911200000-AVAX-E",
+   "zeit": "2026-12-10T15:00:00.000Z",
+   "coin": "AVAX",
+   "setup": "E",
+   "kurs": 5.6714,
+   "stop": 5.770329777590571,
+   "top": true
   }
  ]
 }

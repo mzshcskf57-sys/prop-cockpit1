@@ -1,10 +1,10 @@
 # Demo-Konten
 
-Stand 10.12. 14:32 Uhr, letzte Kerze bis 10.12. 14:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 10.12. 16:37 Uhr, letzte Kerze bis 10.12. 16:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
-| Vollgas (Hauptkonto) | A15, C, G, E, B | 0 | 2 | 3 | 5.000 $ | – |
+| Vollgas (Hauptkonto) | A15, C, G, E, B | 0 | 2 | 3 | 4.997 $ | AVAX Short seit 10.12. 16:00 |
 | Schnell auf allen Coins | A15, C, alle Coins | 0 | 1 | 2 | 5.000 $ | – |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 0 | 1 | 5.000 $ | – |
@@ -17,6 +17,7 @@ Stand 10.12. 14:32 Uhr, letzte Kerze bis 10.12. 14:00 Uhr. Start aller Konten: 0
 
 ## Letzte Meldungen des Hauptkontos
 
+- 10.12. 16:37: **Demo: AVAX Short eröffnet · Abriss (E)** Einstieg 5,6714 · Stop 5,7703 (+1,7 %) · Ziel 5,3655
 - 09.12. 17:37: **Demo: Versuch 2 geplatzt · HBAR Short −155 $** Ausstieg 0,048629 · −1,04 R · Dauer 16 h · Bruch (B)
 - 09.12. 00:53: **Demo: HBAR Short eröffnet · Bruch (B)** Einstieg 0,047820 · Stop 0,048629 (+1,7 %) · Ziel 0,045317
 - 08.12. 21:00: **Demo: Versuch 1 geplatzt · ETH Short −154 $** Ausstieg 1.442,4 · −1,02 R · Dauer 4 h · Abriss (E)
