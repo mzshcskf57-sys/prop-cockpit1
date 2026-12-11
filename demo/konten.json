@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-11T17:17:35.726Z",
- "letzteKerze": "2026-12-11T16:00:00.000Z",
+ "lauf": "2026-12-11T19:06:24.434Z",
+ "letzteKerze": "2026-12-11T18:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4993.658530030934,
+    "balance": 4993.427230715083,
     "dayFloor": 4845.620757986975,
     "dayId": 20798,
     "staticFloor": 4850,
@@ -20,7 +20,7 @@
      "AVAX"
     ],
     "attemptStart": "2026-12-09T15:00:00.000Z",
-    "lastBar": 1797004800000
+    "lastBar": 1797012000000
    },
    "pos": [
     {
@@ -45,16 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 3.362545355010917,
-     "fund": 2.9789246140550167,
+     "fund": 3.210223929906437,
      "hh": 5.5204,
-     "age": 26,
-     "lastc": 5.6164,
+     "age": 28,
+     "lastc": 5.6761,
      "be": false,
      "ts": "2026-12-10T15:00:00.000Z",
      "status": "offen",
      "note": "Große rote Kerze, Schluss am Tief.",
-     "_adv": 5.6472,
-     "_fav": 5.5896
+     "_adv": 5.6895,
+     "_fav": 5.6523
     }
    ]
   },
@@ -62,7 +62,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.108015392223,
+    "balance": 4996.947686811798,
     "dayFloor": 4850,
     "dayId": 20798,
     "staticFloor": 4850,
@@ -75,7 +75,7 @@
      "MON"
     ],
     "attemptStart": "2026-12-09T20:00:00.000Z",
-    "lastBar": 1797004800000
+    "lastBar": 1797012000000
    },
    "pos": [
     {
@@ -100,16 +100,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 2.3247078792528573,
-     "fund": 0.567276728525649,
+     "fund": 0.7276053089501764,
      "hh": 0.006847,
-     "age": 7,
-     "lastc": 0.00643,
+     "age": 9,
+     "lastc": 0.006488,
      "be": false,
      "ts": "2026-12-11T10:00:00.000Z",
      "status": "offen",
      "note": "Dump −18,8 % und Umkehrkerze, Volumenspitze. Coin ungetestet.",
-     "_adv": 0.006375,
-     "_fav": 0.006537
+     "_adv": 0.006475,
+     "_fav": 0.006573
     }
    ]
   },
@@ -128,7 +128,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797004800000
+    "lastBar": 1797012000000
    },
    "pos": []
   },
@@ -147,7 +147,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797004800000
+    "lastBar": 1797012000000
    },
    "pos": []
   },
@@ -166,7 +166,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797004800000
+    "lastBar": 1797012000000
    },
    "pos": []
   },
@@ -185,7 +185,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797004800000
+    "lastBar": 1797012000000
    },
    "pos": []
   },
@@ -204,7 +204,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797004800000
+    "lastBar": 1797012000000
    },
    "pos": []
   },
@@ -223,7 +223,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-11T16:00:00.000Z",
-    "lastBar": 1797004800000
+    "lastBar": 1797012000000
    },
    "pos": []
   },
@@ -242,7 +242,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797004800000
+    "lastBar": 1797012000000
    },
    "pos": []
   },
@@ -261,7 +261,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797004800000
+    "lastBar": 1797012000000
    },
    "pos": []
   }
