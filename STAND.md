@@ -1,6 +1,6 @@
 # Demo-Konten
 
-Stand 11.12. 10:56 Uhr, letzte Kerze bis 11.12. 10:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 11.12. 11:00 Uhr, letzte Kerze bis 11.12. 10:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Stand 11.12. 10:56 Uhr, letzte Kerze bis 11.12. 10:00 Uhr. Start aller Konten: 0
 | Ohne Shorts | A15, C | 0 | 0 | 1 | 5.000 $ | – |
 | Schnell ohne Füller | A15, C, B | 0 | 1 | 2 | 4.996 $ | UNI Short seit 11.12. 00:00 |
 | Ruhig 50 $ | A15, C | 0 | 0 | 1 | 5.000 $ | – |
-| Meme-Ausbruch | G, alle Coins | 0 | 0 | 1 | 5.000 $ | – |
+| Meme-Ausbruch | G, nur 12 Memecoins | 0 | 0 | 1 | 5.000 $ | – |
 
 ## Letzte Meldungen des Hauptkontos
 
