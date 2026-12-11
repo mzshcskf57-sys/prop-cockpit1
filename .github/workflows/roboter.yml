@@ -23,6 +23,11 @@ jobs:
           MAIL: "ja"
           GITHUB_TOKEN: ${{ github.token }}
         run: node robot/handel.js
+      - name: Korb-Konto (10 Coins gleichzeitig)
+        continue-on-error: true
+        env:
+          NTFY: "prop-otcq75zrhchh3w"
+        run: node robot/korb.js
       - name: Historie der 27 Coins holen (einmal, dann monatlich)
         continue-on-error: true
         run: python3 robot/historie.py
