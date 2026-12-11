@@ -193,7 +193,7 @@ async function run(S, now, all){
 }
 function stand(S){   /* lesbare Übersicht fürs Projekt */
   const L = ["# Demo-Konten", "", "Stand " + uhr(Date.parse(S.lauf)) + " Uhr, letzte Kerze bis " + uhr(Date.parse(S.letzteKerze) + H) + " Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.", "", "| Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |", "|---|---|---|---|---|---|---|"];
-  for (const a of LAB){ const K = S.konten[a.id]; if (!K) continue; L.push("| " + a.name + (a.id === "k1" ? " (Hauptkonto)" : "") + " | " + a.set.join(", ") + (a.all ? ", alle Coins" : "") + " | " + K.acc.passes + " | " + K.acc.fails + " | " + K.acc.attempt + " | " + de(K.acc.balance, 0) + " $ | " + (K.pos.map(p => p.sym + " " + seite(p) + " seit " + uhr(Date.parse(p.ts))).join(", ") || "–") + " |"); }
+  for (const a of LAB){ const K = S.konten[a.id]; if (!K) continue; L.push("| " + a.name + (a.id === "k1" ? " (Hauptkonto)" : "") + " | " + a.set.join(", ") + (a.syms ? ", nur " + a.syms.length + " Memecoins" : a.all ? ", alle Coins" : "") + " | " + K.acc.passes + " | " + K.acc.fails + " | " + K.acc.attempt + " | " + de(K.acc.balance, 0) + " $ | " + (K.pos.map(p => p.sym + " " + seite(p) + " seit " + uhr(Date.parse(p.ts))).join(", ") || "–") + " |"); }
   L.push("", "## Letzte Meldungen des Hauptkontos", ""); for (const m of (S.meldungen || []).slice(-12).reverse()) L.push("- " + m.zeit + ": **" + m.titel + "** " + m.text.split("\n")[0]); if (!(S.meldungen || []).length) L.push("- noch keine");
   return L.join("\n") + "\n";
 }
