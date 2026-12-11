@@ -23,11 +23,11 @@ const LAB = [
   {id:"k7", name:"Ohne Shorts", info:"nur A15 und C: mehr Treffer je Versuch, aber lange Wartezeit", mode:"sprint", set:["A15","C"], over:{v:5}, bt:36},
   {id:"k8", name:"Schnell ohne Füller", info:"A15, C und B (Regelwerk 6): etwas mehr Treffer je Versuch, aber längeres Warten", mode:"sprint", set:["A15","C","B"], over:{v:6}, bt:32},
   {id:"k9", name:"Ruhig 50 $", info:"50 $ je Trade, Ziel 2R bei A15 und 6R bei C", mode:"ruhig", set:["A15","C"], bt:51},
-  {id:"k10", name:"Ruhig 75 $", info:"75 $ je Trade, sonst wie Ruhig 50 $", mode:"ruhig", set:["A15","C"], over:{risk:{A15:75, C:75}}, bt:41}
+  {id:"k10", name:"Meme-Ausbruch", info:"nur G auf den 12 Memecoins (Schluss über 7-Tage-Hoch mit doppeltem Volumen), volles Risiko", mode:"sprint", set:["G"], all:true, syms:["DOGE","SHIB","PEPE","TRUMP","BONK","FLOKI","WIF","PNUT","PENGU","FARTCOIN","MOODENG","POPCAT"], bt:27}
 ];
-const cfgOf = a => Object.assign({}, MODES[a.mode], a.over || {}, {id:a.id, set:a.set, all:!!a.all, cbtc:a.cbtc || 0});
+const cfgOf = a => Object.assign({}, MODES[a.mode], a.over || {}, {id:a.id, set:a.set, all:!!a.all, cbtc:a.cbtc || 0, syms:a.syms || null});
 /* Welche Signale einer Stunde ein Konto nimmt. raw: alle Signale der Stunde (top = Markt der 27er-Liste), btc24: 24-h-Rendite von BTC zur selben Kerze. */
-function pickSigs(cfg, raw, btc24){ const out = []; for (const x of raw){ if (!cfg.set.includes(x.setup)) continue; if (!cfg.all && !x.top) continue; if (cfg.cbtc && x.setup === "C" && !(btc24 != null && btc24 >= cfg.cbtc)) continue; out.push(x); } return out; }
+function pickSigs(cfg, raw, btc24){ const out = []; for (const x of raw){ if (!cfg.set.includes(x.setup)) continue; if (cfg.syms && !cfg.syms.includes(x.sym)) continue; if (!cfg.all && !x.top) continue; if (cfg.cbtc && x.setup === "C" && !(btc24 != null && btc24 >= cfg.cbtc)) continue; out.push(x); } return out; }
 const TESTED = new Set(["BTC","ETH","BNB","SOL","XRP","ADA","DOGE","AVAX","LINK","DOT"]), NO_B = new Set(["BTC","ETH","LINK","ADA"]);
 const feeSide = i => i.trad ? 0.0002 : 0.0004;
 const bookable = i => !i.trad && (i.lev >= 5 || TESTED.has(i.k));   /* gebucht wird auf 10x- und 5x-Coins und den getesteten Coins */
