@@ -1,6 +1,6 @@
 # Demo-Konten
 
-Stand 11.12. 10:40 Uhr, letzte Kerze bis 11.12. 10:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 11.12. 10:43 Uhr, letzte Kerze bis 11.12. 10:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
