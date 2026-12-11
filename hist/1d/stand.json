@@ -1,0 +1,538 @@
+{
+ "BTC": {
+  "tage": 3393,
+  "ab": "2017-08-17",
+  "quelle": [
+   "BTC Spot (112 Monate)"
+  ],
+  "fehler": 0
+ },
+ "ETH": {
+  "tage": 3393,
+  "ab": "2017-08-17",
+  "quelle": [
+   "ETH Spot (112 Monate)"
+  ],
+  "fehler": 0
+ },
+ "AAVE": {
+  "tage": 2238,
+  "ab": "2020-10-15",
+  "quelle": [
+   "AAVE Spot (74 Monate)"
+  ],
+  "fehler": 0
+ },
+ "ADA": {
+  "tage": 3150,
+  "ab": "2018-04-17",
+  "quelle": [
+   "ADA Spot (104 Monate)"
+  ],
+  "fehler": 0
+ },
+ "APT": {
+  "tage": 1504,
+  "ab": "2022-10-19",
+  "quelle": [
+   "APT Spot (50 Monate)"
+  ],
+  "fehler": 0
+ },
+ "ARB": {
+  "tage": 1349,
+  "ab": "2023-03-23",
+  "quelle": [
+   "ARB Spot (45 Monate)"
+  ],
+  "fehler": 0
+ },
+ "ASTER": {
+  "tage": 421,
+  "ab": "2025-10-06",
+  "quelle": [
+   "ASTER Spot (14 Monate)"
+  ],
+  "fehler": 0
+ },
+ "AVAX": {
+  "tage": 2261,
+  "ab": "2020-09-22",
+  "quelle": [
+   "AVAX Spot (75 Monate)"
+  ],
+  "fehler": 0
+ },
+ "BCH": {
+  "tage": 2560,
+  "ab": "2019-11-28",
+  "quelle": [
+   "BCH Spot (85 Monate)"
+  ],
+  "fehler": 0
+ },
+ "CRV": {
+  "tage": 2299,
+  "ab": "2020-08-15",
+  "quelle": [
+   "CRV Spot (76 Monate)"
+  ],
+  "fehler": 0
+ },
+ "DOGE": {
+  "tage": 2706,
+  "ab": "2019-07-05",
+  "quelle": [
+   "DOGE Spot (89 Monate)"
+  ],
+  "fehler": 0
+ },
+ "DOT": {
+  "tage": 2296,
+  "ab": "2020-08-18",
+  "quelle": [
+   "DOT Spot (76 Monate)"
+  ],
+  "fehler": 0
+ },
+ "ETC": {
+  "tage": 3094,
+  "ab": "2018-06-12",
+  "quelle": [
+   "ETC Spot (102 Monate)"
+  ],
+  "fehler": 0
+ },
+ "FIL": {
+  "tage": 2238,
+  "ab": "2020-10-15",
+  "quelle": [
+   "FIL Spot (74 Monate)"
+  ],
+  "fehler": 0
+ },
+ "HBAR": {
+  "tage": 2620,
+  "ab": "2019-09-29",
+  "quelle": [
+   "HBAR Spot (87 Monate)"
+  ],
+  "fehler": 0
+ },
+ "INJ": {
+  "tage": 2232,
+  "ab": "2020-10-21",
+  "quelle": [
+   "INJ Spot (74 Monate)"
+  ],
+  "fehler": 0
+ },
+ "LDO": {
+  "tage": 1667,
+  "ab": "2022-05-09",
+  "quelle": [
+   "LDO Spot (55 Monate)"
+  ],
+  "fehler": 0
+ },
+ "LINK": {
+  "tage": 2876,
+  "ab": "2019-01-16",
+  "quelle": [
+   "LINK Spot (95 Monate)"
+  ],
+  "fehler": 0
+ },
+ "LTC": {
+  "tage": 3275,
+  "ab": "2017-12-13",
+  "quelle": [
+   "LTC Spot (108 Monate)"
+  ],
+  "fehler": 0
+ },
+ "SUI": {
+  "tage": 1308,
+  "ab": "2023-05-03",
+  "quelle": [
+   "SUI Spot (43 Monate)"
+  ],
+  "fehler": 0
+ },
+ "TAO": {
+  "tage": 964,
+  "ab": "2024-04-11",
+  "quelle": [
+   "TAO Spot (32 Monate)"
+  ],
+  "fehler": 0
+ },
+ "TRUMP": {
+  "tage": 681,
+  "ab": "2025-01-19",
+  "quelle": [
+   "TRUMP Spot (23 Monate)"
+  ],
+  "fehler": 0
+ },
+ "TRX": {
+  "tage": 3095,
+  "ab": "2018-06-11",
+  "quelle": [
+   "TRX Spot (102 Monate)"
+  ],
+  "fehler": 0
+ },
+ "UNI": {
+  "tage": 2266,
+  "ab": "2020-09-17",
+  "quelle": [
+   "UNI Spot (75 Monate)"
+  ],
+  "fehler": 0
+ },
+ "BNB": {
+  "tage": 3312,
+  "ab": "2017-11-06",
+  "quelle": [
+   "BNB Spot (109 Monate)"
+  ],
+  "fehler": 0
+ },
+ "SOL": {
+  "tage": 2303,
+  "ab": "2020-08-11",
+  "quelle": [
+   "SOL Spot (76 Monate)"
+  ],
+  "fehler": 0
+ },
+ "XRP": {
+  "tage": 3133,
+  "ab": "2018-05-04",
+  "quelle": [
+   "XRP Spot (103 Monate)"
+  ],
+  "fehler": 0
+ },
+ "ENA": {
+  "tage": 973,
+  "ab": "2024-04-02",
+  "quelle": [
+   "ENA Spot (32 Monate)"
+  ],
+  "fehler": 0
+ },
+ "HYPE": {
+  "tage": 68,
+  "ab": "2026-09-24",
+  "quelle": [
+   "HYPE Spot (3 Monate)"
+  ],
+  "fehler": 0
+ },
+ "JTO": {
+  "tage": 1090,
+  "ab": "2023-12-07",
+  "quelle": [
+   "JTO Spot (36 Monate)"
+  ],
+  "fehler": 0
+ },
+ "NEAR": {
+  "tage": 2239,
+  "ab": "2020-10-14",
+  "quelle": [
+   "NEAR Spot (74 Monate)"
+  ],
+  "fehler": 0
+ },
+ "ONDO": {
+  "tage": 599,
+  "ab": "2025-04-11",
+  "quelle": [
+   "ONDO Spot (20 Monate)"
+  ],
+  "fehler": 0
+ },
+ "PENGU": {
+  "tage": 714,
+  "ab": "2024-12-17",
+  "quelle": [
+   "PENGU Spot (24 Monate)",
+   "PENGU Futures (24 Monate)"
+  ],
+  "fehler": 0
+ },
+ "PEPE": {
+  "tage": 1306,
+  "ab": "2023-05-05",
+  "quelle": [
+   "PEPE Spot (43 Monate)",
+   "1000PEPE Futures (43 Monate)"
+  ],
+  "fehler": 0
+ },
+ "PUMP": {
+  "tage": 446,
+  "ab": "2025-09-11",
+  "quelle": [
+   "PUMP Spot (15 Monate)"
+  ],
+  "fehler": 0
+ },
+ "SHIB": {
+  "tage": 2031,
+  "ab": "2021-05-10",
+  "quelle": [
+   "SHIB Spot (67 Monate)",
+   "1000SHIB Futures (67 Monate)"
+  ],
+  "fehler": 0
+ },
+ "WLD": {
+  "tage": 1226,
+  "ab": "2023-07-24",
+  "quelle": [
+   "WLD Spot (41 Monate)"
+  ],
+  "fehler": 0
+ },
+ "XPL": {
+  "tage": 432,
+  "ab": "2025-09-25",
+  "quelle": [
+   "XPL Spot (15 Monate)"
+  ],
+  "fehler": 0
+ },
+ "ZEC": {
+  "tage": 2812,
+  "ab": "2019-03-21",
+  "quelle": [
+   "ZEC Spot (93 Monate)"
+  ],
+  "fehler": 0
+ },
+ "AIXBT": {
+  "tage": 690,
+  "ab": "2025-01-10",
+  "quelle": [
+   "AIXBT Spot (23 Monate)"
+  ],
+  "fehler": 0
+ },
+ "ALGO": {
+  "tage": 2719,
+  "ab": "2019-06-22",
+  "quelle": [
+   "ALGO Spot (90 Monate)"
+  ],
+  "fehler": 0
+ },
+ "ATOM": {
+  "tage": 2773,
+  "ab": "2019-04-29",
+  "quelle": [
+   "ATOM Spot (92 Monate)"
+  ],
+  "fehler": 0
+ },
+ "BONK": {
+  "tage": 1105,
+  "ab": "2023-11-22",
+  "quelle": [
+   "BONK Spot (36 Monate)",
+   "1000BONK Futures (37 Monate)"
+  ],
+  "fehler": 0
+ },
+ "ETHFI": {
+  "tage": 988,
+  "ab": "2024-03-18",
+  "quelle": [
+   "ETHFI Spot (33 Monate)"
+  ],
+  "fehler": 0
+ },
+ "FARTCOIN": {
+  "tage": 711,
+  "ab": "2024-12-20",
+  "quelle": [
+   "FARTCOIN Futures (24 Monate)"
+  ],
+  "fehler": 0
+ },
+ "FLOKI": {
+  "tage": 1306,
+  "ab": "2023-05-05",
+  "quelle": [
+   "FLOKI Spot (43 Monate)",
+   "1000FLOKI Futures (43 Monate)"
+  ],
+  "fehler": 0
+ },
+ "GRASS": {
+  "tage": 753,
+  "ab": "2024-11-08",
+  "quelle": [
+   "GRASS Futures (25 Monate)"
+  ],
+  "fehler": 0
+ },
+ "ICP": {
+  "tage": 2030,
+  "ab": "2021-05-11",
+  "quelle": [
+   "ICP Spot (67 Monate)"
+  ],
+  "fehler": 0
+ },
+ "JUP": {
+  "tage": 1035,
+  "ab": "2024-01-31",
+  "quelle": [
+   "JUP Spot (35 Monate)"
+  ],
+  "fehler": 0
+ },
+ "KAITO": {
+  "tage": 649,
+  "ab": "2025-02-20",
+  "quelle": [
+   "KAITO Spot (22 Monate)"
+  ],
+  "fehler": 0
+ },
+ "LIGHTER": {
+  "tage": 0,
+  "ab": null,
+  "quelle": [],
+  "fehler": 0
+ },
+ "MON": {
+  "tage": 417,
+  "ab": "2025-10-10",
+  "quelle": [
+   "MON Futures (14 Monate)"
+  ],
+  "fehler": 0
+ },
+ "MOODENG": {
+  "tage": 767,
+  "ab": "2024-10-25",
+  "quelle": [
+   "MOODENG Futures (26 Monate)"
+  ],
+  "fehler": 0
+ },
+ "OP": {
+  "tage": 1644,
+  "ab": "2022-06-01",
+  "quelle": [
+   "OP Spot (54 Monate)"
+  ],
+  "fehler": 0
+ },
+ "PENDLE": {
+  "tage": 1247,
+  "ab": "2023-07-03",
+  "quelle": [
+   "PENDLE Spot (41 Monate)"
+  ],
+  "fehler": 0
+ },
+ "PNUT": {
+  "tage": 750,
+  "ab": "2024-11-11",
+  "quelle": [
+   "PNUT Spot (25 Monate)",
+   "PNUT Futures (25 Monate)"
+  ],
+  "fehler": 0
+ },
+ "POL": {
+  "tage": 2774,
+  "ab": "2019-04-26",
+  "quelle": [
+   "MATIC Spot (66 Monate)",
+   "POL Spot (27 Monate)"
+  ],
+  "fehler": 0
+ },
+ "POPCAT": {
+  "tage": 831,
+  "ab": "2024-08-22",
+  "quelle": [
+   "POPCAT Futures (28 Monate)"
+  ],
+  "fehler": 0
+ },
+ "RENDER": {
+  "tage": 1827,
+  "ab": "2021-11-27",
+  "quelle": [
+   "RNDR Spot (33 Monate)",
+   "RENDER Spot (29 Monate)"
+  ],
+  "fehler": 0
+ },
+ "S": {
+  "tage": 2728,
+  "ab": "2019-06-11",
+  "quelle": [
+   "FTM Spot (68 Monate)",
+   "S Spot (23 Monate)"
+  ],
+  "fehler": 0
+ },
+ "STX": {
+  "tage": 2594,
+  "ab": "2019-10-25",
+  "quelle": [
+   "STX Spot (86 Monate)"
+  ],
+  "fehler": 0
+ },
+ "TIA": {
+  "tage": 1127,
+  "ab": "2023-10-31",
+  "quelle": [
+   "TIA Spot (38 Monate)"
+  ],
+  "fehler": 0
+ },
+ "VIRTUAL": {
+  "tage": 599,
+  "ab": "2025-04-11",
+  "quelle": [
+   "VIRTUAL Spot (20 Monate)"
+  ],
+  "fehler": 0
+ },
+ "WIF": {
+  "tage": 1048,
+  "ab": "2024-01-18",
+  "quelle": [
+   "WIF Spot (33 Monate)",
+   "WIF Futures (35 Monate)"
+  ],
+  "fehler": 0
+ },
+ "XLM": {
+  "tage": 3106,
+  "ab": "2018-05-31",
+  "quelle": [
+   "XLM Spot (103 Monate)"
+  ],
+  "fehler": 0
+ },
+ "ZRO": {
+  "tage": 894,
+  "ab": "2024-06-20",
+  "quelle": [
+   "ZRO Spot (30 Monate)"
+  ],
+  "fehler": 0
+ }
+}

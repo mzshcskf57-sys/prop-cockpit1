@@ -1,0 +1,89 @@
+{
+ "PEPE": {
+  "kerzen": 31328,
+  "ab": "2023-05-05",
+  "quelle": [
+   "PEPE Spot (43 Monate)",
+   "1000PEPE Futures (43 Monate)"
+  ],
+  "fehler": 0
+ },
+ "SHIB": {
+  "kerzen": 48726,
+  "ab": "2021-05-10",
+  "quelle": [
+   "SHIB Spot (67 Monate)",
+   "1000SHIB Futures (67 Monate)"
+  ],
+  "fehler": 0
+ },
+ "BONK": {
+  "kerzen": 26506,
+  "ab": "2023-11-22",
+  "quelle": [
+   "BONK Spot (36 Monate)",
+   "1000BONK Futures (37 Monate)"
+  ],
+  "fehler": 0
+ },
+ "FLOKI": {
+  "kerzen": 31326,
+  "ab": "2023-05-05",
+  "quelle": [
+   "FLOKI Spot (43 Monate)",
+   "1000FLOKI Futures (43 Monate)"
+  ],
+  "fehler": 0
+ },
+ "WIF": {
+  "kerzen": 25138,
+  "ab": "2024-01-18",
+  "quelle": [
+   "WIF Spot (33 Monate)",
+   "WIF Futures (35 Monate)"
+  ],
+  "fehler": 0
+ },
+ "PNUT": {
+  "kerzen": 17990,
+  "ab": "2024-11-11",
+  "quelle": [
+   "PNUT Spot (25 Monate)",
+   "PNUT Futures (25 Monate)"
+  ],
+  "fehler": 0
+ },
+ "PENGU": {
+  "kerzen": 17122,
+  "ab": "2024-12-17",
+  "quelle": [
+   "PENGU Spot (24 Monate)",
+   "PENGU Futures (24 Monate)"
+  ],
+  "fehler": 0
+ },
+ "FARTCOIN": {
+  "kerzen": 17046,
+  "ab": "2024-12-20",
+  "quelle": [
+   "FARTCOIN Futures (24 Monate)"
+  ],
+  "fehler": 0
+ },
+ "MOODENG": {
+  "kerzen": 18398,
+  "ab": "2024-10-25",
+  "quelle": [
+   "MOODENG Futures (26 Monate)"
+  ],
+  "fehler": 0
+ },
+ "POPCAT": {
+  "kerzen": 19931,
+  "ab": "2024-08-22",
+  "quelle": [
+   "POPCAT Futures (28 Monate)"
+  ],
+  "fehler": 0
+ }
+}
