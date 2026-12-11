@@ -1,9 +1,9 @@
 {
  "acc": {
   "bal": 5000,
-  "attempt": 2,
+  "attempt": 3,
   "passes": 0,
-  "fails": 1,
+  "fails": 2,
   "dayFloor": 4850,
   "day": 20798
  },
@@ -17,11 +17,20 @@
    "ende": "2026-12-11T09:00:00.000Z",
    "seite": "Short",
    "coins": "FIL INJ CRV ARB LINK TAO DOGE SOL LDO ETC"
+  },
+  {
+   "n": 2,
+   "res": "geplatzt",
+   "eq": 4850,
+   "start": "2026-12-11T10:00:00.000Z",
+   "ende": "2026-12-11T11:00:00.000Z",
+   "seite": "Short",
+   "coins": "INJ FIL ARB CRV LINK SOL TAO DOGE LDO ETC"
   }
  ],
  "queue": [],
- "lastBar": 1796976000000,
+ "lastBar": 1796983200000,
  "side": "Short",
- "openT": 1796976000000,
+ "openT": 1796983200000,
  "start": 1796972400000
 }
