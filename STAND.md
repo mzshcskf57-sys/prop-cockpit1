@@ -1,6 +1,6 @@
 # Demo-Konten
 
-Stand 10.12. 23:18 Uhr, letzte Kerze bis 10.12. 23:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 11.12. 01:02 Uhr, letzte Kerze bis 11.12. 01:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Stand 10.12. 23:18 Uhr, letzte Kerze bis 10.12. 23:00 Uhr. Start aller Konten: 0
 | Schwung nur bei starkem BTC | A15, C | 0 | 0 | 1 | 5.000 $ | – |
 | Drei Positionen | A15, C | 0 | 0 | 1 | 5.000 $ | – |
 | Ohne Shorts | A15, C | 0 | 0 | 1 | 5.000 $ | – |
-| Schnell ohne Füller | A15, C, B | 0 | 1 | 2 | 5.000 $ | – |
+| Schnell ohne Füller | A15, C, B | 0 | 1 | 2 | 4.997 $ | UNI Short seit 11.12. 00:00 |
 | Ruhig 50 $ | A15, C | 0 | 0 | 1 | 5.000 $ | – |
 | Ruhig 75 $ | A15, C | 0 | 0 | 1 | 5.000 $ | – |
 
