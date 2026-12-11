@@ -1,6 +1,6 @@
 # Demo-Konten
 
-Stand 11.12. 08:34 Uhr, letzte Kerze bis 11.12. 08:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 11.12. 09:25 Uhr, letzte Kerze bis 11.12. 09:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
@@ -22,3 +22,11 @@ Stand 11.12. 08:34 Uhr, letzte Kerze bis 11.12. 08:00 Uhr. Start aller Konten: 0
 - 09.12. 00:53: **Demo: HBAR Short eröffnet · Bruch (B)** Einstieg 0,047820 · Stop 0,048629 (+1,7 %) · Ziel 0,045317
 - 08.12. 21:00: **Demo: Versuch 1 geplatzt · ETH Short −154 $** Ausstieg 1.442,4 · −1,02 R · Dauer 4 h · Abriss (E)
 - 08.12. 16:57: **Demo: ETH Short eröffnet · Abriss (E)** Einstieg 1.416,3 · Stop 1.442,4 (+1,8 %) · Ziel 1.335,7
+
+## Korb-Konto: 10 Coins gleichzeitig
+
+Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
+
+Bestanden 0 · nicht bestanden 0 · Versuch 1 · Equity 4.992 $ · offen: Short FIL, INJ, CRV, ARB, LINK, TAO, DOGE, SOL, LDO, ETC seit 11.12., 09:00
+
+
