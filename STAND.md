@@ -1,10 +1,10 @@
 # Demo-Konten
 
-Stand 12.12. 04:20 Uhr, letzte Kerze bis 12.12. 04:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 12.12. 06:14 Uhr, letzte Kerze bis 12.12. 06:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
-| Vollgas (Hauptkonto) | A15, C, G, E, B | 0 | 2 | 3 | 4.993 $ | AVAX Short seit 10.12. 16:00 |
+| Vollgas (Hauptkonto) | A15, C, G, E, B | 0 | 3 | 4 | 4.996 $ | AVAX Long seit 12.12. 06:00 |
 | Schnell auf allen Coins | A15, C, alle Coins | 0 | 2 | 3 | 5.000 $ | – |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 0 | 1 | 5.000 $ | – |
@@ -17,6 +17,8 @@ Stand 12.12. 04:20 Uhr, letzte Kerze bis 12.12. 04:00 Uhr. Start aller Konten: 0
 
 ## Letzte Meldungen des Hauptkontos
 
+- 12.12. 06:14: **Demo: AVAX Long eröffnet · Wochenhoch (G)** Einstieg 5,9706 · Stop 5,8769 (−1,6 %) · Ziel 6,2614
+- 12.12. 06:14: **Demo: Versuch 3 geplatzt · AVAX Short −158 $** Ausstieg 5,7703 · −1,05 R · Dauer 37 h · Abriss (E)
 - 10.12. 16:37: **Demo: AVAX Short eröffnet · Abriss (E)** Einstieg 5,6714 · Stop 5,7703 (+1,7 %) · Ziel 5,3655
 - 09.12. 17:37: **Demo: Versuch 2 geplatzt · HBAR Short −155 $** Ausstieg 0,048629 · −1,04 R · Dauer 16 h · Bruch (B)
 - 09.12. 00:53: **Demo: HBAR Short eröffnet · Bruch (B)** Einstieg 0,047820 · Stop 0,048629 (+1,7 %) · Ziel 0,045317
@@ -27,8 +29,9 @@ Stand 12.12. 04:20 Uhr, letzte Kerze bis 12.12. 04:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 1 · nicht bestanden 3 · Versuch 5 · Equity 4.892 $ · offen: Short ARB, INJ, DOGE, CRV, LINK, FIL, LDO, SOL, TAO, UNI seit 11.12., 20:00
+Bestanden 1 · nicht bestanden 4 · Versuch 6 · Equity 4.992 $ · offen: Long AAVE, ASTER, LTC, AVAX, BCH, DOT, BTC, HBAR, XRP, SUI seit 12.12., 06:00
 
+- Versuch 5: geplatzt (Short, 12.12., 05:00, Equity 4.850 $)
 - Versuch 4: geplatzt (Short, 11.12., 19:00, Equity 4.850 $)
 - Versuch 3: bestanden (Short, 11.12., 16:00, Equity 5.452 $)
 - Versuch 2: geplatzt (Short, 11.12., 12:00, Equity 4.850 $)
