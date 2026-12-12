@@ -1,60 +1,26 @@
 {
  "v": 1,
- "lauf": "2026-12-12T05:14:36.633Z",
- "letzteKerze": "2026-12-12T04:00:00.000Z",
+ "lauf": "2026-12-12T07:17:06.884Z",
+ "letzteKerze": "2026-12-12T06:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4996.2735765677235,
+    "balance": 5000,
     "dayFloor": 4850,
     "dayId": 20799,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 4,
+    "attempt": 5,
     "passes": 0,
-    "fails": 3,
-    "trades": 1,
-    "syms": [
-     "AVAX"
-    ],
-    "attemptStart": "2026-12-12T04:00:00.000Z",
-    "lastBar": 1797048000000
+    "fails": 4,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-12T06:00:00.000Z",
+    "lastBar": 1797055200000
    },
-   "pos": [
-    {
-     "id": "4-AVAX-1797048000000",
-     "attempt": 4,
-     "sym": "AVAX",
-     "side": 1,
-     "setup": "G",
-     "tested": true,
-     "entry": 5.9706,
-     "stop": 5.876854237380461,
-     "stop0": 5.876854237380461,
-     "s": 0.015701229795923234,
-     "qty": 1560.3220079542643,
-     "notional": 9316.058580691732,
-     "feeSide": 0.0004,
-     "lev": 5,
-     "riskUsd": 150,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 7,
-     "maxHold": 168,
-     "feeOpen": 3.7264234322766927,
-     "fund": 0,
-     "hh": 5.9706,
-     "age": 0,
-     "lastc": 5.9706,
-     "be": false,
-     "ts": "2026-12-12T05:00:00.000Z",
-     "status": "offen",
-     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen."
-    }
-   ]
+   "pos": []
   },
   "k2": {
    "acc": {
@@ -71,7 +37,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-12T03:00:00.000Z",
-    "lastBar": 1797048000000
+    "lastBar": 1797055200000
    },
    "pos": []
   },
@@ -90,7 +56,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797048000000
+    "lastBar": 1797055200000
    },
    "pos": []
   },
@@ -109,7 +75,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797048000000
+    "lastBar": 1797055200000
    },
    "pos": []
   },
@@ -128,7 +94,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797048000000
+    "lastBar": 1797055200000
    },
    "pos": []
   },
@@ -147,7 +113,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797048000000
+    "lastBar": 1797055200000
    },
    "pos": []
   },
@@ -166,7 +132,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797048000000
+    "lastBar": 1797055200000
    },
    "pos": []
   },
@@ -185,7 +151,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-11T16:00:00.000Z",
-    "lastBar": 1797048000000
+    "lastBar": 1797055200000
    },
    "pos": []
   },
@@ -204,7 +170,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797048000000
+    "lastBar": 1797055200000
    },
    "pos": []
   },
@@ -223,7 +189,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797048000000
+    "lastBar": 1797055200000
    },
    "pos": []
   }
@@ -270,6 +236,12 @@
    "titel": "Demo: AVAX Long eröffnet · Wochenhoch (G)",
    "text": "Einstieg 5,9706 · Stop 5,8769 (−1,6 %) · Ziel 6,2614\n1.560 Stück = 9.316 $ · Risiko 150 $ · Versuch 4 · seit 12.12. 06:00 Uhr\nSchluss über 7-Tage-Hoch mit doppeltem Volumen. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
    "zeit": "12.12. 06:14",
+   "mail": true
+  },
+  {
+   "titel": "Demo: Versuch 4 geplatzt · AVAX Long −154 $",
+   "text": "Ausstieg 5,8769 · −1,02 R · Dauer 1 h · Wochenhoch (G)\nKonto 4.846 $ nach 1 Trade in 2 h. Bilanz: 0 bestanden, 4 geplatzt. Der nächste Versuch läuft.",
+   "zeit": "12.12. 08:17",
    "mail": true
   }
  ],
@@ -759,6 +731,15 @@
    "kurs": 0.10212,
    "stop": 0.10492822611124233,
    "top": false
+  },
+  {
+   "k": "1797051600000-ARB-E",
+   "zeit": "2026-12-12T06:00:00.000Z",
+   "coin": "ARB",
+   "setup": "E",
+   "kurs": 0.10073,
+   "stop": 0.10315395461215121,
+   "top": true
   }
  ]
 }
