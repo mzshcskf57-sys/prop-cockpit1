@@ -1,10 +1,10 @@
 # Demo-Konten
 
-Stand 13.12. 06:56 Uhr, letzte Kerze bis 13.12. 06:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 13.12. 08:47 Uhr, letzte Kerze bis 13.12. 08:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
-| Vollgas (Hauptkonto) | A15, C, G, E, B | 0 | 4 | 5 | 5.000 $ | – |
+| Vollgas (Hauptkonto) | A15, C, G, E, B | 0 | 4 | 5 | 4.996 $ | ETC Long seit 13.12. 07:00 |
 | Schnell auf allen Coins | A15, C, alle Coins | 0 | 2 | 3 | 5.000 $ | – |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 0 | 1 | 5.000 $ | – |
@@ -17,6 +17,7 @@ Stand 13.12. 06:56 Uhr, letzte Kerze bis 13.12. 06:00 Uhr. Start aller Konten: 0
 
 ## Letzte Meldungen des Hauptkontos
 
+- 13.12. 08:47: **Demo: ETC Long eröffnet · Wochenhoch (G)** Einstieg 4,9200 · Stop 4,8486 (−1,5 %) · Ziel 5,1421
 - 12.12. 08:17: **Demo: Versuch 4 geplatzt · AVAX Long −154 $** Ausstieg 5,8769 · −1,02 R · Dauer 1 h · Wochenhoch (G)
 - 12.12. 06:14: **Demo: AVAX Long eröffnet · Wochenhoch (G)** Einstieg 5,9706 · Stop 5,8769 (−1,6 %) · Ziel 6,2614
 - 12.12. 06:14: **Demo: Versuch 3 geplatzt · AVAX Short −158 $** Ausstieg 5,7703 · −1,05 R · Dauer 37 h · Abriss (E)
@@ -30,10 +31,10 @@ Stand 13.12. 06:56 Uhr, letzte Kerze bis 13.12. 06:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 1 · nicht bestanden 5 · Versuch 7 · Equity 5.408 $ · offen: Long AAVE, LTC, BCH, ASTER, DOT, AVAX, ETC, BTC, TRX, ETH seit 12.12., 10:00
+Bestanden 2 · nicht bestanden 5 · Versuch 8 · Equity 4.992 $ · offen: Long LTC, AAVE, ETC, BCH, BTC, DOT, AVAX, ETH, XRP, DOGE seit 13.12., 08:00
 
+- Versuch 7: bestanden (Long, 13.12., 07:00, Equity 5.613 $)
 - Versuch 6: geplatzt (Long, 12.12., 09:00, Equity 4.850 $)
 - Versuch 5: geplatzt (Short, 12.12., 05:00, Equity 4.850 $)
 - Versuch 4: geplatzt (Short, 11.12., 19:00, Equity 4.850 $)
 - Versuch 3: bestanden (Short, 11.12., 16:00, Equity 5.452 $)
-- Versuch 2: geplatzt (Short, 11.12., 12:00, Equity 4.850 $)
