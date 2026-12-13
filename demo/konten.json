@@ -1,62 +1,26 @@
 {
  "v": 1,
- "lauf": "2026-12-13T07:47:53.225Z",
- "letzteKerze": "2026-12-13T06:00:00.000Z",
+ "lauf": "2026-12-13T09:40:10.564Z",
+ "letzteKerze": "2026-12-13T08:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4995.834533425745,
+    "balance": 5000,
     "dayFloor": 4850,
     "dayId": 20800,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 5,
-    "passes": 0,
+    "attempt": 6,
+    "passes": 1,
     "fails": 4,
-    "trades": 1,
-    "syms": [
-     "ETC"
-    ],
-    "attemptStart": "2026-12-12T06:00:00.000Z",
-    "lastBar": 1797141600000
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-13T09:00:00.000Z",
+    "lastBar": 1797148800000
    },
-   "pos": [
-    {
-     "id": "5-ETC-1797138000000",
-     "attempt": 5,
-     "sym": "ETC",
-     "side": 1,
-     "setup": "G",
-     "tested": false,
-     "entry": 4.92,
-     "stop": 4.8486119423284455,
-     "stop0": 4.8486119423284455,
-     "s": 0.014509767819421631,
-     "qty": 2044.8209017939919,
-     "notional": 10060.51883682644,
-     "feeSide": 0.0004,
-     "lev": 5,
-     "riskUsd": 150,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 7,
-     "maxHold": 168,
-     "feeOpen": 4.024207534730577,
-     "fund": 0.14125903952466892,
-     "hh": 5.0445,
-     "age": 1,
-     "lastc": 5.0241,
-     "be": false,
-     "ts": "2026-12-13T06:00:00.000Z",
-     "status": "offen",
-     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet.",
-     "_adv": 4.9064,
-     "_fav": 5.0445
-    }
-   ]
+   "pos": []
   },
   "k2": {
    "acc": {
@@ -73,7 +37,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-12T03:00:00.000Z",
-    "lastBar": 1797141600000
+    "lastBar": 1797148800000
    },
    "pos": []
   },
@@ -92,7 +56,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797141600000
+    "lastBar": 1797148800000
    },
    "pos": []
   },
@@ -111,7 +75,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797141600000
+    "lastBar": 1797148800000
    },
    "pos": []
   },
@@ -130,7 +94,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797141600000
+    "lastBar": 1797148800000
    },
    "pos": []
   },
@@ -149,7 +113,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797141600000
+    "lastBar": 1797148800000
    },
    "pos": []
   },
@@ -168,7 +132,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797141600000
+    "lastBar": 1797148800000
    },
    "pos": []
   },
@@ -187,7 +151,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-11T16:00:00.000Z",
-    "lastBar": 1797141600000
+    "lastBar": 1797148800000
    },
    "pos": []
   },
@@ -206,7 +170,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797141600000
+    "lastBar": 1797148800000
    },
    "pos": []
   },
@@ -225,7 +189,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797141600000
+    "lastBar": 1797148800000
    },
    "pos": []
   }
@@ -284,6 +248,12 @@
    "titel": "Demo: ETC Long eröffnet · Wochenhoch (G)",
    "text": "Einstieg 4,9200 · Stop 4,8486 (−1,5 %) · Ziel 5,1421\n2.045 Stück = 10.061 $ · Risiko 150 $ · Versuch 5 · seit 13.12. 07:00 Uhr\nSchluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
    "zeit": "13.12. 08:47",
+   "mail": true
+  },
+  {
+   "titel": "Demo: Versuch 5 BESTANDEN · ETC Long +446 $",
+   "text": "Ausstieg 5,1422 · +2,97 R · Dauer 3 h · Wochenhoch (G)\nKonto 5.450 $ nach 1 Trade in 27 h. Bilanz: 1 bestanden, 4 geplatzt. Der nächste Versuch läuft.",
+   "zeit": "13.12. 10:40",
    "mail": true
   }
  ],
@@ -826,6 +796,15 @@
    "setup": "G",
    "kurs": 4.92,
    "stop": 4.8486119423284455,
+   "top": true
+  },
+  {
+   "k": "1797148800000-ETC-E",
+   "zeit": "2026-12-13T09:00:00.000Z",
+   "coin": "ETC",
+   "setup": "E",
+   "kurs": 4.8724,
+   "stop": 4.989011338449127,
    "top": true
   }
  ]
