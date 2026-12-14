@@ -1,15 +1,15 @@
 {
  "v": 1,
- "lauf": "2026-12-14T01:17:05.471Z",
- "letzteKerze": "2026-12-14T00:00:00.000Z",
+ "lauf": "2026-12-14T03:30:20.163Z",
+ "letzteKerze": "2026-12-14T02:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4991.983728689814,
-    "dayFloor": 4850,
-    "dayId": 20800,
+    "balance": 4991.614118860631,
+    "dayFloor": 4842.2242168291195,
+    "dayId": 20801,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 6,
@@ -20,7 +20,7 @@
      "BTC"
     ],
     "attemptStart": "2026-12-13T09:00:00.000Z",
-    "lastBar": 1797206400000
+    "lastBar": 1797213600000
    },
    "pos": [
     {
@@ -45,16 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 5.405974512033315,
-     "fund": 2.6102967981511345,
-     "hh": 47410,
-     "age": 14,
-     "lastc": 47700,
+     "fund": 2.979906627333792,
+     "hh": 47107,
+     "age": 16,
+     "lastc": 47664,
      "be": false,
      "ts": "2026-12-13T11:00:00.000Z",
      "status": "offen",
      "note": "Große rote Kerze, Schluss am Tief.",
-     "_adv": 47999,
-     "_fav": 47545
+     "_adv": 47872,
+     "_fav": 47107
     }
    ]
   },
@@ -64,7 +64,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20800,
+    "dayId": 20801,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 3,
@@ -73,7 +73,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-12T03:00:00.000Z",
-    "lastBar": 1797206400000
+    "lastBar": 1797213600000
    },
    "pos": []
   },
@@ -83,7 +83,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20800,
+    "dayId": 20801,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 1,
@@ -92,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797206400000
+    "lastBar": 1797213600000
    },
    "pos": []
   },
@@ -102,7 +102,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20800,
+    "dayId": 20801,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 1,
@@ -111,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797206400000
+    "lastBar": 1797213600000
    },
    "pos": []
   },
@@ -121,7 +121,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20800,
+    "dayId": 20801,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 1,
@@ -130,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797206400000
+    "lastBar": 1797213600000
    },
    "pos": []
   },
@@ -140,7 +140,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20800,
+    "dayId": 20801,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 1,
@@ -149,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797206400000
+    "lastBar": 1797213600000
    },
    "pos": []
   },
@@ -159,7 +159,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20800,
+    "dayId": 20801,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 1,
@@ -168,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797206400000
+    "lastBar": 1797213600000
    },
    "pos": []
   },
@@ -178,7 +178,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20800,
+    "dayId": 20801,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 4,
@@ -187,7 +187,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-11T16:00:00.000Z",
-    "lastBar": 1797206400000
+    "lastBar": 1797213600000
    },
    "pos": []
   },
@@ -197,7 +197,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20800,
+    "dayId": 20801,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 1,
@@ -206,7 +206,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797206400000
+    "lastBar": 1797213600000
    },
    "pos": []
   },
@@ -216,7 +216,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20800,
+    "dayId": 20801,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 1,
@@ -225,7 +225,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797206400000
+    "lastBar": 1797213600000
    },
    "pos": []
   }
@@ -946,6 +946,15 @@
    "setup": "E",
    "kurs": 0.024035,
    "stop": 0.024387269232496848,
+   "top": false
+  },
+  {
+   "k": "1797210000000-PNUT-E",
+   "zeit": "2026-12-14T02:00:00.000Z",
+   "coin": "PNUT",
+   "setup": "E",
+   "kurs": 0.02233,
+   "stop": 0.022644994385610337,
    "top": false
   }
  ]
