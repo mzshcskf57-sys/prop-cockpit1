@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-14T08:01:23.726Z",
- "letzteKerze": "2026-12-14T06:00:00.000Z",
+ "lauf": "2026-12-14T10:20:51.170Z",
+ "letzteKerze": "2026-12-14T09:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4990.875191633614,
+    "balance": 4990.324707167155,
     "dayFloor": 4842.2242168291195,
     "dayId": 20801,
     "staticFloor": 4850,
@@ -20,7 +20,7 @@
      "BTC"
     ],
     "attemptStart": "2026-12-13T09:00:00.000Z",
-    "lastBar": 1797228000000
+    "lastBar": 1797238800000
    },
    "pos": [
     {
@@ -45,16 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 5.405974512033315,
-     "fund": 3.7188338543512507,
-     "hh": 47107,
-     "age": 20,
-     "lastc": 47446,
+     "fund": 4.269318320810047,
+     "hh": 46756,
+     "age": 23,
+     "lastc": 46837,
      "be": false,
      "ts": "2026-12-13T11:00:00.000Z",
      "status": "offen",
      "note": "Große rote Kerze, Schluss am Tief.",
-     "_adv": 47657,
-     "_fav": 47439
+     "_adv": 47071,
+     "_fav": 46756
     }
    ]
   },
@@ -73,7 +73,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-12T03:00:00.000Z",
-    "lastBar": 1797228000000
+    "lastBar": 1797238800000
    },
    "pos": []
   },
@@ -92,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797228000000
+    "lastBar": 1797238800000
    },
    "pos": []
   },
@@ -111,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797228000000
+    "lastBar": 1797238800000
    },
    "pos": []
   },
@@ -130,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797228000000
+    "lastBar": 1797238800000
    },
    "pos": []
   },
@@ -149,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797228000000
+    "lastBar": 1797238800000
    },
    "pos": []
   },
@@ -168,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797228000000
+    "lastBar": 1797238800000
    },
    "pos": []
   },
@@ -187,7 +187,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-11T16:00:00.000Z",
-    "lastBar": 1797228000000
+    "lastBar": 1797238800000
    },
    "pos": []
   },
@@ -206,7 +206,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797228000000
+    "lastBar": 1797238800000
    },
    "pos": []
   },
@@ -214,7 +214,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 5000,
+    "balance": 4997.506678660345,
     "dayFloor": 4850,
     "dayId": 20801,
     "staticFloor": 4850,
@@ -222,12 +222,46 @@
     "attempt": 1,
     "passes": 0,
     "fails": 0,
-    "trades": 0,
-    "syms": [],
+    "trades": 1,
+    "syms": [
+     "TRUMP"
+    ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797228000000
+    "lastBar": 1797238800000
    },
-   "pos": []
+   "pos": [
+    {
+     "id": "k10-1-TRUMP-1797238800000",
+     "attempt": 1,
+     "sym": "TRUMP",
+     "side": 1,
+     "setup": "G",
+     "tested": false,
+     "entry": 0.80824,
+     "stop": 0.7891135767725921,
+     "stop0": 0.7891135767725921,
+     "s": 0.023664286879402002,
+     "qty": 7712.19359242087,
+     "notional": 6233.303349138244,
+     "feeSide": 0.0004,
+     "lev": 5,
+     "riskUsd": 150,
+     "tp": null,
+     "tpR": null,
+     "beAt": 0,
+     "rules": 7,
+     "maxHold": 168,
+     "feeOpen": 2.4933213396552976,
+     "fund": 0,
+     "hh": 0.80824,
+     "age": 0,
+     "lastc": 0.80824,
+     "be": false,
+     "ts": "2026-12-14T10:00:00.000Z",
+     "status": "offen",
+     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet."
+    }
+   ]
   }
  },
  "queue": [],
@@ -956,6 +990,24 @@
    "kurs": 0.02233,
    "stop": 0.022644994385610337,
    "top": false
+  },
+  {
+   "k": "1797231600000-APT-E",
+   "zeit": "2026-12-14T08:00:00.000Z",
+   "coin": "APT",
+   "setup": "E",
+   "kurs": 0.3339,
+   "stop": 0.3393631045790825,
+   "top": true
+  },
+  {
+   "k": "1797238800000-TRUMP-G",
+   "zeit": "2026-12-14T10:00:00.000Z",
+   "coin": "TRUMP",
+   "setup": "G",
+   "kurs": 0.80824,
+   "stop": 0.7891135767725921,
+   "top": true
   }
  ]
 }
