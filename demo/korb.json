@@ -1,9 +1,9 @@
 {
  "acc": {
   "bal": 5000,
-  "attempt": 12,
+  "attempt": 13,
   "passes": 2,
-  "fails": 9,
+  "fails": 10,
   "dayFloor": 4850,
   "day": 20801
  },
@@ -107,11 +107,20 @@
    "ende": "2026-12-14T14:00:00.000Z",
    "seite": "Short",
    "coins": "INJ SOL LDO APT LINK DOGE ADA ARB HBAR TAO"
+  },
+  {
+   "n": 12,
+   "res": "geplatzt",
+   "eq": 4850,
+   "start": "2026-12-14T15:00:00.000Z",
+   "ende": "2026-12-14T16:00:00.000Z",
+   "seite": "Long",
+   "coins": "LTC DOT TRUMP AAVE TRX TAO ASTER UNI AVAX ETC"
   }
  ],
  "queue": [],
- "lastBar": 1797253200000,
- "side": "Short",
- "openT": 1797242400000,
+ "lastBar": 1797260400000,
+ "side": "Long",
+ "openT": 1797260400000,
  "start": 1796972400000
 }

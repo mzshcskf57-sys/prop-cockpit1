@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-14T14:50:19.298Z",
- "letzteKerze": "2026-12-14T13:00:00.000Z",
+ "lauf": "2026-12-14T16:31:29.434Z",
+ "letzteKerze": "2026-12-14T15:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4989.593862742593,
+    "balance": 4989.228846035114,
     "dayFloor": 4842.2242168291195,
     "dayId": 20801,
     "staticFloor": 4850,
@@ -20,7 +20,7 @@
      "BTC"
     ],
     "attemptStart": "2026-12-13T09:00:00.000Z",
-    "lastBar": 1797253200000
+    "lastBar": 1797260400000
    },
    "pos": [
     {
@@ -45,16 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 5.405974512033315,
-     "fund": 5.000162745372756,
-     "hh": 46662,
-     "age": 27,
-     "lastc": 46871,
+     "fund": 5.365179452851749,
+     "hh": 46577,
+     "age": 29,
+     "lastc": 46975,
      "be": false,
      "ts": "2026-12-13T11:00:00.000Z",
      "status": "offen",
      "note": "Große rote Kerze, Schluss am Tief.",
-     "_adv": 47102,
-     "_fav": 46662
+     "_adv": 47290,
+     "_fav": 46622
     }
    ]
   },
@@ -73,7 +73,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-12T03:00:00.000Z",
-    "lastBar": 1797253200000
+    "lastBar": 1797260400000
    },
    "pos": []
   },
@@ -92,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797253200000
+    "lastBar": 1797260400000
    },
    "pos": []
   },
@@ -111,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797253200000
+    "lastBar": 1797260400000
    },
    "pos": []
   },
@@ -130,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797253200000
+    "lastBar": 1797260400000
    },
    "pos": []
   },
@@ -149,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797253200000
+    "lastBar": 1797260400000
    },
    "pos": []
   },
@@ -168,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797253200000
+    "lastBar": 1797260400000
    },
    "pos": []
   },
@@ -176,7 +176,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 5000,
+    "balance": 4996.404341447276,
     "dayFloor": 4850,
     "dayId": 20801,
     "staticFloor": 4850,
@@ -184,12 +184,46 @@
     "attempt": 4,
     "passes": 0,
     "fails": 3,
-    "trades": 0,
-    "syms": [],
+    "trades": 1,
+    "syms": [
+     "CRV"
+    ],
     "attemptStart": "2026-12-11T16:00:00.000Z",
-    "lastBar": 1797253200000
+    "lastBar": 1797260400000
    },
-   "pos": []
+   "pos": [
+    {
+     "id": "k8-4-CRV-1797260400000",
+     "attempt": 4,
+     "sym": "CRV",
+     "side": -1,
+     "setup": "B",
+     "tested": false,
+     "entry": 0.12228,
+     "stop": 0.12427154870905185,
+     "stop0": 0.12427154870905185,
+     "s": 0.016286790227771138,
+     "qty": 73512.8097956372,
+     "notional": 8989.146381810517,
+     "feeSide": 0.0004,
+     "lev": 5,
+     "riskUsd": 150,
+     "tp": null,
+     "tpR": null,
+     "beAt": 0,
+     "rules": 6,
+     "maxHold": 168,
+     "feeOpen": 3.5956585527242066,
+     "fund": 0,
+     "hh": 0.12228,
+     "age": 0,
+     "lastc": 0.12228,
+     "be": false,
+     "ts": "2026-12-14T16:00:00.000Z",
+     "status": "offen",
+     "note": "Schluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet."
+    }
+   ]
   },
   "k9": {
    "acc": {
@@ -206,7 +240,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797253200000
+    "lastBar": 1797260400000
    },
    "pos": []
   },
@@ -214,56 +248,20 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.157609546769,
+    "balance": 5000,
     "dayFloor": 4850,
     "dayId": 20801,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 1,
+    "attempt": 2,
     "passes": 0,
-    "fails": 0,
-    "trades": 1,
-    "syms": [
-     "TRUMP"
-    ],
-    "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797253200000
+    "fails": 1,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-14T16:00:00.000Z",
+    "lastBar": 1797260400000
    },
-   "pos": [
-    {
-     "id": "k10-1-TRUMP-1797238800000",
-     "attempt": 1,
-     "sym": "TRUMP",
-     "side": 1,
-     "setup": "G",
-     "tested": false,
-     "entry": 0.80824,
-     "stop": 0.7891135767725921,
-     "stop0": 0.7891135767725921,
-     "s": 0.023664286879402002,
-     "qty": 7712.19359242087,
-     "notional": 6233.303349138244,
-     "feeSide": 0.0004,
-     "lev": 5,
-     "riskUsd": 150,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 7,
-     "maxHold": 168,
-     "feeOpen": 2.4933213396552976,
-     "fund": 0.3490691135753136,
-     "hh": 0.85809,
-     "age": 4,
-     "lastc": 0.80807,
-     "be": false,
-     "ts": "2026-12-14T10:00:00.000Z",
-     "status": "offen",
-     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet.",
-     "_adv": 0.79708,
-     "_fav": 0.8274
-    }
-   ]
+   "pos": []
   }
  },
  "queue": [],
@@ -1019,6 +1017,78 @@
    "kurs": 157.72,
    "stop": 154.66670661533848,
    "top": true
+  },
+  {
+   "k": "1797256800000-ZEC-B",
+   "zeit": "2026-12-14T15:00:00.000Z",
+   "coin": "ZEC",
+   "setup": "B",
+   "kurs": 698.11,
+   "stop": 711.9566504159264,
+   "top": false
+  },
+  {
+   "k": "1797260400000-CRV-B",
+   "zeit": "2026-12-14T16:00:00.000Z",
+   "coin": "CRV",
+   "setup": "B",
+   "kurs": 0.12228,
+   "stop": 0.12427154870905185,
+   "top": true
+  },
+  {
+   "k": "1797260400000-CRV-E",
+   "zeit": "2026-12-14T16:00:00.000Z",
+   "coin": "CRV",
+   "setup": "E",
+   "kurs": 0.12228,
+   "stop": 0.12427154870905185,
+   "top": true
+  },
+  {
+   "k": "1797260400000-TRX-C",
+   "zeit": "2026-12-14T16:00:00.000Z",
+   "coin": "TRX",
+   "setup": "C",
+   "kurs": 0.27898,
+   "stop": 0.2780554347633387,
+   "top": true
+  },
+  {
+   "k": "1797260400000-NEAR-B",
+   "zeit": "2026-12-14T16:00:00.000Z",
+   "coin": "NEAR",
+   "setup": "B",
+   "kurs": 2.4492,
+   "stop": 2.4997883635952913,
+   "top": false
+  },
+  {
+   "k": "1797260400000-NEAR-E",
+   "zeit": "2026-12-14T16:00:00.000Z",
+   "coin": "NEAR",
+   "setup": "E",
+   "kurs": 2.4492,
+   "stop": 2.4997883635952913,
+   "top": false
+  },
+  {
+   "k": "1797260400000-S-E",
+   "zeit": "2026-12-14T16:00:00.000Z",
+   "coin": "S",
+   "setup": "E",
+   "kurs": 0.024008,
+   "stop": 0.02434871106766844,
+   "top": false
+  },
+  {
+   "k": "1797260400000-WIF-E",
+   "zeit": "2026-12-14T16:00:00.000Z",
+   "coin": "WIF",
+   "setup": "E",
+   "kurs": 0.11137,
+   "stop": 0.11313334698982384,
+   "top": false
   }
  ]
 }
