@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-14T12:32:55.871Z",
- "letzteKerze": "2026-12-14T11:00:00.000Z",
+ "lauf": "2026-12-14T14:50:19.298Z",
+ "letzteKerze": "2026-12-14T13:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4989.9591484869115,
+    "balance": 4989.593862742593,
     "dayFloor": 4842.2242168291195,
     "dayId": 20801,
     "staticFloor": 4850,
@@ -20,7 +20,7 @@
      "BTC"
     ],
     "attemptStart": "2026-12-13T09:00:00.000Z",
-    "lastBar": 1797246000000
+    "lastBar": 1797253200000
    },
    "pos": [
     {
@@ -45,16 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 5.405974512033315,
-     "fund": 4.634877001053734,
-     "hh": 46669,
-     "age": 25,
-     "lastc": 46885,
+     "fund": 5.000162745372756,
+     "hh": 46662,
+     "age": 27,
+     "lastc": 46871,
      "be": false,
      "ts": "2026-12-13T11:00:00.000Z",
      "status": "offen",
      "note": "Große rote Kerze, Schluss am Tief.",
-     "_adv": 46998,
-     "_fav": 46669
+     "_adv": 47102,
+     "_fav": 46662
     }
    ]
   },
@@ -73,7 +73,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-12T03:00:00.000Z",
-    "lastBar": 1797246000000
+    "lastBar": 1797253200000
    },
    "pos": []
   },
@@ -92,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797246000000
+    "lastBar": 1797253200000
    },
    "pos": []
   },
@@ -111,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797246000000
+    "lastBar": 1797253200000
    },
    "pos": []
   },
@@ -130,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797246000000
+    "lastBar": 1797253200000
    },
    "pos": []
   },
@@ -149,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797246000000
+    "lastBar": 1797253200000
    },
    "pos": []
   },
@@ -168,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797246000000
+    "lastBar": 1797253200000
    },
    "pos": []
   },
@@ -187,7 +187,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-11T16:00:00.000Z",
-    "lastBar": 1797246000000
+    "lastBar": 1797253200000
    },
    "pos": []
   },
@@ -206,7 +206,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797246000000
+    "lastBar": 1797253200000
    },
    "pos": []
   },
@@ -214,7 +214,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.329155821344,
+    "balance": 4997.157609546769,
     "dayFloor": 4850,
     "dayId": 20801,
     "staticFloor": 4850,
@@ -227,7 +227,7 @@
      "TRUMP"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797246000000
+    "lastBar": 1797253200000
    },
    "pos": [
     {
@@ -252,16 +252,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 2.4933213396552976,
-     "fund": 0.17752283899988008,
+     "fund": 0.3490691135753136,
      "hh": 0.85809,
-     "age": 2,
-     "lastc": 0.82364,
+     "age": 4,
+     "lastc": 0.80807,
      "be": false,
      "ts": "2026-12-14T10:00:00.000Z",
      "status": "offen",
      "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet.",
-     "_adv": 0.81355,
-     "_fav": 0.85154
+     "_adv": 0.79708,
+     "_fav": 0.8274
     }
    ]
   }
@@ -1009,6 +1009,15 @@
    "setup": "G",
    "kurs": 0.80824,
    "stop": 0.7891135767725921,
+   "top": true
+  },
+  {
+   "k": "1797253200000-TAO-G",
+   "zeit": "2026-12-14T14:00:00.000Z",
+   "coin": "TAO",
+   "setup": "G",
+   "kurs": 157.72,
+   "stop": 154.66670661533848,
    "top": true
   }
  ]
