@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-15T05:33:37.157Z",
- "letzteKerze": "2026-12-15T04:00:00.000Z",
+ "lauf": "2026-12-15T07:39:49.132Z",
+ "letzteKerze": "2026-12-15T06:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4996.08,
+    "balance": 4995.8149369247085,
     "dayFloor": 4850,
     "dayId": 20802,
     "staticFloor": 4850,
@@ -20,7 +20,7 @@
      "BNB"
     ],
     "attemptStart": "2026-12-14T23:00:00.000Z",
-    "lastBar": 1797307200000
+    "lastBar": 1797314400000
    },
    "pos": [
     {
@@ -45,14 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 3.9200000000000004,
-     "fund": 0,
-     "hh": 429.13,
-     "age": 0,
-     "lastc": 429.13,
+     "fund": 0.2650630752918696,
+     "hh": 418.6,
+     "age": 2,
+     "lastc": 418.96,
      "be": false,
      "ts": "2026-12-15T05:00:00.000Z",
      "status": "offen",
-     "note": "Schluss unter 48-h-Tief im Abwärtstrend."
+     "note": "Schluss unter 48-h-Tief im Abwärtstrend.",
+     "_adv": 425.24,
+     "_fav": 418.6
     }
    ]
   },
@@ -71,7 +73,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-12T03:00:00.000Z",
-    "lastBar": 1797307200000
+    "lastBar": 1797314400000
    },
    "pos": []
   },
@@ -90,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797307200000
+    "lastBar": 1797314400000
    },
    "pos": []
   },
@@ -109,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797307200000
+    "lastBar": 1797314400000
    },
    "pos": []
   },
@@ -128,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797307200000
+    "lastBar": 1797314400000
    },
    "pos": []
   },
@@ -147,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797307200000
+    "lastBar": 1797314400000
    },
    "pos": []
   },
@@ -166,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797307200000
+    "lastBar": 1797314400000
    },
    "pos": []
   },
@@ -174,7 +176,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4996.08,
+    "balance": 4995.8149369247085,
     "dayFloor": 4850,
     "dayId": 20802,
     "staticFloor": 4850,
@@ -187,7 +189,7 @@
      "BNB"
     ],
     "attemptStart": "2026-12-14T23:00:00.000Z",
-    "lastBar": 1797307200000
+    "lastBar": 1797314400000
    },
    "pos": [
     {
@@ -212,14 +214,16 @@
      "rules": 6,
      "maxHold": 168,
      "feeOpen": 3.9200000000000004,
-     "fund": 0,
-     "hh": 429.13,
-     "age": 0,
-     "lastc": 429.13,
+     "fund": 0.2650630752918696,
+     "hh": 418.6,
+     "age": 2,
+     "lastc": 418.96,
      "be": false,
      "ts": "2026-12-15T05:00:00.000Z",
      "status": "offen",
-     "note": "Schluss unter 48-h-Tief im Abwärtstrend."
+     "note": "Schluss unter 48-h-Tief im Abwärtstrend.",
+     "_adv": 425.24,
+     "_fav": 418.6
     }
    ]
   },
@@ -238,7 +242,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797307200000
+    "lastBar": 1797314400000
    },
    "pos": []
   },
@@ -257,7 +261,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-14T16:00:00.000Z",
-    "lastBar": 1797307200000
+    "lastBar": 1797314400000
    },
    "pos": []
   }
@@ -2043,6 +2047,150 @@
    "setup": "B",
    "kurs": 429.13,
    "stop": 434.9291328624822,
+   "top": true
+  },
+  {
+   "k": "1797310800000-ONDO-B",
+   "zeit": "2026-12-15T06:00:00.000Z",
+   "coin": "ONDO",
+   "setup": "B",
+   "kurs": 0.19887,
+   "stop": 0.20261176722383584,
+   "top": false
+  },
+  {
+   "k": "1797310800000-BNB-B",
+   "zeit": "2026-12-15T06:00:00.000Z",
+   "coin": "BNB",
+   "setup": "B",
+   "kurs": 425.17,
+   "stop": 431.2084805151621,
+   "top": true
+  },
+  {
+   "k": "1797310800000-PNUT-B",
+   "zeit": "2026-12-15T06:00:00.000Z",
+   "coin": "PNUT",
+   "setup": "B",
+   "kurs": 0.021,
+   "stop": 0.021381040393955077,
+   "top": false
+  },
+  {
+   "k": "1797310800000-TIA-E",
+   "zeit": "2026-12-15T06:00:00.000Z",
+   "coin": "TIA",
+   "setup": "E",
+   "kurs": 0.22445,
+   "stop": 0.23029233764814394,
+   "top": false
+  },
+  {
+   "k": "1797314400000-ASTER-B",
+   "zeit": "2026-12-15T07:00:00.000Z",
+   "coin": "ASTER",
+   "setup": "B",
+   "kurs": 0.3704,
+   "stop": 0.37685118160510345,
+   "top": true
+  },
+  {
+   "k": "1797314400000-ONDO-B",
+   "zeit": "2026-12-15T07:00:00.000Z",
+   "coin": "ONDO",
+   "setup": "B",
+   "kurs": 0.19842,
+   "stop": 0.20212699813641902,
+   "top": false
+  },
+  {
+   "k": "1797314400000-PEPE-B",
+   "zeit": "2026-12-15T07:00:00.000Z",
+   "coin": "PEPE",
+   "setup": "B",
+   "kurs": 0.000003394,
+   "stop": 0.000003456302336016239,
+   "top": false
+  },
+  {
+   "k": "1797314400000-BNB-B",
+   "zeit": "2026-12-15T07:00:00.000Z",
+   "coin": "BNB",
+   "setup": "B",
+   "kurs": 418.96,
+   "stop": 425.27858904979337,
+   "top": true
+  },
+  {
+   "k": "1797314400000-GRASS-E",
+   "zeit": "2026-12-15T07:00:00.000Z",
+   "coin": "GRASS",
+   "setup": "E",
+   "kurs": 0.28728,
+   "stop": 0.29493408968655105,
+   "top": false
+  },
+  {
+   "k": "1797314400000-KAITO-B",
+   "zeit": "2026-12-15T07:00:00.000Z",
+   "coin": "KAITO",
+   "setup": "B",
+   "kurs": 0.10141,
+   "stop": 0.10385738067235349,
+   "top": false
+  },
+  {
+   "k": "1797314400000-LIGHTER-E",
+   "zeit": "2026-12-15T07:00:00.000Z",
+   "coin": "LIGHTER",
+   "setup": "E",
+   "kurs": 1.9215,
+   "stop": 1.97763822522838,
+   "top": false
+  },
+  {
+   "k": "1797314400000-MOODENG-B",
+   "zeit": "2026-12-15T07:00:00.000Z",
+   "coin": "MOODENG",
+   "setup": "B",
+   "kurs": 0.022493,
+   "stop": 0.022807239216352863,
+   "top": false
+  },
+  {
+   "k": "1797314400000-PENDLE-B",
+   "zeit": "2026-12-15T07:00:00.000Z",
+   "coin": "PENDLE",
+   "setup": "B",
+   "kurs": 0.86927,
+   "stop": 0.8880685614934493,
+   "top": false
+  },
+  {
+   "k": "1797314400000-PNUT-B",
+   "zeit": "2026-12-15T07:00:00.000Z",
+   "coin": "PNUT",
+   "setup": "B",
+   "kurs": 0.02094,
+   "stop": 0.02131418036581543,
+   "top": false
+  },
+  {
+   "k": "1797314400000-STX-B",
+   "zeit": "2026-12-15T07:00:00.000Z",
+   "coin": "STX",
+   "setup": "B",
+   "kurs": 0.18232,
+   "stop": 0.18550704699589338,
+   "top": false
+  },
+  {
+   "k": "1797314400000-XRP-B",
+   "zeit": "2026-12-15T07:00:00.000Z",
+   "coin": "XRP",
+   "setup": "B",
+   "kurs": 0.73402,
+   "stop": 0.7434609122135586,
    "top": true
   }
  ]
