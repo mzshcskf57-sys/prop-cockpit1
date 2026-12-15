@@ -1,26 +1,24 @@
 {
  "v": 1,
- "lauf": "2026-12-15T13:23:45.549Z",
- "letzteKerze": "2026-12-15T12:00:00.000Z",
+ "lauf": "2026-12-15T15:31:43.542Z",
+ "letzteKerze": "2026-12-15T14:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4858.739482468841,
+    "balance": 5000,
     "dayFloor": 4850,
     "dayId": 20802,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 7,
+    "attempt": 8,
     "passes": 2,
-    "fails": 4,
-    "trades": 1,
-    "syms": [
-     "BNB"
-    ],
-    "attemptStart": "2026-12-14T23:00:00.000Z",
-    "lastBar": 1797336000000
+    "fails": 5,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-15T14:00:00.000Z",
+    "lastBar": 1797343200000
    },
    "pos": []
   },
@@ -39,7 +37,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-12T03:00:00.000Z",
-    "lastBar": 1797336000000
+    "lastBar": 1797343200000
    },
    "pos": []
   },
@@ -58,7 +56,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797336000000
+    "lastBar": 1797343200000
    },
    "pos": []
   },
@@ -77,7 +75,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797336000000
+    "lastBar": 1797343200000
    },
    "pos": []
   },
@@ -96,7 +94,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797336000000
+    "lastBar": 1797343200000
    },
    "pos": []
   },
@@ -115,7 +113,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797336000000
+    "lastBar": 1797343200000
    },
    "pos": []
   },
@@ -134,7 +132,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797336000000
+    "lastBar": 1797343200000
    },
    "pos": []
   },
@@ -142,20 +140,18 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4858.739482468841,
+    "balance": 5000,
     "dayFloor": 4850,
     "dayId": 20802,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 5,
+    "attempt": 6,
     "passes": 1,
-    "fails": 3,
-    "trades": 1,
-    "syms": [
-     "BNB"
-    ],
-    "attemptStart": "2026-12-14T23:00:00.000Z",
-    "lastBar": 1797336000000
+    "fails": 4,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-15T14:00:00.000Z",
+    "lastBar": 1797343200000
    },
    "pos": []
   },
@@ -174,7 +170,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797336000000
+    "lastBar": 1797343200000
    },
    "pos": []
   },
@@ -193,7 +189,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-14T16:00:00.000Z",
-    "lastBar": 1797336000000
+    "lastBar": 1797343200000
    },
    "pos": []
   }
@@ -282,6 +278,12 @@
    "titel": "Demo: BNB Short −141 $ geschlossen",
    "text": "Ausstieg 434,93 · −1,04 R · Dauer 8 h · Bruch (B)",
    "zeit": "15.12. 14:23",
+   "mail": true
+  },
+  {
+   "titel": "Demo: Versuch 7 geplatzt",
+   "text": "Konto 4.859 $ nach 1 Trade in 15 h. Bilanz: 2 bestanden, 5 geplatzt.",
+   "zeit": "15.12. 16:31",
    "mail": true
   }
  ],
@@ -2156,6 +2158,24 @@
    "setup": "E",
    "kurs": 0.0188,
    "stop": 0.019496351766209924,
+   "top": false
+  },
+  {
+   "k": "1797339600000-S-E",
+   "zeit": "2026-12-15T14:00:00.000Z",
+   "coin": "S",
+   "setup": "E",
+   "kurs": 0.02301,
+   "stop": 0.02357558639740952,
+   "top": false
+  },
+  {
+   "k": "1797343200000-S-B",
+   "zeit": "2026-12-15T15:00:00.000Z",
+   "coin": "S",
+   "setup": "B",
+   "kurs": 0.022563,
+   "stop": 0.02320497308330884,
    "top": false
   }
  ]
