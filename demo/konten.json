@@ -1,7 +1,7 @@
 {
  "v": 1,
- "lauf": "2026-12-16T22:28:10.060Z",
- "letzteKerze": "2026-12-16T21:00:00.000Z",
+ "lauf": "2026-12-16T23:26:47.243Z",
+ "letzteKerze": "2026-12-16T22:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
@@ -18,7 +18,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-16T19:00:00.000Z",
-    "lastBar": 1797454800000
+    "lastBar": 1797458400000
    },
    "pos": []
   },
@@ -26,7 +26,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4999.363052565811,
+    "balance": 4999.344568063031,
     "dayFloor": 4850,
     "dayId": 20803,
     "staticFloor": 4850,
@@ -39,7 +39,7 @@
      "PNUT"
     ],
     "attemptStart": "2026-12-16T01:00:00.000Z",
-    "lastBar": 1797454800000
+    "lastBar": 1797458400000
    },
    "pos": [
     {
@@ -64,16 +64,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 0.5403014057906844,
-     "fund": 0.09664602839843536,
+     "fund": 0.11513053117860786,
      "hh": 0.01386,
-     "age": 5,
-     "lastc": 0.01054,
+     "age": 6,
+     "lastc": 0.01046,
      "be": false,
      "ts": "2026-12-16T17:00:00.000Z",
      "status": "offen",
      "note": "Dump −55,1 % und Umkehrkerze, Volumenspitze. Coin ungetestet.",
-     "_adv": 0.0101,
-     "_fav": 0.01115
+     "_adv": 0.01032,
+     "_fav": 0.01125
     }
    ]
   },
@@ -92,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797454800000
+    "lastBar": 1797458400000
    },
    "pos": []
   },
@@ -111,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797454800000
+    "lastBar": 1797458400000
    },
    "pos": []
   },
@@ -130,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797454800000
+    "lastBar": 1797458400000
    },
    "pos": []
   },
@@ -149,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797454800000
+    "lastBar": 1797458400000
    },
    "pos": []
   },
@@ -168,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797454800000
+    "lastBar": 1797458400000
    },
    "pos": []
   },
@@ -176,7 +176,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4995.428004205928,
+    "balance": 4995.316194358157,
     "dayFloor": 4850,
     "dayId": 20803,
     "staticFloor": 4850,
@@ -189,7 +189,7 @@
      "SUI"
     ],
     "attemptStart": "2026-12-15T14:00:00.000Z",
-    "lastBar": 1797454800000
+    "lastBar": 1797458400000
    },
    "pos": [
     {
@@ -214,16 +214,16 @@
      "rules": 6,
      "maxHold": 168,
      "feeOpen": 3.2442596838365985,
-     "fund": 1.3277361102356076,
+     "fund": 1.439545958006614,
      "hh": 0.51216,
-     "age": 12,
-     "lastc": 0.52182,
+     "age": 13,
+     "lastc": 0.52722,
      "be": false,
      "ts": "2026-12-16T10:00:00.000Z",
      "status": "offen",
      "note": "Schluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet.",
-     "_adv": 0.52782,
-     "_fav": 0.52165
+     "_adv": 0.52871,
+     "_fav": 0.52149
     }
    ]
   },
@@ -242,7 +242,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797454800000
+    "lastBar": 1797458400000
    },
    "pos": []
   },
@@ -250,7 +250,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 5000,
+    "balance": 4998.098965152176,
     "dayFloor": 4850,
     "dayId": 20803,
     "staticFloor": 4850,
@@ -258,12 +258,46 @@
     "attempt": 5,
     "passes": 0,
     "fails": 4,
-    "trades": 0,
-    "syms": [],
+    "trades": 1,
+    "syms": [
+     "FARTCOIN"
+    ],
     "attemptStart": "2026-12-16T21:00:00.000Z",
-    "lastBar": 1797454800000
+    "lastBar": 1797458400000
    },
-   "pos": []
+   "pos": [
+    {
+     "id": "k10-5-FARTCOIN-1797458400000",
+     "attempt": 5,
+     "sym": "FARTCOIN",
+     "side": 1,
+     "setup": "G",
+     "tested": false,
+     "entry": 0.06527,
+     "stop": 0.06323607211771029,
+     "stop0": 0.06323607211771029,
+     "s": 0.0311617570444263,
+     "qty": 72814.26565894418,
+     "notional": 4752.587119559286,
+     "feeSide": 0.0004,
+     "lev": 2,
+     "riskUsd": 150,
+     "tp": null,
+     "tpR": null,
+     "beAt": 0,
+     "rules": 7,
+     "maxHold": 168,
+     "feeOpen": 1.9010348478237147,
+     "fund": 0,
+     "hh": 0.06527,
+     "age": 0,
+     "lastc": 0.06527,
+     "be": false,
+     "ts": "2026-12-16T23:00:00.000Z",
+     "status": "offen",
+     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet."
+    }
+   ]
   }
  },
  "queue": [],
@@ -2767,6 +2801,15 @@
    "setup": "G",
    "kurs": 0.06306,
    "stop": 0.061181125059593014,
+   "top": false
+  },
+  {
+   "k": "1797458400000-FARTCOIN-G",
+   "zeit": "2026-12-16T23:00:00.000Z",
+   "coin": "FARTCOIN",
+   "setup": "G",
+   "kurs": 0.06527,
+   "stop": 0.06323607211771029,
    "top": false
   }
  ]
