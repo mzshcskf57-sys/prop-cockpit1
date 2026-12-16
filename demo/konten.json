@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-16T17:29:02.002Z",
- "letzteKerze": "2026-12-16T16:00:00.000Z",
+ "lauf": "2026-12-16T18:33:39.282Z",
+ "letzteKerze": "2026-12-16T17:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 5000,
+    "balance": 4996.10302572527,
     "dayFloor": 4850,
     "dayId": 20803,
     "staticFloor": 4850,
@@ -15,18 +15,52 @@
     "attempt": 9,
     "passes": 2,
     "fails": 6,
-    "trades": 0,
-    "syms": [],
+    "trades": 1,
+    "syms": [
+     "XRP"
+    ],
     "attemptStart": "2026-12-16T16:00:00.000Z",
-    "lastBar": 1797436800000
+    "lastBar": 1797440400000
    },
-   "pos": []
+   "pos": [
+    {
+     "id": "9-XRP-1797440400000",
+     "attempt": 9,
+     "sym": "XRP",
+     "side": -1,
+     "setup": "B",
+     "tested": true,
+     "entry": 0.71655,
+     "stop": 0.727295785391739,
+     "stop0": 0.727295785391739,
+     "s": 0.014996560451802362,
+     "qty": 13596.309659933215,
+     "notional": 9742.435686825145,
+     "feeSide": 0.0004,
+     "lev": 2,
+     "riskUsd": 150,
+     "tp": null,
+     "tpR": null,
+     "beAt": 0,
+     "rules": 7,
+     "maxHold": 168,
+     "feeOpen": 3.8969742747300584,
+     "fund": 0,
+     "hh": 0.71655,
+     "age": 0,
+     "lastc": 0.71655,
+     "be": false,
+     "ts": "2026-12-16T18:00:00.000Z",
+     "status": "offen",
+     "note": "Schluss unter 48-h-Tief im Abwärtstrend."
+    }
+   ]
   },
   "k2": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4999.459698594209,
+    "balance": 4999.440754629601,
     "dayFloor": 4850,
     "dayId": 20803,
     "staticFloor": 4850,
@@ -39,7 +73,7 @@
      "PNUT"
     ],
     "attemptStart": "2026-12-16T01:00:00.000Z",
-    "lastBar": 1797436800000
+    "lastBar": 1797440400000
    },
    "pos": [
     {
@@ -64,14 +98,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 0.5403014057906844,
-     "fund": 0,
-     "hh": 0.01051,
-     "age": 0,
-     "lastc": 0.01051,
+     "fund": 0.018943964608360342,
+     "hh": 0.01386,
+     "age": 1,
+     "lastc": 0.01072,
      "be": false,
      "ts": "2026-12-16T17:00:00.000Z",
      "status": "offen",
-     "note": "Dump −55,1 % und Umkehrkerze, Volumenspitze. Coin ungetestet."
+     "note": "Dump −55,1 % und Umkehrkerze, Volumenspitze. Coin ungetestet.",
+     "_adv": 0.00947,
+     "_fav": 0.01386
     }
    ]
   },
@@ -90,7 +126,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797436800000
+    "lastBar": 1797440400000
    },
    "pos": []
   },
@@ -109,7 +145,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797436800000
+    "lastBar": 1797440400000
    },
    "pos": []
   },
@@ -128,7 +164,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797436800000
+    "lastBar": 1797440400000
    },
    "pos": []
   },
@@ -147,7 +183,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797436800000
+    "lastBar": 1797440400000
    },
    "pos": []
   },
@@ -166,7 +202,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797436800000
+    "lastBar": 1797440400000
    },
    "pos": []
   },
@@ -174,7 +210,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4995.982875579753,
+    "balance": 4995.8732585809375,
     "dayFloor": 4850,
     "dayId": 20803,
     "staticFloor": 4850,
@@ -187,7 +223,7 @@
      "SUI"
     ],
     "attemptStart": "2026-12-15T14:00:00.000Z",
-    "lastBar": 1797436800000
+    "lastBar": 1797440400000
    },
    "pos": [
     {
@@ -212,16 +248,16 @@
      "rules": 6,
      "maxHold": 168,
      "feeOpen": 3.2442596838365985,
-     "fund": 0.7728647364105232,
-     "hh": 0.51323,
-     "age": 7,
-     "lastc": 0.51718,
+     "fund": 0.8824817352267247,
+     "hh": 0.51216,
+     "age": 8,
+     "lastc": 0.51688,
      "be": false,
      "ts": "2026-12-16T10:00:00.000Z",
      "status": "offen",
      "note": "Schluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet.",
-     "_adv": 0.51926,
-     "_fav": 0.51323
+     "_adv": 0.51952,
+     "_fav": 0.51216
     }
    ]
   },
@@ -240,7 +276,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797436800000
+    "lastBar": 1797440400000
    },
    "pos": []
   },
@@ -248,54 +284,20 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.624234761259,
+    "balance": 5000,
     "dayFloor": 4850,
     "dayId": 20803,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 3,
+    "attempt": 4,
     "passes": 0,
-    "fails": 2,
-    "trades": 1,
-    "syms": [
-     "FLOKI"
-    ],
-    "attemptStart": "2026-12-16T10:00:00.000Z",
-    "lastBar": 1797436800000
+    "fails": 3,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-16T18:00:00.000Z",
+    "lastBar": 1797440400000
    },
-   "pos": [
-    {
-     "id": "k10-3-FLOKI-1797436800000",
-     "attempt": 3,
-     "sym": "FLOKI",
-     "side": 1,
-     "setup": "G",
-     "tested": false,
-     "entry": 0.000015115999999999999,
-     "stop": 0.000014740291508897822,
-     "stop0": 0.000014740291508897822,
-     "s": 0.0248550205809855,
-     "qty": 392922274.2030369,
-     "notional": 5939.413096853105,
-     "feeSide": 0.0004,
-     "lev": 2,
-     "riskUsd": 150,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 7,
-     "maxHold": 168,
-     "feeOpen": 2.3757652387412422,
-     "fund": 0,
-     "hh": 0.000015115999999999999,
-     "age": 0,
-     "lastc": 0.000015115999999999999,
-     "be": false,
-     "ts": "2026-12-16T17:00:00.000Z",
-     "status": "offen",
-     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet."
-    }
-   ]
+   "pos": []
   }
  },
  "queue": [],
@@ -400,6 +402,12 @@
    "titel": "Demo: Versuch 8 geplatzt · LTC Long −154 $",
    "text": "Ausstieg 40,311 · −1,02 R · Dauer 14 h · Wochenhoch (G)\nKonto 4.846 $ nach 1 Trade in 26 h. Bilanz: 2 bestanden, 6 geplatzt. Der nächste Versuch läuft.",
    "zeit": "16.12. 17:29",
+   "mail": true
+  },
+  {
+   "titel": "Demo: XRP Short eröffnet · Bruch (B)",
+   "text": "Einstieg 0,71655 · Stop 0,72730 (+1,5 %) · Ziel 0,68317\n13.596 Stück = 9.742 $ · Risiko 150 $ · Versuch 9 · seit 16.12. 19:00 Uhr\nSchluss unter 48-h-Tief im Abwärtstrend. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
+   "zeit": "16.12. 19:33",
    "mail": true
   }
  ],
@@ -2716,6 +2724,33 @@
    "kurs": 0.01051,
    "stop": 0.009347077664140904,
    "top": false
+  },
+  {
+   "k": "1797440400000-TIA-B",
+   "zeit": "2026-12-16T18:00:00.000Z",
+   "coin": "TIA",
+   "setup": "B",
+   "kurs": 0.21866,
+   "stop": 0.22428314846758332,
+   "top": false
+  },
+  {
+   "k": "1797440400000-XLM-B",
+   "zeit": "2026-12-16T18:00:00.000Z",
+   "coin": "XLM",
+   "setup": "B",
+   "kurs": 0.11227,
+   "stop": 0.11372157224117103,
+   "top": false
+  },
+  {
+   "k": "1797440400000-XRP-B",
+   "zeit": "2026-12-16T18:00:00.000Z",
+   "coin": "XRP",
+   "setup": "B",
+   "kurs": 0.71655,
+   "stop": 0.727295785391739,
+   "top": true
   }
  ]
 }

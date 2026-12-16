@@ -1,10 +1,10 @@
 # Demo-Konten
 
-Stand 16.12. 18:29 Uhr, letzte Kerze bis 16.12. 18:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 16.12. 19:33 Uhr, letzte Kerze bis 16.12. 19:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
-| Vollgas (Hauptkonto) | A15, C, G, E, B | 2 | 6 | 9 | 5.000 $ | – |
+| Vollgas (Hauptkonto) | A15, C, G, E, B | 2 | 6 | 9 | 4.996 $ | XRP Short seit 16.12. 19:00 |
 | Schnell auf allen Coins | A15, C, alle Coins | 0 | 3 | 4 | 4.999 $ | PNUT Long seit 16.12. 18:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 0 | 1 | 5.000 $ | – |
@@ -13,10 +13,11 @@ Stand 16.12. 18:29 Uhr, letzte Kerze bis 16.12. 18:00 Uhr. Start aller Konten: 0
 | Ohne Shorts | A15, C | 0 | 0 | 1 | 5.000 $ | – |
 | Schnell ohne Füller | A15, C, B | 1 | 4 | 6 | 4.996 $ | SUI Short seit 16.12. 11:00 |
 | Ruhig 50 $ | A15, C | 0 | 0 | 1 | 5.000 $ | – |
-| Meme-Ausbruch | G, nur 12 Memecoins | 0 | 2 | 3 | 4.998 $ | FLOKI Long seit 16.12. 18:00 |
+| Meme-Ausbruch | G, nur 12 Memecoins | 0 | 3 | 4 | 5.000 $ | – |
 
 ## Letzte Meldungen des Hauptkontos
 
+- 16.12. 19:33: **Demo: XRP Short eröffnet · Bruch (B)** Einstieg 0,71655 · Stop 0,72730 (+1,5 %) · Ziel 0,68317
 - 16.12. 17:29: **Demo: Versuch 8 geplatzt · LTC Long −154 $** Ausstieg 40,311 · −1,02 R · Dauer 14 h · Wochenhoch (G)
 - 16.12. 03:39: **Demo: LTC Long eröffnet · Wochenhoch (G)** Einstieg 41,246 · Stop 40,311 (−2,3 %) · Ziel 44,118
 - 15.12. 16:31: **Demo: Versuch 7 geplatzt** Konto 4.859 $ nach 1 Trade in 15 h. Bilanz: 2 bestanden, 5 geplatzt.
@@ -28,13 +29,12 @@ Stand 16.12. 18:29 Uhr, letzte Kerze bis 16.12. 18:00 Uhr. Start aller Konten: 0
 - 13.12. 08:47: **Demo: ETC Long eröffnet · Wochenhoch (G)** Einstieg 4,9200 · Stop 4,8486 (−1,5 %) · Ziel 5,1421
 - 12.12. 08:17: **Demo: Versuch 4 geplatzt · AVAX Long −154 $** Ausstieg 5,8769 · −1,02 R · Dauer 1 h · Wochenhoch (G)
 - 12.12. 06:14: **Demo: AVAX Long eröffnet · Wochenhoch (G)** Einstieg 5,9706 · Stop 5,8769 (−1,6 %) · Ziel 6,2614
-- 12.12. 06:14: **Demo: Versuch 3 geplatzt · AVAX Short −158 $** Ausstieg 5,7703 · −1,05 R · Dauer 37 h · Abriss (E)
 
 ## Korb-Konto: 10 Coins gleichzeitig
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 4 · nicht bestanden 12 · Versuch 17 · Equity 5.340 $ · offen: Short SUI, DOGE, BTC, APT, SOL, XRP, INJ, ADA, ETH, BNB seit 16.12., 12:00
+Bestanden 4 · nicht bestanden 12 · Versuch 17 · Equity 5.410 $ · offen: Short SUI, DOGE, BTC, APT, SOL, XRP, INJ, ADA, ETH, BNB seit 16.12., 12:00
 
 - Versuch 16: bestanden (Short, 16.12., 11:00, Equity 5.499 $)
 - Versuch 15: geplatzt (Short, 15.12., 13:00, Equity 4.850 $)
