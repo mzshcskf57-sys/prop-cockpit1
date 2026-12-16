@@ -1,7 +1,7 @@
 {
  "v": 1,
- "lauf": "2026-12-15T23:09:16.990Z",
- "letzteKerze": "2026-12-15T22:00:00.000Z",
+ "lauf": "2026-12-16T00:58:09.154Z",
+ "letzteKerze": "2026-12-15T23:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
@@ -18,7 +18,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-15T14:00:00.000Z",
-    "lastBar": 1797372000000
+    "lastBar": 1797375600000
    },
    "pos": []
   },
@@ -26,7 +26,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4999.102149078993,
+    "balance": 4999.072940732882,
     "dayFloor": 4850,
     "dayId": 20802,
     "staticFloor": 4850,
@@ -39,7 +39,7 @@
      "PNUT"
     ],
     "attemptStart": "2026-12-12T03:00:00.000Z",
-    "lastBar": 1797372000000
+    "lastBar": 1797375600000
    },
    "pos": [
     {
@@ -64,14 +64,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 0.8978509210078248,
-     "fund": 0,
-     "hh": 0.01473,
-     "age": 0,
-     "lastc": 0.01473,
+     "fund": 0.029208346110688184,
+     "hh": 0.01483,
+     "age": 1,
+     "lastc": 0.01394,
      "be": false,
      "ts": "2026-12-15T23:00:00.000Z",
      "status": "offen",
-     "note": "Dump −39,1 % und Umkehrkerze, Volumenspitze. Coin ungetestet."
+     "note": "Dump −39,1 % und Umkehrkerze, Volumenspitze. Coin ungetestet.",
+     "_adv": 0.01384,
+     "_fav": 0.01483
     }
    ]
   },
@@ -90,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797372000000
+    "lastBar": 1797375600000
    },
    "pos": []
   },
@@ -109,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797372000000
+    "lastBar": 1797375600000
    },
    "pos": []
   },
@@ -128,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797372000000
+    "lastBar": 1797375600000
    },
    "pos": []
   },
@@ -147,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797372000000
+    "lastBar": 1797375600000
    },
    "pos": []
   },
@@ -166,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797372000000
+    "lastBar": 1797375600000
    },
    "pos": []
   },
@@ -185,7 +187,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-15T14:00:00.000Z",
-    "lastBar": 1797372000000
+    "lastBar": 1797375600000
    },
    "pos": []
   },
@@ -204,7 +206,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797372000000
+    "lastBar": 1797375600000
    },
    "pos": []
   },
@@ -223,7 +225,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-14T16:00:00.000Z",
-    "lastBar": 1797372000000
+    "lastBar": 1797375600000
    },
    "pos": []
   }
@@ -2363,6 +2365,24 @@
    "setup": "A15",
    "kurs": 0.01473,
    "stop": 0.013751541503363045,
+   "top": false
+  },
+  {
+   "k": "1797375600000-WLD-B",
+   "zeit": "2026-12-16T00:00:00.000Z",
+   "coin": "WLD",
+   "setup": "B",
+   "kurs": 0.1864,
+   "stop": 0.19096643735449667,
+   "top": false
+  },
+  {
+   "k": "1797375600000-MOODENG-B",
+   "zeit": "2026-12-16T00:00:00.000Z",
+   "coin": "MOODENG",
+   "setup": "B",
+   "kurs": 0.022366,
+   "stop": 0.0227983855071333,
    "top": false
   }
  ]
