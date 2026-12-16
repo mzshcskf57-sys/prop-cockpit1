@@ -1,7 +1,7 @@
 {
  "v": 1,
- "lauf": "2026-12-16T19:32:21.261Z",
- "letzteKerze": "2026-12-16T18:00:00.000Z",
+ "lauf": "2026-12-16T20:31:36.686Z",
+ "letzteKerze": "2026-12-16T19:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
@@ -18,7 +18,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-16T19:00:00.000Z",
-    "lastBar": 1797444000000
+    "lastBar": 1797447600000
    },
    "pos": []
   },
@@ -26,7 +26,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4999.418894849544,
+    "balance": 4999.400675420896,
     "dayFloor": 4850,
     "dayId": 20803,
     "staticFloor": 4850,
@@ -39,7 +39,7 @@
      "PNUT"
     ],
     "attemptStart": "2026-12-16T01:00:00.000Z",
-    "lastBar": 1797444000000
+    "lastBar": 1797447600000
    },
    "pos": [
     {
@@ -64,16 +64,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 0.5403014057906844,
-     "fund": 0.04080374466483585,
+     "fund": 0.059023173313361516,
      "hh": 0.01386,
-     "age": 2,
-     "lastc": 0.01237,
+     "age": 3,
+     "lastc": 0.01031,
      "be": false,
      "ts": "2026-12-16T17:00:00.000Z",
      "status": "offen",
      "note": "Dump −55,1 % und Umkehrkerze, Volumenspitze. Coin ungetestet.",
-     "_adv": 0.0105,
-     "_fav": 0.01359
+     "_adv": 0.00943,
+     "_fav": 0.01265
     }
    ]
   },
@@ -92,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797444000000
+    "lastBar": 1797447600000
    },
    "pos": []
   },
@@ -111,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797444000000
+    "lastBar": 1797447600000
    },
    "pos": []
   },
@@ -130,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797444000000
+    "lastBar": 1797447600000
    },
    "pos": []
   },
@@ -149,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797444000000
+    "lastBar": 1797447600000
    },
    "pos": []
   },
@@ -168,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797444000000
+    "lastBar": 1797447600000
    },
    "pos": []
   },
@@ -176,7 +176,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4995.761843191489,
+    "balance": 4995.650412956835,
     "dayFloor": 4850,
     "dayId": 20803,
     "staticFloor": 4850,
@@ -189,7 +189,7 @@
      "SUI"
     ],
     "attemptStart": "2026-12-15T14:00:00.000Z",
-    "lastBar": 1797444000000
+    "lastBar": 1797447600000
    },
    "pos": [
     {
@@ -214,16 +214,16 @@
      "rules": 6,
      "maxHold": 168,
      "feeOpen": 3.2442596838365985,
-     "fund": 0.9938971246751066,
+     "fund": 1.1053273593291786,
      "hh": 0.51216,
-     "age": 9,
-     "lastc": 0.52536,
+     "age": 10,
+     "lastc": 0.52543,
      "be": false,
      "ts": "2026-12-16T10:00:00.000Z",
      "status": "offen",
      "note": "Schluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet.",
-     "_adv": 0.52886,
-     "_fav": 0.51652
+     "_adv": 0.52774,
+     "_fav": 0.5219
     }
    ]
   },
@@ -242,7 +242,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797444000000
+    "lastBar": 1797447600000
    },
    "pos": []
   },
@@ -250,7 +250,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.850734088544,
+    "balance": 4997.778312391467,
     "dayFloor": 4850,
     "dayId": 20803,
     "staticFloor": 4850,
@@ -263,7 +263,7 @@
      "FLOKI"
     ],
     "attemptStart": "2026-12-16T18:00:00.000Z",
-    "lastBar": 1797444000000
+    "lastBar": 1797447600000
    },
    "pos": [
     {
@@ -288,14 +288,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 2.1492659114553736,
-     "fund": 0,
-     "hh": 0.00001534,
-     "age": 0,
-     "lastc": 0.00001534,
+     "fund": 0.07242169707792108,
+     "hh": 0.000015481,
+     "age": 1,
+     "lastc": 0.000015037,
      "be": false,
      "ts": "2026-12-16T19:00:00.000Z",
      "status": "offen",
-     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet."
+     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet.",
+     "_adv": 0.000014947000000000001,
+     "_fav": 0.000015481
     }
    ]
   }
@@ -2774,6 +2776,24 @@
    "setup": "G",
    "kurs": 0.00001534,
    "stop": 0.000014917896760223125,
+   "top": false
+  },
+  {
+   "k": "1797447600000-WLD-E",
+   "zeit": "2026-12-16T20:00:00.000Z",
+   "coin": "WLD",
+   "setup": "E",
+   "kurs": 0.19163,
+   "stop": 0.19842816038082106,
+   "top": false
+  },
+  {
+   "k": "1797447600000-LIGHTER-G",
+   "zeit": "2026-12-16T20:00:00.000Z",
+   "coin": "LIGHTER",
+   "setup": "G",
+   "kurs": 2.2826,
+   "stop": 2.2019792537741583,
    "top": false
   }
  ]
