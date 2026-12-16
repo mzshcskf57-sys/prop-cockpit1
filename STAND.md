@@ -1,10 +1,10 @@
 # Demo-Konten
 
-Stand 16.12. 02:57 Uhr, letzte Kerze bis 16.12. 02:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 16.12. 03:39 Uhr, letzte Kerze bis 16.12. 03:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
-| Vollgas (Hauptkonto) | A15, C, G, E, B | 2 | 5 | 8 | 5.000 $ | – |
+| Vollgas (Hauptkonto) | A15, C, G, E, B | 2 | 5 | 8 | 4.997 $ | LTC Long seit 16.12. 03:00 |
 | Schnell auf allen Coins | A15, C, alle Coins | 0 | 3 | 4 | 5.000 $ | – |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 0 | 1 | 5.000 $ | – |
@@ -17,6 +17,7 @@ Stand 16.12. 02:57 Uhr, letzte Kerze bis 16.12. 02:00 Uhr. Start aller Konten: 0
 
 ## Letzte Meldungen des Hauptkontos
 
+- 16.12. 03:39: **Demo: LTC Long eröffnet · Wochenhoch (G)** Einstieg 41,246 · Stop 40,311 (−2,3 %) · Ziel 44,118
 - 15.12. 16:31: **Demo: Versuch 7 geplatzt** Konto 4.859 $ nach 1 Trade in 15 h. Bilanz: 2 bestanden, 5 geplatzt.
 - 15.12. 14:23: **Demo: BNB Short −141 $ geschlossen** Ausstieg 434,93 · −1,04 R · Dauer 8 h · Bruch (B)
 - 15.12. 06:33: **Demo: BNB Short eröffnet · Bruch (B)** Einstieg 429,13 · Stop 434,93 (+1,4 %) · Ziel 409,25
@@ -28,13 +29,12 @@ Stand 16.12. 02:57 Uhr, letzte Kerze bis 16.12. 02:00 Uhr. Start aller Konten: 0
 - 12.12. 06:14: **Demo: AVAX Long eröffnet · Wochenhoch (G)** Einstieg 5,9706 · Stop 5,8769 (−1,6 %) · Ziel 6,2614
 - 12.12. 06:14: **Demo: Versuch 3 geplatzt · AVAX Short −158 $** Ausstieg 5,7703 · −1,05 R · Dauer 37 h · Abriss (E)
 - 10.12. 16:37: **Demo: AVAX Short eröffnet · Abriss (E)** Einstieg 5,6714 · Stop 5,7703 (+1,7 %) · Ziel 5,3655
-- 09.12. 17:37: **Demo: Versuch 2 geplatzt · HBAR Short −155 $** Ausstieg 0,048629 · −1,04 R · Dauer 16 h · Bruch (B)
 
 ## Korb-Konto: 10 Coins gleichzeitig
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 3 · nicht bestanden 12 · Versuch 16 · Equity 5.364 $ · offen: Short APT, CRV, SUI, DOGE, LINK, HBAR, ADA, AAVE, SOL, XRP seit 15.12., 14:00
+Bestanden 3 · nicht bestanden 12 · Versuch 16 · Equity 5.264 $ · offen: Short APT, CRV, SUI, DOGE, LINK, HBAR, ADA, AAVE, SOL, XRP seit 15.12., 14:00
 
 - Versuch 15: geplatzt (Short, 15.12., 13:00, Equity 4.850 $)
 - Versuch 14: geplatzt (Short, 15.12., 11:00, Equity 4.850 $)
