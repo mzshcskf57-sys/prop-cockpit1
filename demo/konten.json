@@ -1,62 +1,26 @@
 {
  "v": 1,
- "lauf": "2026-12-16T15:34:52.475Z",
- "letzteKerze": "2026-12-16T14:00:00.000Z",
+ "lauf": "2026-12-16T16:29:46.661Z",
+ "letzteKerze": "2026-12-16T15:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4996.226147598112,
+    "balance": 5000,
     "dayFloor": 4850,
     "dayId": 20803,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 8,
+    "attempt": 9,
     "passes": 2,
-    "fails": 5,
-    "trades": 1,
-    "syms": [
-     "LTC"
-    ],
-    "attemptStart": "2026-12-15T14:00:00.000Z",
-    "lastBar": 1797429600000
+    "fails": 6,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-16T16:00:00.000Z",
+    "lastBar": 1797433200000
    },
-   "pos": [
-    {
-     "id": "8-LTC-1797382800000",
-     "attempt": 8,
-     "sym": "LTC",
-     "side": 1,
-     "setup": "G",
-     "tested": false,
-     "entry": 41.246,
-     "stop": 40.31083076570042,
-     "stop0": 40.31083076570042,
-     "s": 0.02267296790718079,
-     "qty": 157.6180533978115,
-     "notional": 6501.114230446134,
-     "feeSide": 0.0004,
-     "lev": 5,
-     "riskUsd": 150,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 7,
-     "maxHold": 168,
-     "feeOpen": 2.600445692178454,
-     "fund": 1.173406709708982,
-     "hh": 42.911,
-     "age": 13,
-     "lastc": 40.741,
-     "be": false,
-     "ts": "2026-12-16T02:00:00.000Z",
-     "status": "offen",
-     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet.",
-     "_adv": 40.49,
-     "_fav": 41.382
-    }
-   ]
+   "pos": []
   },
   "k2": {
    "acc": {
@@ -73,7 +37,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-16T01:00:00.000Z",
-    "lastBar": 1797429600000
+    "lastBar": 1797433200000
    },
    "pos": []
   },
@@ -92,7 +56,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797429600000
+    "lastBar": 1797433200000
    },
    "pos": []
   },
@@ -111,7 +75,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797429600000
+    "lastBar": 1797433200000
    },
    "pos": []
   },
@@ -130,7 +94,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797429600000
+    "lastBar": 1797433200000
    },
    "pos": []
   },
@@ -149,7 +113,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797429600000
+    "lastBar": 1797433200000
    },
    "pos": []
   },
@@ -168,7 +132,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797429600000
+    "lastBar": 1797433200000
    },
    "pos": []
   },
@@ -176,7 +140,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4996.202315289522,
+    "balance": 4996.09255620088,
     "dayFloor": 4850,
     "dayId": 20803,
     "staticFloor": 4850,
@@ -189,7 +153,7 @@
      "SUI"
     ],
     "attemptStart": "2026-12-15T14:00:00.000Z",
-    "lastBar": 1797429600000
+    "lastBar": 1797433200000
    },
    "pos": [
     {
@@ -214,16 +178,16 @@
      "rules": 6,
      "maxHold": 168,
      "feeOpen": 3.2442596838365985,
-     "fund": 0.553425026642128,
+     "fund": 0.663184115284221,
      "hh": 0.51465,
-     "age": 5,
-     "lastc": 0.51906,
+     "age": 6,
+     "lastc": 0.51755,
      "be": false,
      "ts": "2026-12-16T10:00:00.000Z",
      "status": "offen",
      "note": "Schluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet.",
-     "_adv": 0.52214,
-     "_fav": 0.51465
+     "_adv": 0.5208,
+     "_fav": 0.51472
     }
    ]
   },
@@ -242,7 +206,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797429600000
+    "lastBar": 1797433200000
    },
    "pos": []
   },
@@ -261,7 +225,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-16T10:00:00.000Z",
-    "lastBar": 1797429600000
+    "lastBar": 1797433200000
    },
    "pos": []
   }
@@ -362,6 +326,12 @@
    "titel": "Demo: LTC Long eröffnet · Wochenhoch (G)",
    "text": "Einstieg 41,246 · Stop 40,311 (−2,3 %) · Ziel 44,118\n157,6 Stück = 6.501 $ · Risiko 150 $ · Versuch 8 · seit 16.12. 03:00 Uhr\nSchluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
    "zeit": "16.12. 03:39",
+   "mail": true
+  },
+  {
+   "titel": "Demo: Versuch 8 geplatzt · LTC Long −154 $",
+   "text": "Ausstieg 40,311 · −1,02 R · Dauer 14 h · Wochenhoch (G)\nKonto 4.846 $ nach 1 Trade in 26 h. Bilanz: 2 bestanden, 6 geplatzt. Der nächste Versuch läuft.",
+   "zeit": "16.12. 17:29",
    "mail": true
   }
  ],
@@ -2551,6 +2521,114 @@
    "setup": "B",
    "kurs": 0.72782,
    "stop": 0.7382047269526316,
+   "top": true
+  },
+  {
+   "k": "1797433200000-AAVE-B",
+   "zeit": "2026-12-16T16:00:00.000Z",
+   "coin": "AAVE",
+   "setup": "B",
+   "kurs": 83.859,
+   "stop": 85.39125869878649,
+   "top": true
+  },
+  {
+   "k": "1797433200000-HBAR-B",
+   "zeit": "2026-12-16T16:00:00.000Z",
+   "coin": "HBAR",
+   "setup": "B",
+   "kurs": 0.044084,
+   "stop": 0.044762064074415714,
+   "top": true
+  },
+  {
+   "k": "1797433200000-SHIB-B",
+   "zeit": "2026-12-16T16:00:00.000Z",
+   "coin": "SHIB",
+   "setup": "B",
+   "kurs": 0.000003044,
+   "stop": 0.0000030869415524656326,
+   "top": false
+  },
+  {
+   "k": "1797433200000-ATOM-B",
+   "zeit": "2026-12-16T16:00:00.000Z",
+   "coin": "ATOM",
+   "setup": "B",
+   "kurs": 0.8881,
+   "stop": 0.9029160402359665,
+   "top": false
+  },
+  {
+   "k": "1797433200000-ICP-B",
+   "zeit": "2026-12-16T16:00:00.000Z",
+   "coin": "ICP",
+   "setup": "B",
+   "kurs": 1.3237,
+   "stop": 1.3559215974807866,
+   "top": false
+  },
+  {
+   "k": "1797433200000-MOODENG-B",
+   "zeit": "2026-12-16T16:00:00.000Z",
+   "coin": "MOODENG",
+   "setup": "B",
+   "kurs": 0.022072,
+   "stop": 0.02252389424538607,
+   "top": false
+  },
+  {
+   "k": "1797433200000-PENDLE-B",
+   "zeit": "2026-12-16T16:00:00.000Z",
+   "coin": "PENDLE",
+   "setup": "B",
+   "kurs": 0.80877,
+   "stop": 0.8303959274791948,
+   "top": false
+  },
+  {
+   "k": "1797433200000-RENDER-B",
+   "zeit": "2026-12-16T16:00:00.000Z",
+   "coin": "RENDER",
+   "setup": "B",
+   "kurs": 0.94897,
+   "stop": 0.9659292895003396,
+   "top": false
+  },
+  {
+   "k": "1797433200000-SOL-B",
+   "zeit": "2026-12-16T16:00:00.000Z",
+   "coin": "SOL",
+   "setup": "B",
+   "kurs": 53.643,
+   "stop": 54.58054334461281,
+   "top": true
+  },
+  {
+   "k": "1797433200000-STX-B",
+   "zeit": "2026-12-16T16:00:00.000Z",
+   "coin": "STX",
+   "setup": "B",
+   "kurs": 0.16791,
+   "stop": 0.17243782835211674,
+   "top": false
+  },
+  {
+   "k": "1797433200000-XLM-B",
+   "zeit": "2026-12-16T16:00:00.000Z",
+   "coin": "XLM",
+   "setup": "B",
+   "kurs": 0.11259,
+   "stop": 0.11406046248088475,
+   "top": false
+  },
+  {
+   "k": "1797433200000-XRP-B",
+   "zeit": "2026-12-16T16:00:00.000Z",
+   "coin": "XRP",
+   "setup": "B",
+   "kurs": 0.72045,
+   "stop": 0.7309865321703009,
    "top": true
   }
  ]
