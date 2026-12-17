@@ -1,6 +1,6 @@
 # Demo-Konten
 
-Stand 17.12. 08:51 Uhr, letzte Kerze bis 17.12. 08:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 17.12. 09:43 Uhr, letzte Kerze bis 17.12. 09:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
@@ -34,10 +34,10 @@ Stand 17.12. 08:51 Uhr, letzte Kerze bis 17.12. 08:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 4 · nicht bestanden 14 · Versuch 19 · Equity 4.935 $ · offen: Short SUI, SOL, HBAR, XRP, APT, BTC, DOGE, INJ, ETH, ADA seit 17.12., 07:00
+Bestanden 4 · nicht bestanden 15 · Versuch 20 · Equity 5.000 $ · flach
 
+- Versuch 19: geplatzt (Short, 17.12., 09:00, Equity 4.850 $)
 - Versuch 18: geplatzt (Short, 17.12., 06:00, Equity 4.850 $)
 - Versuch 17: geplatzt (Short, 17.12., 03:00, Equity 4.850 $)
 - Versuch 16: bestanden (Short, 16.12., 11:00, Equity 5.499 $)
 - Versuch 15: geplatzt (Short, 15.12., 13:00, Equity 4.850 $)
-- Versuch 14: geplatzt (Short, 15.12., 11:00, Equity 4.850 $)
