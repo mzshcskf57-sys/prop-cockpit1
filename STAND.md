@@ -1,10 +1,10 @@
 # Demo-Konten
 
-Stand 18.12. 06:34 Uhr, letzte Kerze bis 18.12. 06:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 18.12. 07:42 Uhr, letzte Kerze bis 18.12. 07:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
-| Vollgas (Hauptkonto) | A15, C, G, E, B | 3 | 7 | 11 | 4.998 $ | FIL Short seit 17.12. 20:00 |
+| Vollgas (Hauptkonto) | A15, C, G, E, B | 3 | 7 | 11 | 4.997 $ | FIL Short seit 17.12. 20:00 |
 | Schnell auf allen Coins | A15, C, alle Coins | 0 | 3 | 4 | 4.999 $ | PNUT Long seit 16.12. 18:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 0 | 1 | 5.000 $ | – |
@@ -34,7 +34,7 @@ Stand 18.12. 06:34 Uhr, letzte Kerze bis 18.12. 06:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 5 · nicht bestanden 18 · Versuch 24 · Equity 5.225 $ · offen: Short BTC, INJ, SOL, DOGE, XRP, SUI, BNB, ASTER, BCH, ETH seit 18.12., 02:00
+Bestanden 5 · nicht bestanden 18 · Versuch 24 · Equity 5.194 $ · offen: Short BTC, INJ, SOL, DOGE, XRP, SUI, BNB, ASTER, BCH, ETH seit 18.12., 02:00
 
 - Versuch 23: bestanden (Short, 18.12., 01:00, Equity 5.511 $)
 - Versuch 22: geplatzt (Short, 17.12., 18:00, Equity 4.850 $)
