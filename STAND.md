@@ -1,11 +1,11 @@
 # Demo-Konten
 
-Stand 20.12. 20:35 Uhr, letzte Kerze bis 20.12. 20:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 20.12. 21:37 Uhr, letzte Kerze bis 20.12. 21:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
 | Vollgas (Hauptkonto) | A15, C, G, E, B | 3 | 8 | 12 | 4.993 $ | ETH Long seit 19.12. 02:00 |
-| Schnell auf allen Coins | A15, C, alle Coins | 0 | 3 | 4 | 4.998 $ | PNUT Long seit 16.12. 18:00 |
+| Schnell auf allen Coins | A15, C, alle Coins | 0 | 3 | 4 | 4.997 $ | PNUT Long seit 16.12. 18:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 1 | 2 | 5.000 $ | – |
 | Schwung nur bei starkem BTC | A15, C | 0 | 1 | 2 | 5.000 $ | – |
@@ -34,7 +34,7 @@ Stand 20.12. 20:35 Uhr, letzte Kerze bis 20.12. 20:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 5 · nicht bestanden 22 · Versuch 28 · Equity 5.155 $ · offen: Short BTC, BNB, BCH, XRP, INJ, SOL, HBAR, TRX, DOGE, AVAX seit 19.12., 10:00
+Bestanden 5 · nicht bestanden 22 · Versuch 28 · Equity 5.166 $ · offen: Short BTC, BNB, BCH, XRP, INJ, SOL, HBAR, TRX, DOGE, AVAX seit 19.12., 10:00
 
 - Versuch 27: geplatzt (Short, 19.12., 09:00, Equity 4.850 $)
 - Versuch 26: geplatzt (Short, 19.12., 02:00, Equity 4.850 $)
