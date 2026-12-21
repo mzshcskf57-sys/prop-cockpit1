@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-21T09:50:34.561Z",
- "letzteKerze": "2026-12-21T08:00:00.000Z",
+ "lauf": "2026-12-21T10:45:10.308Z",
+ "letzteKerze": "2026-12-21T09:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4996.48034189233,
+    "balance": 4996.3587931756565,
     "dayFloor": 4850,
     "dayId": 20808,
     "staticFloor": 4850,
@@ -20,7 +20,7 @@
      "ETH"
     ],
     "attemptStart": "2026-12-21T03:00:00.000Z",
-    "lastBar": 1797840000000
+    "lastBar": 1797843600000
    },
    "pos": [
     {
@@ -45,14 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 3.519658107669635,
-     "fund": 0,
-     "hh": 1489.5,
-     "age": 0,
-     "lastc": 1489.5,
+     "fund": 0.1215487166739788,
+     "hh": 1488.9,
+     "age": 1,
+     "lastc": 1496.4,
      "be": false,
      "ts": "2026-12-21T09:00:00.000Z",
      "status": "offen",
-     "note": "Große rote Kerze, Schluss am Tief."
+     "note": "Große rote Kerze, Schluss am Tief.",
+     "_adv": 1498.6,
+     "_fav": 1488.9
     }
    ]
   },
@@ -60,7 +62,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.220705762197,
+    "balance": 4997.200560128192,
     "dayFloor": 4847.460414709214,
     "dayId": 20808,
     "staticFloor": 4850,
@@ -73,7 +75,7 @@
      "PNUT"
     ],
     "attemptStart": "2026-12-16T01:00:00.000Z",
-    "lastBar": 1797840000000
+    "lastBar": 1797843600000
    },
    "pos": [
     {
@@ -98,9 +100,9 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 0.5403014057906844,
-     "fund": 2.238992831976919,
+     "fund": 2.2591384659820783,
      "hh": 0.01386,
-     "age": 112,
+     "age": 113,
      "lastc": 0.0114,
      "be": false,
      "ts": "2026-12-16T17:00:00.000Z",
@@ -126,7 +128,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797840000000
+    "lastBar": 1797843600000
    },
    "pos": []
   },
@@ -145,7 +147,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797840000000
+    "lastBar": 1797843600000
    },
    "pos": []
   },
@@ -164,7 +166,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797840000000
+    "lastBar": 1797843600000
    },
    "pos": []
   },
@@ -183,7 +185,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797840000000
+    "lastBar": 1797843600000
    },
    "pos": []
   },
@@ -202,7 +204,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797840000000
+    "lastBar": 1797843600000
    },
    "pos": []
   },
@@ -221,7 +223,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797840000000
+    "lastBar": 1797843600000
    },
    "pos": []
   },
@@ -242,7 +244,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797840000000
+    "lastBar": 1797843600000
    },
    "pos": []
   },
@@ -261,7 +263,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T01:00:00.000Z",
-    "lastBar": 1797840000000
+    "lastBar": 1797843600000
    },
    "pos": []
   }
