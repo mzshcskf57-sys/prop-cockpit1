@@ -1,68 +1,32 @@
 {
  "v": 1,
- "lauf": "2026-12-21T02:11:35.501Z",
- "letzteKerze": "2026-12-21T01:00:00.000Z",
+ "lauf": "2026-12-21T03:48:37.165Z",
+ "letzteKerze": "2026-12-21T02:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4992.766922611458,
-    "dayFloor": 4843.0720254513035,
+    "balance": 5000,
+    "dayFloor": 4850,
     "dayId": 20808,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 12,
+    "attempt": 13,
     "passes": 3,
-    "fails": 8,
-    "trades": 1,
-    "syms": [
-     "ETH"
-    ],
-    "attemptStart": "2026-12-18T22:00:00.000Z",
-    "lastBar": 1797814800000
+    "fails": 9,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-21T03:00:00.000Z",
+    "lastBar": 1797818400000
    },
-   "pos": [
-    {
-     "id": "12-ETH-1797638400000",
-     "attempt": 12,
-     "sym": "ETH",
-     "side": 1,
-     "setup": "G",
-     "tested": true,
-     "entry": 1542.9,
-     "stop": 1509.031501392894,
-     "stop0": 1509.031501392894,
-     "s": 0.021951194897340185,
-     "qty": 4.349634197477404,
-     "notional": 6711.0506032878875,
-     "feeSide": 0.0004,
-     "lev": 5,
-     "riskUsd": 150,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 7,
-     "maxHold": 168,
-     "feeOpen": 2.684420241315155,
-     "fund": 4.548657147225731,
-     "hh": 1589.4,
-     "age": 49,
-     "lastc": 1518.8,
-     "be": false,
-     "ts": "2026-12-19T01:00:00.000Z",
-     "status": "offen",
-     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen.",
-     "_adv": 1510.8,
-     "_fav": 1523.5
-    }
-   ]
+   "pos": []
   },
   "k2": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.361725200236,
+    "balance": 4997.34157956623,
     "dayFloor": 4847.460414709214,
     "dayId": 20808,
     "staticFloor": 4850,
@@ -75,7 +39,7 @@
      "PNUT"
     ],
     "attemptStart": "2026-12-16T01:00:00.000Z",
-    "lastBar": 1797814800000
+    "lastBar": 1797818400000
    },
    "pos": [
     {
@@ -100,9 +64,9 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 0.5403014057906844,
-     "fund": 2.0979733939408036,
+     "fund": 2.118119027945963,
      "hh": 0.01386,
-     "age": 105,
+     "age": 106,
      "lastc": 0.0114,
      "be": false,
      "ts": "2026-12-16T17:00:00.000Z",
@@ -128,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797814800000
+    "lastBar": 1797818400000
    },
    "pos": []
   },
@@ -147,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797814800000
+    "lastBar": 1797818400000
    },
    "pos": []
   },
@@ -166,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797814800000
+    "lastBar": 1797818400000
    },
    "pos": []
   },
@@ -185,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797814800000
+    "lastBar": 1797818400000
    },
    "pos": []
   },
@@ -204,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797814800000
+    "lastBar": 1797818400000
    },
    "pos": []
   },
@@ -223,7 +187,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797814800000
+    "lastBar": 1797818400000
    },
    "pos": []
   },
@@ -244,7 +208,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797814800000
+    "lastBar": 1797818400000
    },
    "pos": []
   },
@@ -263,7 +227,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T01:00:00.000Z",
-    "lastBar": 1797814800000
+    "lastBar": 1797818400000
    },
    "pos": []
   }
@@ -412,6 +376,12 @@
    "titel": "Demo: ETH Long eröffnet · Wochenhoch (G)",
    "text": "Einstieg 1.542,9 · Stop 1.509,0 (−2,2 %) · Ziel 1.647,0\n4,35 Stück = 6.711 $ · Risiko 150 $ · Versuch 12 · seit 19.12. 02:00 Uhr\nSchluss über 7-Tage-Hoch mit doppeltem Volumen. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
    "zeit": "19.12. 02:47",
+   "mail": true
+  },
+  {
+   "titel": "Demo: Versuch 12 geplatzt · ETH Long −157 $",
+   "text": "Ausstieg 1.509,0 · −1,05 R · Dauer 2,1 Tage · Wochenhoch (G)\nKonto 4.843 $ nach 1 Trade in 2,2 Tage. Bilanz: 3 bestanden, 9 geplatzt. Der nächste Versuch läuft.",
+   "zeit": "21.12. 04:48",
    "mail": true
   }
  ],
@@ -3789,6 +3759,15 @@
    "setup": "B",
    "kurs": 0.11516,
    "stop": 0.11689992016835088,
+   "top": false
+  },
+  {
+   "k": "1797818400000-ONDO-A15",
+   "zeit": "2026-12-21T03:00:00.000Z",
+   "coin": "ONDO",
+   "setup": "A15",
+   "kurs": 0.18988,
+   "stop": 0.18553719899129023,
    "top": false
   }
  ]
