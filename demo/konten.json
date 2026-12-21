@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-21T08:25:21.697Z",
- "letzteKerze": "2026-12-21T07:00:00.000Z",
+ "lauf": "2026-12-21T09:50:34.561Z",
+ "letzteKerze": "2026-12-21T08:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 5000,
+    "balance": 4996.48034189233,
     "dayFloor": 4850,
     "dayId": 20808,
     "staticFloor": 4850,
@@ -15,18 +15,52 @@
     "attempt": 13,
     "passes": 3,
     "fails": 9,
-    "trades": 0,
-    "syms": [],
+    "trades": 1,
+    "syms": [
+     "ETH"
+    ],
     "attemptStart": "2026-12-21T03:00:00.000Z",
-    "lastBar": 1797836400000
+    "lastBar": 1797840000000
    },
-   "pos": []
+   "pos": [
+    {
+     "id": "13-ETH-1797840000000",
+     "attempt": 13,
+     "sym": "ETH",
+     "side": -1,
+     "setup": "E",
+     "tested": true,
+     "entry": 1489.5,
+     "stop": 1514.2958708004267,
+     "stop0": 1514.2958708004267,
+     "s": 0.016647110305758078,
+     "qty": 5.907448989039333,
+     "notional": 8799.145269174087,
+     "feeSide": 0.0004,
+     "lev": 5,
+     "riskUsd": 150,
+     "tp": null,
+     "tpR": null,
+     "beAt": 0,
+     "rules": 7,
+     "maxHold": 168,
+     "feeOpen": 3.519658107669635,
+     "fund": 0,
+     "hh": 1489.5,
+     "age": 0,
+     "lastc": 1489.5,
+     "be": false,
+     "ts": "2026-12-21T09:00:00.000Z",
+     "status": "offen",
+     "note": "Große rote Kerze, Schluss am Tief."
+    }
+   ]
   },
   "k2": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.240851396203,
+    "balance": 4997.220705762197,
     "dayFloor": 4847.460414709214,
     "dayId": 20808,
     "staticFloor": 4850,
@@ -39,7 +73,7 @@
      "PNUT"
     ],
     "attemptStart": "2026-12-16T01:00:00.000Z",
-    "lastBar": 1797836400000
+    "lastBar": 1797840000000
    },
    "pos": [
     {
@@ -64,9 +98,9 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 0.5403014057906844,
-     "fund": 2.2188471979717597,
+     "fund": 2.238992831976919,
      "hh": 0.01386,
-     "age": 111,
+     "age": 112,
      "lastc": 0.0114,
      "be": false,
      "ts": "2026-12-16T17:00:00.000Z",
@@ -92,7 +126,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797836400000
+    "lastBar": 1797840000000
    },
    "pos": []
   },
@@ -111,7 +145,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797836400000
+    "lastBar": 1797840000000
    },
    "pos": []
   },
@@ -130,7 +164,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797836400000
+    "lastBar": 1797840000000
    },
    "pos": []
   },
@@ -149,7 +183,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797836400000
+    "lastBar": 1797840000000
    },
    "pos": []
   },
@@ -168,7 +202,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797836400000
+    "lastBar": 1797840000000
    },
    "pos": []
   },
@@ -187,7 +221,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1797836400000
+    "lastBar": 1797840000000
    },
    "pos": []
   },
@@ -208,7 +242,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1797836400000
+    "lastBar": 1797840000000
    },
    "pos": []
   },
@@ -227,7 +261,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T01:00:00.000Z",
-    "lastBar": 1797836400000
+    "lastBar": 1797840000000
    },
    "pos": []
   }
@@ -382,6 +416,12 @@
    "titel": "Demo: Versuch 12 geplatzt · ETH Long −157 $",
    "text": "Ausstieg 1.509,0 · −1,05 R · Dauer 2,1 Tage · Wochenhoch (G)\nKonto 4.843 $ nach 1 Trade in 2,2 Tage. Bilanz: 3 bestanden, 9 geplatzt. Der nächste Versuch läuft.",
    "zeit": "21.12. 04:48",
+   "mail": true
+  },
+  {
+   "titel": "Demo: ETH Short eröffnet · Abriss (E)",
+   "text": "Einstieg 1.489,5 · Stop 1.514,3 (+1,7 %) · Ziel 1.412,7\n5,91 Stück = 8.799 $ · Risiko 150 $ · Versuch 13 · seit 21.12. 10:00 Uhr\nGroße rote Kerze, Schluss am Tief. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
+   "zeit": "21.12. 10:50",
    "mail": true
   }
  ],
@@ -3777,6 +3817,60 @@
    "setup": "B",
    "kurs": 0.11329,
    "stop": 0.1148606795757173,
+   "top": false
+  },
+  {
+   "k": "1797840000000-ETH-E",
+   "zeit": "2026-12-21T09:00:00.000Z",
+   "coin": "ETH",
+   "setup": "E",
+   "kurs": 1489.5,
+   "stop": 1514.2958708004267,
+   "top": true
+  },
+  {
+   "k": "1797840000000-AVAX-E",
+   "zeit": "2026-12-21T09:00:00.000Z",
+   "coin": "AVAX",
+   "setup": "E",
+   "kurs": 5.8003,
+   "stop": 5.880913819453618,
+   "top": true
+  },
+  {
+   "k": "1797840000000-TRX-E",
+   "zeit": "2026-12-21T09:00:00.000Z",
+   "coin": "TRX",
+   "setup": "E",
+   "kurs": 0.27806,
+   "stop": 0.2794434117108302,
+   "top": true
+  },
+  {
+   "k": "1797840000000-POPCAT-E",
+   "zeit": "2026-12-21T09:00:00.000Z",
+   "coin": "POPCAT",
+   "setup": "E",
+   "kurs": 0.023299,
+   "stop": 0.023666300883991992,
+   "top": false
+  },
+  {
+   "k": "1797840000000-SOL-E",
+   "zeit": "2026-12-21T09:00:00.000Z",
+   "coin": "SOL",
+   "setup": "E",
+   "kurs": 57.872,
+   "stop": 58.79549884530394,
+   "top": true
+  },
+  {
+   "k": "1797840000000-XLM-B",
+   "zeit": "2026-12-21T09:00:00.000Z",
+   "coin": "XLM",
+   "setup": "B",
+   "kurs": 0.112,
+   "stop": 0.11354050943008277,
    "top": false
   }
  ]
