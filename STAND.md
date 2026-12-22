@@ -1,10 +1,10 @@
 # Demo-Konten
 
-Stand 22.12. 23:32 Uhr, letzte Kerze bis 22.12. 23:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 23.12. 00:28 Uhr, letzte Kerze bis 23.12. 00:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
-| Vollgas (Hauptkonto) | A15, C, G, E, B | 3 | 10 | 14 | 4.997 $ | BTC Long seit 22.12. 23:00 |
+| Vollgas (Hauptkonto) | A15, C, G, E, B | 3 | 10 | 14 | 4.996 $ | BTC Long seit 22.12. 23:00 |
 | Schnell auf allen Coins | A15, C, alle Coins | 0 | 3 | 4 | 4.996 $ | PNUT Long seit 16.12. 18:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 1 | 2 | 5.000 $ | – |
@@ -34,7 +34,7 @@ Stand 22.12. 23:32 Uhr, letzte Kerze bis 22.12. 23:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 7 · nicht bestanden 26 · Versuch 34 · Equity 4.992 $ · offen: Long FIL, TAO, UNI, DOGE, LINK, ARB, LDO, CRV, ETH, ETC seit 22.12., 23:00
+Bestanden 7 · nicht bestanden 26 · Versuch 34 · Equity 5.081 $ · offen: Long FIL, TAO, UNI, DOGE, LINK, ARB, LDO, CRV, ETH, ETC seit 22.12., 23:00
 
 - Versuch 33: geplatzt (Short, 22.12., 22:00, Equity 4.850 $)
 - Versuch 32: geplatzt (Long, 22.12., 19:00, Equity 4.850 $)
