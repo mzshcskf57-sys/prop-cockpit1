@@ -1,6 +1,6 @@
 # Demo-Konten
 
-Stand 22.12. 17:42 Uhr, letzte Kerze bis 22.12. 17:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 22.12. 18:37 Uhr, letzte Kerze bis 22.12. 18:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Stand 22.12. 17:42 Uhr, letzte Kerze bis 22.12. 17:00 Uhr. Start aller Konten: 0
 | Schwung nur bei starkem BTC | A15, C | 0 | 1 | 2 | 5.000 $ | – |
 | Drei Positionen | A15, C | 0 | 1 | 2 | 5.000 $ | – |
 | Ohne Shorts | A15, C | 0 | 1 | 2 | 5.000 $ | – |
-| Schnell ohne Füller | A15, C, B | 1 | 7 | 9 | 5.000 $ | – |
+| Schnell ohne Füller | A15, C, B | 1 | 7 | 9 | 4.995 $ | HBAR Short seit 22.12. 18:00 |
 | Ruhig 50 $ | A15, C | 0 | 0 | 1 | 4.950 $ | – |
 | Meme-Ausbruch | G, nur 12 Memecoins | 1 | 5 | 7 | 5.000 $ | – |
 
@@ -34,7 +34,7 @@ Stand 22.12. 17:42 Uhr, letzte Kerze bis 22.12. 17:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 7 · nicht bestanden 24 · Versuch 32 · Equity 5.113 $ · offen: Long FIL, TAO, UNI, LINK, CRV, LDO, AAVE, APT, ETH, LTC seit 22.12., 08:00
+Bestanden 7 · nicht bestanden 24 · Versuch 32 · Equity 4.966 $ · offen: Long FIL, TAO, UNI, LINK, CRV, LDO, AAVE, APT, ETH, LTC seit 22.12., 08:00
 
 - Versuch 31: geplatzt (Long, 22.12., 07:00, Equity 4.850 $)
 - Versuch 30: geplatzt (Short, 22.12., 05:00, Equity 4.850 $)
