@@ -1,10 +1,10 @@
 # Demo-Konten
 
-Stand 22.12. 10:43 Uhr, letzte Kerze bis 22.12. 10:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 22.12. 11:41 Uhr, letzte Kerze bis 22.12. 11:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
-| Vollgas (Hauptkonto) | A15, C, G, E, B | 3 | 9 | 13 | 4.994 $ | ETH Short seit 21.12. 10:00 |
+| Vollgas (Hauptkonto) | A15, C, G, E, B | 3 | 9 | 13 | 4.993 $ | ETH Short seit 21.12. 10:00 |
 | Schnell auf allen Coins | A15, C, alle Coins | 0 | 3 | 4 | 4.997 $ | PNUT Long seit 16.12. 18:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 1 | 2 | 5.000 $ | – |
