@@ -1,6 +1,6 @@
 # Demo-Konten
 
-Stand 23.12. 01:41 Uhr, letzte Kerze bis 23.12. 01:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 23.12. 02:55 Uhr, letzte Kerze bis 23.12. 02:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Stand 23.12. 01:41 Uhr, letzte Kerze bis 23.12. 01:00 Uhr. Start aller Konten: 0
 | Ohne Shorts | A15, C | 0 | 1 | 2 | 5.000 $ | – |
 | Schnell ohne Füller | A15, C, B | 1 | 8 | 10 | 5.000 $ | – |
 | Ruhig 50 $ | A15, C | 0 | 0 | 1 | 4.950 $ | – |
-| Meme-Ausbruch | G, nur 12 Memecoins | 1 | 5 | 7 | 4.997 $ | DOGE Long seit 22.12. 23:00 |
+| Meme-Ausbruch | G, nur 12 Memecoins | 1 | 6 | 8 | 5.000 $ | – |
 
 ## Letzte Meldungen des Hauptkontos
 
@@ -34,7 +34,7 @@ Stand 23.12. 01:41 Uhr, letzte Kerze bis 23.12. 01:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 7 · nicht bestanden 27 · Versuch 35 · Equity 5.000 $ · flach
+Bestanden 7 · nicht bestanden 27 · Versuch 35 · Equity 4.992 $ · offen: Long FIL, DOGE, TAO, UNI, LINK, ARB, ETH, ETC, CRV, LDO seit 23.12., 02:00
 
 - Versuch 34: geplatzt (Long, 23.12., 01:00, Equity 4.850 $)
 - Versuch 33: geplatzt (Short, 22.12., 22:00, Equity 4.850 $)
