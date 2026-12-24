@@ -1,62 +1,26 @@
 {
  "v": 1,
- "lauf": "2026-12-24T18:34:00.817Z",
- "letzteKerze": "2026-12-24T17:00:00.000Z",
+ "lauf": "2026-12-24T19:38:33.372Z",
+ "letzteKerze": "2026-12-24T18:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4996.076584141465,
+    "balance": 5000,
     "dayFloor": 4850,
     "dayId": 20811,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 15,
+    "attempt": 16,
     "passes": 3,
-    "fails": 11,
-    "trades": 1,
-    "syms": [
-     "INJ"
-    ],
-    "attemptStart": "2026-12-23T02:00:00.000Z",
-    "lastBar": 1798131600000
+    "fails": 12,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-24T19:00:00.000Z",
+    "lastBar": 1798135200000
    },
-   "pos": [
-    {
-     "id": "15-INJ-1798099200000",
-     "attempt": 15,
-     "sym": "INJ",
-     "side": 1,
-     "setup": "G",
-     "tested": false,
-     "entry": 5.2682,
-     "stop": 5.164687127512575,
-     "stop0": 5.164687127512575,
-     "s": 0.01964862239235883,
-     "qty": 1420.1835205441414,
-     "notional": 7481.810822930646,
-     "feeSide": 0.0004,
-     "lev": 5,
-     "riskUsd": 150,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 7,
-     "maxHold": 168,
-     "feeOpen": 2.9927243291722587,
-     "fund": 0.9306915293622933,
-     "hh": 5.4043,
-     "age": 9,
-     "lastc": 5.2568,
-     "be": false,
-     "ts": "2026-12-24T09:00:00.000Z",
-     "status": "offen",
-     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet.",
-     "_adv": 5.2382,
-     "_fav": 5.2734
-    }
-   ]
+   "pos": []
   },
   "k2": {
    "acc": {
@@ -75,7 +39,7 @@
      "PNUT"
     ],
     "attemptStart": "2026-12-16T01:00:00.000Z",
-    "lastBar": 1798131600000
+    "lastBar": 1798135200000
    },
    "pos": []
   },
@@ -94,7 +58,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798131600000
+    "lastBar": 1798135200000
    },
    "pos": []
   },
@@ -113,7 +77,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798131600000
+    "lastBar": 1798135200000
    },
    "pos": []
   },
@@ -132,7 +96,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798131600000
+    "lastBar": 1798135200000
    },
    "pos": []
   },
@@ -151,7 +115,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798131600000
+    "lastBar": 1798135200000
    },
    "pos": []
   },
@@ -170,7 +134,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798131600000
+    "lastBar": 1798135200000
    },
    "pos": []
   },
@@ -189,7 +153,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-22T21:00:00.000Z",
-    "lastBar": 1798131600000
+    "lastBar": 1798135200000
    },
    "pos": []
   },
@@ -210,7 +174,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798131600000
+    "lastBar": 1798135200000
    },
    "pos": []
   },
@@ -229,7 +193,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-23T01:00:00.000Z",
-    "lastBar": 1798131600000
+    "lastBar": 1798135200000
    },
    "pos": []
   }
@@ -414,6 +378,12 @@
    "titel": "Demo: INJ Long eröffnet · Wochenhoch (G)",
    "text": "Einstieg 5,2682 · Stop 5,1647 (−2,0 %) · Ziel 5,5872\n1.420 Stück = 7.482 $ · Risiko 150 $ · Versuch 15 · seit 24.12. 10:00 Uhr\nSchluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
    "zeit": "24.12. 10:44",
+   "mail": true
+  },
+  {
+   "titel": "Demo: Versuch 15 geplatzt · INJ Long −154 $",
+   "text": "Ausstieg 5,1647 · −1,03 R · Dauer 10 h · Wochenhoch (G)\nKonto 4.846 $ nach 1 Trade in 41 h. Bilanz: 3 bestanden, 12 geplatzt. Der nächste Versuch läuft.",
+   "zeit": "24.12. 20:38",
    "mail": true
   }
  ],
@@ -4394,6 +4364,87 @@
    "setup": "G",
    "kurs": 0.16601,
    "stop": 0.16237840304439216,
+   "top": false
+  },
+  {
+   "k": "1798135200000-BTC-E",
+   "zeit": "2026-12-24T19:00:00.000Z",
+   "coin": "BTC",
+   "setup": "E",
+   "kurs": 48672,
+   "stop": 49424.40684860949,
+   "top": true
+  },
+  {
+   "k": "1798135200000-CRV-E",
+   "zeit": "2026-12-24T19:00:00.000Z",
+   "coin": "CRV",
+   "setup": "E",
+   "kurs": 0.13339,
+   "stop": 0.13602123218229398,
+   "top": true
+  },
+  {
+   "k": "1798135200000-ETC-E",
+   "zeit": "2026-12-24T19:00:00.000Z",
+   "coin": "ETC",
+   "setup": "E",
+   "kurs": 4.9687,
+   "stop": 5.037770919949017,
+   "top": true
+  },
+  {
+   "k": "1798135200000-FLOKI-E",
+   "zeit": "2026-12-24T19:00:00.000Z",
+   "coin": "FLOKI",
+   "setup": "E",
+   "kurs": 0.000015498,
+   "stop": 0.000015665518940291468,
+   "top": false
+  },
+  {
+   "k": "1798135200000-JUP-E",
+   "zeit": "2026-12-24T19:00:00.000Z",
+   "coin": "JUP",
+   "setup": "E",
+   "kurs": 0.19493,
+   "stop": 0.19894611819266644,
+   "top": false
+  },
+  {
+   "k": "1798135200000-OP-E",
+   "zeit": "2026-12-24T19:00:00.000Z",
+   "coin": "OP",
+   "setup": "E",
+   "kurs": 0.06541,
+   "stop": 0.06657527692893493,
+   "top": false
+  },
+  {
+   "k": "1798135200000-RENDER-E",
+   "zeit": "2026-12-24T19:00:00.000Z",
+   "coin": "RENDER",
+   "setup": "E",
+   "kurs": 1.0443,
+   "stop": 1.0609874801120083,
+   "top": false
+  },
+  {
+   "k": "1798135200000-STX-E",
+   "zeit": "2026-12-24T19:00:00.000Z",
+   "coin": "STX",
+   "setup": "E",
+   "kurs": 0.18165,
+   "stop": 0.18543454050745056,
+   "top": false
+  },
+  {
+   "k": "1798135200000-XLM-E",
+   "zeit": "2026-12-24T19:00:00.000Z",
+   "coin": "XLM",
+   "setup": "E",
+   "kurs": 0.11796,
+   "stop": 0.11963429022408882,
    "top": false
   }
  ]
