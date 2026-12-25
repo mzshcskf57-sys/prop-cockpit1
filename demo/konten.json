@@ -1,62 +1,26 @@
 {
  "v": 1,
- "lauf": "2026-12-25T13:47:48.608Z",
- "letzteKerze": "2026-12-25T12:00:00.000Z",
+ "lauf": "2026-12-25T14:40:38.463Z",
+ "letzteKerze": "2026-12-25T13:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4995.289660405449,
+    "balance": 5000,
     "dayFloor": 4850,
     "dayId": 20812,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 16,
+    "attempt": 17,
     "passes": 3,
-    "fails": 12,
-    "trades": 1,
-    "syms": [
-     "BTC"
-    ],
-    "attemptStart": "2026-12-24T19:00:00.000Z",
-    "lastBar": 1798200000000
+    "fails": 13,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-25T14:00:00.000Z",
+    "lastBar": 1798203600000
    },
-   "pos": [
-    {
-     "id": "16-BTC-1798189200000",
-     "attempt": 16,
-     "sym": "BTC",
-     "side": 1,
-     "setup": "G",
-     "tested": true,
-     "entry": 50352,
-     "stop": 49664.66040063465,
-     "stop0": 49664.66040063465,
-     "s": 0.013650691121809395,
-     "qty": 0.21202000809430085,
-     "notional": 10675.631447564238,
-     "feeSide": 0.0004,
-     "lev": 10,
-     "riskUsd": 150,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 7,
-     "maxHold": 168,
-     "feeOpen": 4.270252579025695,
-     "fund": 0.44008701552622903,
-     "hh": 50665,
-     "age": 3,
-     "lastc": 50247,
-     "be": false,
-     "ts": "2026-12-25T10:00:00.000Z",
-     "status": "offen",
-     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen.",
-     "_adv": 50151,
-     "_fav": 50400
-    }
-   ]
+   "pos": []
   },
   "k2": {
    "acc": {
@@ -73,7 +37,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-25T11:00:00.000Z",
-    "lastBar": 1798200000000
+    "lastBar": 1798203600000
    },
    "pos": []
   },
@@ -92,7 +56,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798200000000
+    "lastBar": 1798203600000
    },
    "pos": []
   },
@@ -111,7 +75,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798200000000
+    "lastBar": 1798203600000
    },
    "pos": []
   },
@@ -130,7 +94,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798200000000
+    "lastBar": 1798203600000
    },
    "pos": []
   },
@@ -149,7 +113,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798200000000
+    "lastBar": 1798203600000
    },
    "pos": []
   },
@@ -168,7 +132,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798200000000
+    "lastBar": 1798203600000
    },
    "pos": []
   },
@@ -187,7 +151,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-22T21:00:00.000Z",
-    "lastBar": 1798200000000
+    "lastBar": 1798203600000
    },
    "pos": []
   },
@@ -208,7 +172,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798200000000
+    "lastBar": 1798203600000
    },
    "pos": []
   },
@@ -227,7 +191,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-23T01:00:00.000Z",
-    "lastBar": 1798200000000
+    "lastBar": 1798203600000
    },
    "pos": []
   }
@@ -424,6 +388,12 @@
    "titel": "Demo: BTC Long eröffnet · Wochenhoch (G)",
    "text": "Einstieg 50.352 · Stop 49.665 (−1,4 %) · Ziel 52.495\n0,2120 Stück = 10.676 $ · Risiko 150 $ · Versuch 16 · seit 25.12. 11:00 Uhr\nSchluss über 7-Tage-Hoch mit doppeltem Volumen. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
    "zeit": "25.12. 11:39",
+   "mail": true
+  },
+  {
+   "titel": "Demo: Versuch 16 geplatzt · BTC Long −155 $",
+   "text": "Ausstieg 49.665 · −1,03 R · Dauer 4 h · Wochenhoch (G)\nKonto 4.845 $ nach 1 Trade in 19 h. Bilanz: 3 bestanden, 13 geplatzt. Der nächste Versuch läuft.",
+   "zeit": "25.12. 15:40",
    "mail": true
   }
  ],
