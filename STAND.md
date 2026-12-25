@@ -1,10 +1,10 @@
 # Demo-Konten
 
-Stand 25.12. 10:42 Uhr, letzte Kerze bis 25.12. 10:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 25.12. 11:39 Uhr, letzte Kerze bis 25.12. 11:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
-| Vollgas (Hauptkonto) | A15, C, G, E, B | 3 | 12 | 16 | 5.000 $ | – |
+| Vollgas (Hauptkonto) | A15, C, G, E, B | 3 | 12 | 16 | 4.996 $ | BTC Long seit 25.12. 11:00 |
 | Schnell auf allen Coins | A15, C, alle Coins | 0 | 3 | 4 | 5.107 $ | JTO Long seit 25.12. 09:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 1 | 2 | 5.000 $ | – |
@@ -17,6 +17,7 @@ Stand 25.12. 10:42 Uhr, letzte Kerze bis 25.12. 10:00 Uhr. Start aller Konten: 0
 
 ## Letzte Meldungen des Hauptkontos
 
+- 25.12. 11:39: **Demo: BTC Long eröffnet · Wochenhoch (G)** Einstieg 50.352 · Stop 49.665 (−1,4 %) · Ziel 52.495
 - 24.12. 20:38: **Demo: Versuch 15 geplatzt · INJ Long −154 $** Ausstieg 5,1647 · −1,03 R · Dauer 10 h · Wochenhoch (G)
 - 24.12. 10:44: **Demo: INJ Long eröffnet · Wochenhoch (G)** Einstieg 5,2682 · Stop 5,1647 (−2,0 %) · Ziel 5,5872
 - 23.12. 03:43: **Demo: Versuch 14 geplatzt · BTC Long −154 $** Ausstieg 47.202 · −1,02 R · Dauer 4 h · Wochenhoch (G)
@@ -28,13 +29,12 @@ Stand 25.12. 10:42 Uhr, letzte Kerze bis 25.12. 10:00 Uhr. Start aller Konten: 0
 - 18.12. 23:26: **Demo: Versuch 11 geplatzt · FIL Short −153 $** Ausstieg 0,45950 · −1,02 R · Dauer 27 h · Abriss (E)
 - 17.12. 20:37: **Demo: FIL Short eröffnet · Abriss (E)** Einstieg 0,44514 · Stop 0,45950 (+3,2 %) · Ziel 0,40135
 - 17.12. 18:29: **Demo: Versuch 10 BESTANDEN · FIL Long +446 $** Ausstieg 0,43437 · +2,98 R · Dauer 8 h · Wochenhoch (G)
-- 17.12. 10:40: **Demo: FIL Long eröffnet · Wochenhoch (G)** Einstieg 0,41216 · Stop 0,40499 (−1,7 %) · Ziel 0,43433
 
 ## Korb-Konto: 10 Coins gleichzeitig
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 10 · nicht bestanden 31 · Versuch 42 · Equity 5.000 $ · flach
+Bestanden 10 · nicht bestanden 31 · Versuch 42 · Equity 4.993 $ · offen: Long UNI, BTC, SOL, ETH, DOGE, INJ, LDO, BNB, ETC, XRP seit 25.12., 11:00
 
 - Versuch 41: bestanden (Long, 25.12., 10:00, Equity 5.511 $)
 - Versuch 40: geplatzt (Long, 24.12., 20:00, Equity 4.850 $)
