@@ -1,11 +1,11 @@
 # Demo-Konten
 
-Stand 25.12. 07:53 Uhr, letzte Kerze bis 25.12. 07:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 25.12. 09:03 Uhr, letzte Kerze bis 25.12. 09:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
 | Vollgas (Hauptkonto) | A15, C, G, E, B | 3 | 12 | 16 | 5.000 $ | – |
-| Schnell auf allen Coins | A15, C, alle Coins | 0 | 3 | 4 | 5.110 $ | – |
+| Schnell auf allen Coins | A15, C, alle Coins | 0 | 3 | 4 | 5.107 $ | JTO Long seit 25.12. 09:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 1 | 2 | 5.000 $ | – |
 | Schwung nur bei starkem BTC | A15, C | 0 | 1 | 2 | 5.000 $ | – |
@@ -34,7 +34,7 @@ Stand 25.12. 07:53 Uhr, letzte Kerze bis 25.12. 07:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 9 · nicht bestanden 31 · Versuch 41 · Equity 5.375 $ · offen: Long UNI, BTC, DOGE, SOL, ETH, LDO, BNB, INJ, ETC, XRP seit 24.12., 21:00
+Bestanden 9 · nicht bestanden 31 · Versuch 41 · Equity 5.454 $ · offen: Long UNI, BTC, DOGE, SOL, ETH, LDO, BNB, INJ, ETC, XRP seit 24.12., 21:00
 
 - Versuch 40: geplatzt (Long, 24.12., 20:00, Equity 4.850 $)
 - Versuch 39: bestanden (Long, 24.12., 10:00, Equity 5.533 $)
