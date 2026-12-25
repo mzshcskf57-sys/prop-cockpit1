@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-25T10:39:27.858Z",
- "letzteKerze": "2026-12-25T09:00:00.000Z",
+ "lauf": "2026-12-25T11:33:28.406Z",
+ "letzteKerze": "2026-12-25T10:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4995.7297474209745,
+    "balance": 4995.582846708116,
     "dayFloor": 4850,
     "dayId": 20812,
     "staticFloor": 4850,
@@ -20,7 +20,7 @@
      "BTC"
     ],
     "attemptStart": "2026-12-24T19:00:00.000Z",
-    "lastBar": 1798189200000
+    "lastBar": 1798192800000
    },
    "pos": [
     {
@@ -45,14 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 4.270252579025695,
-     "fund": 0,
-     "hh": 50352,
-     "age": 0,
-     "lastc": 50352,
+     "fund": 0.14690071285823755,
+     "hh": 50665,
+     "age": 1,
+     "lastc": 50390,
      "be": false,
      "ts": "2026-12-25T10:00:00.000Z",
      "status": "offen",
-     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen."
+     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen.",
+     "_adv": 50259,
+     "_fav": 50665
     }
    ]
   },
@@ -60,57 +62,20 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 5106.811462994809,
-    "dayFloor": 4956.593299544871,
+    "balance": 5000,
+    "dayFloor": 4850,
     "dayId": 20812,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 4,
-    "passes": 0,
+    "attempt": 5,
+    "passes": 1,
     "fails": 3,
-    "trades": 2,
-    "syms": [
-     "PNUT",
-     "JTO"
-    ],
-    "attemptStart": "2026-12-16T01:00:00.000Z",
-    "lastBar": 1798189200000
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-25T11:00:00.000Z",
+    "lastBar": 1798192800000
    },
-   "pos": [
-    {
-     "id": "k2-4-JTO-1798182000000",
-     "attempt": 4,
-     "sym": "JTO",
-     "side": 1,
-     "setup": "C",
-     "tested": false,
-     "entry": 0.17475,
-     "stop": 0.1710942200501288,
-     "stop0": 0.1710942200501288,
-     "s": 0.02092005693774638,
-     "qty": 41145.96585013269,
-     "notional": 7190.257532310688,
-     "feeSide": 0.0004,
-     "lev": 3,
-     "riskUsd": 153.29669998592362,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 7,
-     "maxHold": 168,
-     "feeOpen": 2.876103012924275,
-     "fund": 0.2024335230614947,
-     "hh": 0.18046,
-     "age": 2,
-     "lastc": 0.1798,
-     "be": false,
-     "ts": "2026-12-25T08:00:00.000Z",
-     "status": "offen",
-     "note": "4-h-RSI über 75, Schluss über 48-h-Hoch. Coin ungetestet.",
-     "_adv": 0.17701,
-     "_fav": 0.18046
-    }
-   ]
+   "pos": []
   },
   "k3": {
    "acc": {
@@ -127,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798189200000
+    "lastBar": 1798192800000
    },
    "pos": []
   },
@@ -146,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798189200000
+    "lastBar": 1798192800000
    },
    "pos": []
   },
@@ -165,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798189200000
+    "lastBar": 1798192800000
    },
    "pos": []
   },
@@ -184,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798189200000
+    "lastBar": 1798192800000
    },
    "pos": []
   },
@@ -203,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798189200000
+    "lastBar": 1798192800000
    },
    "pos": []
   },
@@ -222,7 +187,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-22T21:00:00.000Z",
-    "lastBar": 1798189200000
+    "lastBar": 1798192800000
    },
    "pos": []
   },
@@ -243,7 +208,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798189200000
+    "lastBar": 1798192800000
    },
    "pos": []
   },
@@ -262,7 +227,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-23T01:00:00.000Z",
-    "lastBar": 1798189200000
+    "lastBar": 1798192800000
    },
    "pos": []
   }
@@ -4574,6 +4539,24 @@
    "setup": "G",
    "kurs": 0.009592,
    "stop": 0.00931343651967485,
+   "top": false
+  },
+  {
+   "k": "1798192800000-JTO-C",
+   "zeit": "2026-12-25T11:00:00.000Z",
+   "coin": "JTO",
+   "setup": "C",
+   "kurs": 0.18388,
+   "stop": 0.17956536313780358,
+   "top": false
+  },
+  {
+   "k": "1798192800000-PENDLE-G",
+   "zeit": "2026-12-25T11:00:00.000Z",
+   "coin": "PENDLE",
+   "setup": "G",
+   "kurs": 0.98545,
+   "stop": 0.9665216144282348,
    "top": false
   }
  ]
