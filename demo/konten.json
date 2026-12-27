@@ -1,62 +1,26 @@
 {
  "v": 1,
- "lauf": "2026-12-27T17:25:47.511Z",
- "letzteKerze": "2026-12-27T16:00:00.000Z",
+ "lauf": "2026-12-27T18:31:33.686Z",
+ "letzteKerze": "2026-12-27T17:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4991.850097259726,
-    "dayFloor": 4843.70126585818,
+    "balance": 5000,
+    "dayFloor": 4850,
     "dayId": 20814,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 17,
+    "attempt": 18,
     "passes": 3,
-    "fails": 13,
-    "trades": 1,
-    "syms": [
-     "AAVE"
-    ],
-    "attemptStart": "2026-12-25T14:00:00.000Z",
-    "lastBar": 1798387200000
+    "fails": 14,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-27T18:00:00.000Z",
+    "lastBar": 1798390800000
    },
-   "pos": [
-    {
-     "id": "17-AAVE-1798207200000",
-     "attempt": 17,
-     "sym": "AAVE",
-     "side": -1,
-     "setup": "E",
-     "tested": false,
-     "entry": 94.608,
-     "stop": 96.46352598234019,
-     "stop0": 96.46352598234019,
-     "s": 0.019612780973492543,
-     "qty": 79.22385206175254,
-     "notional": 7495.210195858284,
-     "feeSide": 0.0004,
-     "lev": 5,
-     "riskUsd": 150,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 7,
-     "maxHold": 168,
-     "feeOpen": 2.998084078343314,
-     "fund": 5.1518186619282575,
-     "hh": 92.857,
-     "age": 50,
-     "lastc": 95.072,
-     "be": false,
-     "ts": "2026-12-25T15:00:00.000Z",
-     "status": "offen",
-     "note": "Große rote Kerze, Schluss am Tief. Coin ungetestet.",
-     "_adv": 95.861,
-     "_fav": 94.928
-    }
-   ]
+   "pos": []
   },
   "k2": {
    "acc": {
@@ -73,7 +37,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-25T11:00:00.000Z",
-    "lastBar": 1798387200000
+    "lastBar": 1798390800000
    },
    "pos": []
   },
@@ -92,7 +56,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798387200000
+    "lastBar": 1798390800000
    },
    "pos": []
   },
@@ -111,7 +75,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798387200000
+    "lastBar": 1798390800000
    },
    "pos": []
   },
@@ -130,7 +94,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798387200000
+    "lastBar": 1798390800000
    },
    "pos": []
   },
@@ -149,7 +113,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798387200000
+    "lastBar": 1798390800000
    },
    "pos": []
   },
@@ -168,7 +132,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798387200000
+    "lastBar": 1798390800000
    },
    "pos": []
   },
@@ -176,7 +140,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4992.005582901081,
+    "balance": 4991.876447059549,
     "dayFloor": 4844.240632108099,
     "dayId": 20814,
     "staticFloor": 4850,
@@ -189,7 +153,7 @@
      "DOT"
     ],
     "attemptStart": "2026-12-22T21:00:00.000Z",
-    "lastBar": 1798387200000
+    "lastBar": 1798390800000
    },
    "pos": [
     {
@@ -214,16 +178,16 @@
      "rules": 6,
      "maxHold": 168,
      "feeOpen": 3.7511270446814753,
-     "fund": 4.2432900542388134,
+     "fund": 4.372425895771126,
      "hh": 0.52908,
-     "age": 33,
-     "lastc": 0.53691,
+     "age": 34,
+     "lastc": 0.54131,
      "be": false,
      "ts": "2026-12-26T08:00:00.000Z",
      "status": "offen",
      "note": "Schluss unter 48-h-Tief im Abwärtstrend.",
-     "_adv": 0.53975,
-     "_fav": 0.53574
+     "_adv": 0.54261,
+     "_fav": 0.53631
     }
    ]
   },
@@ -244,7 +208,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798387200000
+    "lastBar": 1798390800000
    },
    "pos": []
   },
@@ -263,7 +227,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-23T01:00:00.000Z",
-    "lastBar": 1798387200000
+    "lastBar": 1798390800000
    },
    "pos": []
   }
@@ -472,6 +436,12 @@
    "titel": "Demo: AAVE Short eröffnet · Abriss (E)",
    "text": "Einstieg 94,608 · Stop 96,464 (+2,0 %) · Ziel 88,890\n79,22 Stück = 7.495 $ · Risiko 150 $ · Versuch 17 · seit 25.12. 16:00 Uhr\nGroße rote Kerze, Schluss am Tief. Coin ungetestet. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
    "zeit": "25.12. 16:36",
+   "mail": true
+  },
+  {
+   "titel": "Demo: Versuch 17 geplatzt · AAVE Short −158 $",
+   "text": "Ausstieg 96,464 · −1,05 R · Dauer 2,1 Tage · Abriss (E)\nKonto 4.842 $ nach 1 Trade in 2,2 Tage. Bilanz: 3 bestanden, 14 geplatzt. Der nächste Versuch läuft.",
+   "zeit": "27.12. 19:31",
    "mail": true
   }
  ],
@@ -4776,6 +4746,15 @@
    "setup": "B",
    "kurs": 2.1863,
    "stop": 2.221343127855738,
+   "top": false
+  },
+  {
+   "k": "1798390800000-PUMP-G",
+   "zeit": "2026-12-27T18:00:00.000Z",
+   "coin": "PUMP",
+   "setup": "G",
+   "kurs": 0.003482,
+   "stop": 0.003390951988201533,
    "top": false
   }
  ]
