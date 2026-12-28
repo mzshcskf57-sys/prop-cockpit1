@@ -1,62 +1,26 @@
 {
  "v": 1,
- "lauf": "2026-12-28T07:05:55.416Z",
- "letzteKerze": "2026-12-28T06:00:00.000Z",
+ "lauf": "2026-12-28T08:30:44.462Z",
+ "letzteKerze": "2026-12-28T07:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4992.977410932525,
-    "dayFloor": 4844.2168484276335,
+    "balance": 5000,
+    "dayFloor": 4850,
     "dayId": 20815,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 18,
-    "passes": 3,
+    "attempt": 19,
+    "passes": 4,
     "fails": 14,
-    "trades": 1,
-    "syms": [
-     "ETH"
-    ],
-    "attemptStart": "2026-12-27T18:00:00.000Z",
-    "lastBar": 1798437600000
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-28T08:00:00.000Z",
+    "lastBar": 1798441200000
    },
-   "pos": [
-    {
-     "id": "18-ETH-1798401600000",
-     "attempt": 18,
-     "sym": "ETH",
-     "side": -1,
-     "setup": "E",
-     "tested": true,
-     "entry": 1589.5,
-     "stop": 1607.0482733913145,
-     "stop0": 1607.0482733913145,
-     "s": 0.011040121668017945,
-     "qty": 8.248976825602028,
-     "notional": 13111.748664294424,
-     "feeSide": 0.0004,
-     "lev": 5,
-     "riskUsd": 150,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 7,
-     "maxHold": 168,
-     "feeOpen": 5.24469946571777,
-     "fund": 1.7778896017567671,
-     "hh": 1542,
-     "age": 10,
-     "lastc": 1549,
-     "be": false,
-     "ts": "2026-12-27T21:00:00.000Z",
-     "status": "offen",
-     "note": "Große rote Kerze, Schluss am Tief.",
-     "_adv": 1558.3,
-     "_fav": 1542
-    }
-   ]
+   "pos": []
   },
   "k2": {
    "acc": {
@@ -73,7 +37,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-25T11:00:00.000Z",
-    "lastBar": 1798437600000
+    "lastBar": 1798441200000
    },
    "pos": []
   },
@@ -92,7 +56,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798437600000
+    "lastBar": 1798441200000
    },
    "pos": []
   },
@@ -111,7 +75,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798437600000
+    "lastBar": 1798441200000
    },
    "pos": []
   },
@@ -130,7 +94,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798437600000
+    "lastBar": 1798441200000
    },
    "pos": []
   },
@@ -149,7 +113,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798437600000
+    "lastBar": 1798441200000
    },
    "pos": []
   },
@@ -168,7 +132,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798437600000
+    "lastBar": 1798441200000
    },
    "pos": []
   },
@@ -176,56 +140,20 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4990.229338259108,
-    "dayFloor": 4841.253898800037,
+    "balance": 5000,
+    "dayFloor": 4850,
     "dayId": 20815,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 10,
-    "passes": 1,
+    "attempt": 11,
+    "passes": 2,
     "fails": 8,
-    "trades": 1,
-    "syms": [
-     "DOT"
-    ],
-    "attemptStart": "2026-12-22T21:00:00.000Z",
-    "lastBar": 1798437600000
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-28T08:00:00.000Z",
+    "lastBar": 1798441200000
    },
-   "pos": [
-    {
-     "id": "k8-10-DOT-1798268400000",
-     "attempt": 10,
-     "sym": "DOT",
-     "side": -1,
-     "setup": "B",
-     "tested": true,
-     "entry": 0.54051,
-     "stop": 0.5489393576175362,
-     "stop0": 0.5489393576175362,
-     "s": 0.01559519272083062,
-     "qty": 17349.94285342304,
-     "notional": 9377.817611703687,
-     "feeSide": 0.0004,
-     "lev": 5,
-     "riskUsd": 150,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 6,
-     "maxHold": 168,
-     "feeOpen": 3.7511270446814753,
-     "fund": 6.019534696212275,
-     "hh": 0.52288,
-     "age": 47,
-     "lastc": 0.52414,
-     "be": false,
-     "ts": "2026-12-26T08:00:00.000Z",
-     "status": "offen",
-     "note": "Schluss unter 48-h-Tief im Abwärtstrend.",
-     "_adv": 0.5269,
-     "_fav": 0.52396
-    }
-   ]
+   "pos": []
   },
   "k9": {
    "acc": {
@@ -244,7 +172,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798437600000
+    "lastBar": 1798441200000
    },
    "pos": []
   },
@@ -263,7 +191,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-23T01:00:00.000Z",
-    "lastBar": 1798437600000
+    "lastBar": 1798441200000
    },
    "pos": []
   }
@@ -484,6 +412,12 @@
    "titel": "Demo: ETH Short eröffnet · Abriss (E)",
    "text": "Einstieg 1.589,5 · Stop 1.607,0 (+1,1 %) · Ziel 1.534,3\n8,25 Stück = 13.112 $ · Risiko 150 $ · Versuch 18 · seit 27.12. 22:00 Uhr\nGroße rote Kerze, Schluss am Tief. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
    "zeit": "27.12. 22:27",
+   "mail": true
+  },
+  {
+   "titel": "Demo: Versuch 18 BESTANDEN · ETH Short +445 $",
+   "text": "Ausstieg 1.534,1 · +2,97 R · Dauer 11 h · Abriss (E)\nKonto 5.450 $ nach 1 Trade in 14 h. Bilanz: 4 bestanden, 14 geplatzt. Der nächste Versuch läuft.",
+   "zeit": "28.12. 09:30",
    "mail": true
   }
  ],
@@ -5022,6 +4956,213 @@
    "setup": "B",
    "kurs": 0.55009,
    "stop": 0.566961742975752,
+   "top": false
+  },
+  {
+   "k": "1798441200000-APT-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "APT",
+   "setup": "B",
+   "kurs": 0.3238,
+   "stop": 0.3294349019606272,
+   "top": true
+  },
+  {
+   "k": "1798441200000-ARB-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "ARB",
+   "setup": "B",
+   "kurs": 0.09616,
+   "stop": 0.09799761018353798,
+   "top": true
+  },
+  {
+   "k": "1798441200000-AVAX-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "AVAX",
+   "setup": "B",
+   "kurs": 5.5412,
+   "stop": 5.6159216153825735,
+   "top": true
+  },
+  {
+   "k": "1798441200000-DOGE-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "DOGE",
+   "setup": "B",
+   "kurs": 0.047063,
+   "stop": 0.047747638170496605,
+   "top": true
+  },
+  {
+   "k": "1798441200000-DOT-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "DOT",
+   "setup": "B",
+   "kurs": 0.51494,
+   "stop": 0.5237303998893998,
+   "top": true
+  },
+  {
+   "k": "1798441200000-FIL-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "FIL",
+   "setup": "B",
+   "kurs": 0.41759,
+   "stop": 0.42454595520710675,
+   "top": true
+  },
+  {
+   "k": "1798441200000-LTC-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "LTC",
+   "setup": "B",
+   "kurs": 40.694,
+   "stop": 41.24037457113129,
+   "top": true
+  },
+  {
+   "k": "1798441200000-SUI-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "SUI",
+   "setup": "B",
+   "kurs": 0.54672,
+   "stop": 0.5557118541533635,
+   "top": true
+  },
+  {
+   "k": "1798441200000-JTO-E",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "JTO",
+   "setup": "E",
+   "kurs": 0.15958,
+   "stop": 0.16265035282914048,
+   "top": false
+  },
+  {
+   "k": "1798441200000-NEAR-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "NEAR",
+   "setup": "B",
+   "kurs": 2.0909,
+   "stop": 2.140605474553977,
+   "top": false
+  },
+  {
+   "k": "1798441200000-PENGU-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "PENGU",
+   "setup": "B",
+   "kurs": 0.003113,
+   "stop": 0.0031618376151700527,
+   "top": false
+  },
+  {
+   "k": "1798441200000-SHIB-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "SHIB",
+   "setup": "B",
+   "kurs": 0.00000305,
+   "stop": 0.0000030905102585519974,
+   "top": false
+  },
+  {
+   "k": "1798441200000-XPL-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "XPL",
+   "setup": "B",
+   "kurs": 0.022917,
+   "stop": 0.02334884403817332,
+   "top": false
+  },
+  {
+   "k": "1798441200000-AIXBT-E",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "AIXBT",
+   "setup": "E",
+   "kurs": 0.010179,
+   "stop": 0.010339139761727938,
+   "top": false
+  },
+  {
+   "k": "1798441200000-ETHFI-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "ETHFI",
+   "setup": "B",
+   "kurs": 0.33137,
+   "stop": 0.3374056015808162,
+   "top": false
+  },
+  {
+   "k": "1798441200000-FLOKI-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "FLOKI",
+   "setup": "B",
+   "kurs": 0.000014694,
+   "stop": 0.000014879232112614642,
+   "top": false
+  },
+  {
+   "k": "1798441200000-FLOKI-E",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "FLOKI",
+   "setup": "E",
+   "kurs": 0.000014694,
+   "stop": 0.000014879232112614642,
+   "top": false
+  },
+  {
+   "k": "1798441200000-GRASS-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "GRASS",
+   "setup": "B",
+   "kurs": 0.29159,
+   "stop": 0.2992923194662527,
+   "top": false
+  },
+  {
+   "k": "1798441200000-ICP-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "ICP",
+   "setup": "B",
+   "kurs": 1.3673,
+   "stop": 1.3913705991131413,
+   "top": false
+  },
+  {
+   "k": "1798441200000-POL-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "POL",
+   "setup": "B",
+   "kurs": 0.054826,
+   "stop": 0.055564534682546955,
+   "top": false
+  },
+  {
+   "k": "1798441200000-POL-E",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "POL",
+   "setup": "E",
+   "kurs": 0.054826,
+   "stop": 0.055564534682546955,
+   "top": false
+  },
+  {
+   "k": "1798441200000-RENDER-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "RENDER",
+   "setup": "B",
+   "kurs": 0.97947,
+   "stop": 0.9941622575069132,
+   "top": false
+  },
+  {
+   "k": "1798441200000-WIF-B",
+   "zeit": "2026-12-28T08:00:00.000Z",
+   "coin": "WIF",
+   "setup": "B",
+   "kurs": 0.10858,
+   "stop": 0.11043242117185013,
    "top": false
   }
  ]
