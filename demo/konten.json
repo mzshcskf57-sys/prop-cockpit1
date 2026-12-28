@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-28T11:41:52.439Z",
- "letzteKerze": "2026-12-28T10:00:00.000Z",
+ "lauf": "2026-12-28T12:47:20.240Z",
+ "letzteKerze": "2026-12-28T11:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 5000,
+    "balance": 4996.708937159733,
     "dayFloor": 4850,
     "dayId": 20815,
     "staticFloor": 4850,
@@ -15,12 +15,46 @@
     "attempt": 19,
     "passes": 4,
     "fails": 14,
-    "trades": 0,
-    "syms": [],
+    "trades": 1,
+    "syms": [
+     "ARB"
+    ],
     "attemptStart": "2026-12-28T08:00:00.000Z",
-    "lastBar": 1798452000000
+    "lastBar": 1798455600000
    },
-   "pos": []
+   "pos": [
+    {
+     "id": "19-ARB-1798455600000",
+     "attempt": 19,
+     "sym": "ARB",
+     "side": -1,
+     "setup": "B",
+     "tested": false,
+     "entry": 0.09532,
+     "stop": 0.0970196692641615,
+     "stop0": 0.0970196692641615,
+     "s": 0.017831192448190297,
+     "qty": 86316.16765283389,
+     "notional": 8227.657100668126,
+     "feeSide": 0.0004,
+     "lev": 5,
+     "riskUsd": 150,
+     "tp": null,
+     "tpR": null,
+     "beAt": 0,
+     "rules": 7,
+     "maxHold": 168,
+     "feeOpen": 3.2910628402672506,
+     "fund": 0,
+     "hh": 0.09532,
+     "age": 0,
+     "lastc": 0.09532,
+     "be": false,
+     "ts": "2026-12-28T12:00:00.000Z",
+     "status": "offen",
+     "note": "Schluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet."
+    }
+   ]
   },
   "k2": {
    "acc": {
@@ -37,7 +71,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-25T11:00:00.000Z",
-    "lastBar": 1798452000000
+    "lastBar": 1798455600000
    },
    "pos": []
   },
@@ -56,7 +90,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798452000000
+    "lastBar": 1798455600000
    },
    "pos": []
   },
@@ -75,7 +109,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798452000000
+    "lastBar": 1798455600000
    },
    "pos": []
   },
@@ -94,7 +128,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798452000000
+    "lastBar": 1798455600000
    },
    "pos": []
   },
@@ -113,7 +147,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798452000000
+    "lastBar": 1798455600000
    },
    "pos": []
   },
@@ -132,7 +166,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798452000000
+    "lastBar": 1798455600000
    },
    "pos": []
   },
@@ -140,7 +174,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 5000,
+    "balance": 4996.708937159733,
     "dayFloor": 4850,
     "dayId": 20815,
     "staticFloor": 4850,
@@ -148,12 +182,46 @@
     "attempt": 11,
     "passes": 2,
     "fails": 8,
-    "trades": 0,
-    "syms": [],
+    "trades": 1,
+    "syms": [
+     "ARB"
+    ],
     "attemptStart": "2026-12-28T08:00:00.000Z",
-    "lastBar": 1798452000000
+    "lastBar": 1798455600000
    },
-   "pos": []
+   "pos": [
+    {
+     "id": "k8-11-ARB-1798455600000",
+     "attempt": 11,
+     "sym": "ARB",
+     "side": -1,
+     "setup": "B",
+     "tested": false,
+     "entry": 0.09532,
+     "stop": 0.0970196692641615,
+     "stop0": 0.0970196692641615,
+     "s": 0.017831192448190297,
+     "qty": 86316.16765283389,
+     "notional": 8227.657100668126,
+     "feeSide": 0.0004,
+     "lev": 5,
+     "riskUsd": 150,
+     "tp": null,
+     "tpR": null,
+     "beAt": 0,
+     "rules": 6,
+     "maxHold": 168,
+     "feeOpen": 3.2910628402672506,
+     "fund": 0,
+     "hh": 0.09532,
+     "age": 0,
+     "lastc": 0.09532,
+     "be": false,
+     "ts": "2026-12-28T12:00:00.000Z",
+     "status": "offen",
+     "note": "Schluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet."
+    }
+   ]
   },
   "k9": {
    "acc": {
@@ -172,7 +240,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798452000000
+    "lastBar": 1798455600000
    },
    "pos": []
   },
@@ -191,7 +259,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-23T01:00:00.000Z",
-    "lastBar": 1798452000000
+    "lastBar": 1798455600000
    },
    "pos": []
   }
@@ -418,6 +486,12 @@
    "titel": "Demo: Versuch 18 BESTANDEN · ETH Short +445 $",
    "text": "Ausstieg 1.534,1 · +2,97 R · Dauer 11 h · Abriss (E)\nKonto 5.450 $ nach 1 Trade in 14 h. Bilanz: 4 bestanden, 14 geplatzt. Der nächste Versuch läuft.",
    "zeit": "28.12. 09:30",
+   "mail": true
+  },
+  {
+   "titel": "Demo: ARB Short eröffnet · Bruch (B)",
+   "text": "Einstieg 0,095320 · Stop 0,097020 (+1,8 %) · Ziel 0,090068\n86.316 Stück = 8.228 $ · Risiko 150 $ · Versuch 19 · seit 28.12. 13:00 Uhr\nSchluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
+   "zeit": "28.12. 13:47",
    "mail": true
   }
  ],
@@ -5163,6 +5237,24 @@
    "setup": "B",
    "kurs": 0.10858,
    "stop": 0.11043242117185013,
+   "top": false
+  },
+  {
+   "k": "1798455600000-ARB-B",
+   "zeit": "2026-12-28T12:00:00.000Z",
+   "coin": "ARB",
+   "setup": "B",
+   "kurs": 0.09532,
+   "stop": 0.0970196692641615,
+   "top": true
+  },
+  {
+   "k": "1798455600000-GRASS-E",
+   "zeit": "2026-12-28T12:00:00.000Z",
+   "coin": "GRASS",
+   "setup": "E",
+   "kurs": 0.28974,
+   "stop": 0.2978397269698991,
    "top": false
   }
  ]
