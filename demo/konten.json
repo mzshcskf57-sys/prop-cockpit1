@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-29T16:41:44.760Z",
- "letzteKerze": "2026-12-29T15:00:00.000Z",
+ "lauf": "2026-12-29T17:39:19.846Z",
+ "letzteKerze": "2026-12-29T16:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4996.08,
+    "balance": 4995.94502702306,
     "dayFloor": 4850,
     "dayId": 20816,
     "staticFloor": 4850,
@@ -20,7 +20,7 @@
      "XRP"
     ],
     "attemptStart": "2026-12-29T07:00:00.000Z",
-    "lastBar": 1798556400000
+    "lastBar": 1798560000000
    },
    "pos": [
     {
@@ -45,14 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 3.9200000000000004,
-     "fund": 0,
-     "hh": 0.74936,
-     "age": 0,
-     "lastc": 0.74936,
+     "fund": 0.13497297694032243,
+     "hh": 0.74655,
+     "age": 1,
+     "lastc": 0.7506,
      "be": false,
      "ts": "2026-12-29T16:00:00.000Z",
      "status": "offen",
-     "note": "Schluss unter 48-h-Tief im Abwärtstrend."
+     "note": "Schluss unter 48-h-Tief im Abwärtstrend.",
+     "_adv": 0.75165,
+     "_fav": 0.74655
     }
    ]
   },
@@ -71,7 +73,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-25T11:00:00.000Z",
-    "lastBar": 1798556400000
+    "lastBar": 1798560000000
    },
    "pos": []
   },
@@ -90,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798556400000
+    "lastBar": 1798560000000
    },
    "pos": []
   },
@@ -109,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798556400000
+    "lastBar": 1798560000000
    },
    "pos": []
   },
@@ -128,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798556400000
+    "lastBar": 1798560000000
    },
    "pos": []
   },
@@ -147,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798556400000
+    "lastBar": 1798560000000
    },
    "pos": []
   },
@@ -166,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798556400000
+    "lastBar": 1798560000000
    },
    "pos": []
   },
@@ -174,7 +176,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4996.08,
+    "balance": 4995.94502702306,
     "dayFloor": 4850,
     "dayId": 20816,
     "staticFloor": 4850,
@@ -187,7 +189,7 @@
      "XRP"
     ],
     "attemptStart": "2026-12-28T21:00:00.000Z",
-    "lastBar": 1798556400000
+    "lastBar": 1798560000000
    },
    "pos": [
     {
@@ -212,14 +214,16 @@
      "rules": 6,
      "maxHold": 168,
      "feeOpen": 3.9200000000000004,
-     "fund": 0,
-     "hh": 0.74936,
-     "age": 0,
-     "lastc": 0.74936,
+     "fund": 0.13497297694032243,
+     "hh": 0.74655,
+     "age": 1,
+     "lastc": 0.7506,
      "be": false,
      "ts": "2026-12-29T16:00:00.000Z",
      "status": "offen",
-     "note": "Schluss unter 48-h-Tief im Abwärtstrend."
+     "note": "Schluss unter 48-h-Tief im Abwärtstrend.",
+     "_adv": 0.75165,
+     "_fav": 0.74655
     }
    ]
   },
@@ -240,7 +244,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798556400000
+    "lastBar": 1798560000000
    },
    "pos": []
   },
@@ -259,7 +263,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-23T01:00:00.000Z",
-    "lastBar": 1798556400000
+    "lastBar": 1798560000000
    },
    "pos": []
   }
@@ -5397,6 +5401,15 @@
    "kurs": 0.74936,
    "stop": 0.7579590969599539,
    "top": true
+  },
+  {
+   "k": "1798560000000-ZEC-G",
+   "zeit": "2026-12-29T17:00:00.000Z",
+   "coin": "ZEC",
+   "setup": "G",
+   "kurs": 863.15,
+   "stop": 840.3950063265457,
+   "top": false
   }
  ]
 }
