@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-29T03:56:10.830Z",
- "letzteKerze": "2026-12-29T02:00:00.000Z",
+ "lauf": "2026-12-29T05:45:39.404Z",
+ "letzteKerze": "2026-12-29T04:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 5000,
+    "balance": 4997.403520208134,
     "dayFloor": 4850,
     "dayId": 20816,
     "staticFloor": 4850,
@@ -15,12 +15,48 @@
     "attempt": 20,
     "passes": 4,
     "fails": 15,
-    "trades": 0,
-    "syms": [],
+    "trades": 1,
+    "syms": [
+     "UNI"
+    ],
     "attemptStart": "2026-12-28T21:00:00.000Z",
-    "lastBar": 1798509600000
+    "lastBar": 1798516800000
    },
-   "pos": []
+   "pos": [
+    {
+     "id": "20-UNI-1798513200000",
+     "attempt": 20,
+     "sym": "UNI",
+     "side": 1,
+     "setup": "G",
+     "tested": false,
+     "entry": 4.8347,
+     "stop": 4.721140830645474,
+     "stop0": 4.721140830645474,
+     "s": 0.02348835902010993,
+     "qty": 1298.779457623892,
+     "notional": 6279.209043774231,
+     "feeSide": 0.0004,
+     "lev": 5,
+     "riskUsd": 150,
+     "tp": null,
+     "tpR": null,
+     "beAt": 0,
+     "rules": 7,
+     "maxHold": 168,
+     "feeOpen": 2.5116836175096924,
+     "fund": 0.08479617435623851,
+     "hh": 4.8384,
+     "age": 1,
+     "lastc": 4.7483,
+     "be": false,
+     "ts": "2026-12-29T04:00:00.000Z",
+     "status": "offen",
+     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet.",
+     "_adv": 4.7462,
+     "_fav": 4.8384
+    }
+   ]
   },
   "k2": {
    "acc": {
@@ -37,7 +73,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-25T11:00:00.000Z",
-    "lastBar": 1798509600000
+    "lastBar": 1798516800000
    },
    "pos": []
   },
@@ -56,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798509600000
+    "lastBar": 1798516800000
    },
    "pos": []
   },
@@ -75,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798509600000
+    "lastBar": 1798516800000
    },
    "pos": []
   },
@@ -94,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798509600000
+    "lastBar": 1798516800000
    },
    "pos": []
   },
@@ -113,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798509600000
+    "lastBar": 1798516800000
    },
    "pos": []
   },
@@ -132,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798509600000
+    "lastBar": 1798516800000
    },
    "pos": []
   },
@@ -151,7 +187,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-28T21:00:00.000Z",
-    "lastBar": 1798509600000
+    "lastBar": 1798516800000
    },
    "pos": []
   },
@@ -172,7 +208,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798509600000
+    "lastBar": 1798516800000
    },
    "pos": []
   },
@@ -191,7 +227,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-23T01:00:00.000Z",
-    "lastBar": 1798509600000
+    "lastBar": 1798516800000
    },
    "pos": []
   }
@@ -430,6 +466,12 @@
    "titel": "Demo: Versuch 19 geplatzt · ARB Short −154 $",
    "text": "Ausstieg 0,097020 · −1,03 R · Dauer 9 h · Bruch (B)\nKonto 4.846 $ nach 1 Trade in 13 h. Bilanz: 4 bestanden, 15 geplatzt. Der nächste Versuch läuft.",
    "zeit": "28.12. 22:32",
+   "mail": true
+  },
+  {
+   "titel": "Demo: UNI Long eröffnet · Wochenhoch (G)",
+   "text": "Einstieg 4,8347 · Stop 4,7211 (−2,3 %) · Ziel 5,1832\n1.299 Stück = 6.279 $ · Risiko 150 $ · Versuch 20 · seit 29.12. 05:00 Uhr\nSchluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
+   "zeit": "29.12. 06:45",
    "mail": true
   }
  ],
@@ -5257,6 +5299,15 @@
    "kurs": 1.0206,
    "stop": 0.99615953765643,
    "top": false
+  },
+  {
+   "k": "1798513200000-UNI-G",
+   "zeit": "2026-12-29T04:00:00.000Z",
+   "coin": "UNI",
+   "setup": "G",
+   "kurs": 4.8347,
+   "stop": 4.721140830645474,
+   "top": true
   }
  ]
 }
