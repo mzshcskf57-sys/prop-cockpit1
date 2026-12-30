@@ -1,7 +1,7 @@
 {
  "v": 1,
- "lauf": "2026-12-30T08:00:18.351Z",
- "letzteKerze": "2026-12-30T06:00:00.000Z",
+ "lauf": "2026-12-30T08:48:30.753Z",
+ "letzteKerze": "2026-12-30T07:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
@@ -20,7 +20,7 @@
      "XRP"
     ],
     "attemptStart": "2026-12-29T07:00:00.000Z",
-    "lastBar": 1798610400000
+    "lastBar": 1798614000000
    },
    "pos": []
   },
@@ -28,7 +28,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.513337660739,
+    "balance": 4997.430364131501,
     "dayFloor": 4850,
     "dayId": 20817,
     "staticFloor": 4850,
@@ -41,7 +41,7 @@
      "LIGHTER"
     ],
     "attemptStart": "2026-12-25T11:00:00.000Z",
-    "lastBar": 1798610400000
+    "lastBar": 1798614000000
    },
    "pos": [
     {
@@ -66,16 +66,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 2.4030744721922264,
-     "fund": 0.08358786706902624,
-     "hh": 2.2115,
-     "age": 1,
-     "lastc": 2.2042,
+     "fund": 0.16656139630731198,
+     "hh": 2.2234,
+     "age": 2,
+     "lastc": 2.188,
      "be": false,
      "ts": "2026-12-30T06:00:00.000Z",
      "status": "offen",
      "note": "Dump −15,1 % und Umkehrkerze, Volumenspitze. Coin ungetestet.",
-     "_adv": 2.1755,
-     "_fav": 2.2115
+     "_adv": 2.1706,
+     "_fav": 2.2234
     }
    ]
   },
@@ -94,7 +94,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798610400000
+    "lastBar": 1798614000000
    },
    "pos": []
   },
@@ -113,7 +113,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798610400000
+    "lastBar": 1798614000000
    },
    "pos": []
   },
@@ -132,7 +132,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798610400000
+    "lastBar": 1798614000000
    },
    "pos": []
   },
@@ -151,7 +151,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798610400000
+    "lastBar": 1798614000000
    },
    "pos": []
   },
@@ -170,7 +170,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798610400000
+    "lastBar": 1798614000000
    },
    "pos": []
   },
@@ -191,7 +191,7 @@
      "XRP"
     ],
     "attemptStart": "2026-12-28T21:00:00.000Z",
-    "lastBar": 1798610400000
+    "lastBar": 1798614000000
    },
    "pos": []
   },
@@ -212,7 +212,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798610400000
+    "lastBar": 1798614000000
    },
    "pos": []
   },
@@ -220,7 +220,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.842443641636,
+    "balance": 4997.770072422727,
     "dayFloor": 4850,
     "dayId": 20817,
     "staticFloor": 4850,
@@ -233,7 +233,7 @@
      "WIF"
     ],
     "attemptStart": "2026-12-23T01:00:00.000Z",
-    "lastBar": 1798610400000
+    "lastBar": 1798614000000
    },
    "pos": [
     {
@@ -258,16 +258,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 2.0870163532764847,
-     "fund": 0.07054000508730075,
-     "hh": 0.12299,
-     "age": 1,
-     "lastc": 0.1198,
+     "fund": 0.14291122399614997,
+     "hh": 0.12319,
+     "age": 2,
+     "lastc": 0.12291,
      "be": false,
      "ts": "2026-12-30T06:00:00.000Z",
      "status": "offen",
      "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet.",
-     "_adv": 0.1194,
-     "_fav": 0.12299
+     "_adv": 0.11944,
+     "_fav": 0.12319
     }
    ]
   }
@@ -5563,6 +5563,33 @@
    "setup": "A15",
    "kurs": 2.2042,
    "stop": 2.151934671554299,
+   "top": false
+  },
+  {
+   "k": "1798614000000-ZEC-C",
+   "zeit": "2026-12-30T08:00:00.000Z",
+   "coin": "ZEC",
+   "setup": "C",
+   "kurs": 947.62,
+   "stop": 918.6032016593282,
+   "top": false
+  },
+  {
+   "k": "1798614000000-ZEC-G",
+   "zeit": "2026-12-30T08:00:00.000Z",
+   "coin": "ZEC",
+   "setup": "G",
+   "kurs": 947.62,
+   "stop": 918.6032016593282,
+   "top": false
+  },
+  {
+   "k": "1798614000000-ALGO-G",
+   "zeit": "2026-12-30T08:00:00.000Z",
+   "coin": "ALGO",
+   "setup": "G",
+   "kurs": 0.11927,
+   "stop": 0.11573032139635889,
    "top": false
   }
  ]
