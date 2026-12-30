@@ -1,15 +1,15 @@
 {
  "v": 1,
- "lauf": "2026-12-30T01:54:53.134Z",
- "letzteKerze": "2026-12-30T00:00:00.000Z",
+ "lauf": "2026-12-30T02:44:35.965Z",
+ "letzteKerze": "2026-12-30T01:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4994.868046603103,
-    "dayFloor": 4850,
-    "dayId": 20816,
+    "balance": 4994.73322827146,
+    "dayFloor": 4845.02200520501,
+    "dayId": 20817,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 21,
@@ -20,7 +20,7 @@
      "XRP"
     ],
     "attemptStart": "2026-12-29T07:00:00.000Z",
-    "lastBar": 1798588800000
+    "lastBar": 1798592400000
    },
    "pos": [
     {
@@ -45,16 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 3.9200000000000004,
-     "fund": 1.2119533968986869,
+     "fund": 1.346771728541689,
      "hh": 0.74383,
-     "age": 9,
-     "lastc": 0.75128,
+     "age": 10,
+     "lastc": 0.74974,
      "be": false,
      "ts": "2026-12-29T16:00:00.000Z",
      "status": "offen",
      "note": "Schluss unter 48-h-Tief im Abwärtstrend.",
-     "_adv": 0.75156,
-     "_fav": 0.74873
+     "_adv": 0.75253,
+     "_fav": 0.74778
     }
    ]
   },
@@ -64,7 +64,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20816,
+    "dayId": 20817,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 5,
@@ -73,7 +73,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-25T11:00:00.000Z",
-    "lastBar": 1798588800000
+    "lastBar": 1798592400000
    },
    "pos": []
   },
@@ -83,7 +83,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20816,
+    "dayId": 20817,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 1,
@@ -92,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798588800000
+    "lastBar": 1798592400000
    },
    "pos": []
   },
@@ -102,7 +102,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20816,
+    "dayId": 20817,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 2,
@@ -111,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798588800000
+    "lastBar": 1798592400000
    },
    "pos": []
   },
@@ -121,7 +121,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20816,
+    "dayId": 20817,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 2,
@@ -130,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798588800000
+    "lastBar": 1798592400000
    },
    "pos": []
   },
@@ -140,7 +140,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20816,
+    "dayId": 20817,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 2,
@@ -149,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798588800000
+    "lastBar": 1798592400000
    },
    "pos": []
   },
@@ -159,7 +159,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20816,
+    "dayId": 20817,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 2,
@@ -168,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798588800000
+    "lastBar": 1798592400000
    },
    "pos": []
   },
@@ -176,9 +176,9 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4994.868046603103,
-    "dayFloor": 4850,
-    "dayId": 20816,
+    "balance": 4994.73322827146,
+    "dayFloor": 4845.02200520501,
+    "dayId": 20817,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 12,
@@ -189,7 +189,7 @@
      "XRP"
     ],
     "attemptStart": "2026-12-28T21:00:00.000Z",
-    "lastBar": 1798588800000
+    "lastBar": 1798592400000
    },
    "pos": [
     {
@@ -214,16 +214,16 @@
      "rules": 6,
      "maxHold": 168,
      "feeOpen": 3.9200000000000004,
-     "fund": 1.2119533968986869,
+     "fund": 1.346771728541689,
      "hh": 0.74383,
-     "age": 9,
-     "lastc": 0.75128,
+     "age": 10,
+     "lastc": 0.74974,
      "be": false,
      "ts": "2026-12-29T16:00:00.000Z",
      "status": "offen",
      "note": "Schluss unter 48-h-Tief im Abwärtstrend.",
-     "_adv": 0.75156,
-     "_fav": 0.74873
+     "_adv": 0.75253,
+     "_fav": 0.74778
     }
    ]
   },
@@ -233,7 +233,7 @@
     "start": 5000,
     "balance": 4949.9089355254255,
     "dayFloor": 4801.411667459663,
-    "dayId": 20816,
+    "dayId": 20817,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 1,
@@ -244,7 +244,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798588800000
+    "lastBar": 1798592400000
    },
    "pos": []
   },
@@ -254,7 +254,7 @@
     "start": 5000,
     "balance": 5000,
     "dayFloor": 4850,
-    "dayId": 20816,
+    "dayId": 20817,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 8,
@@ -263,7 +263,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-23T01:00:00.000Z",
-    "lastBar": 1798588800000
+    "lastBar": 1798592400000
    },
    "pos": []
   }
