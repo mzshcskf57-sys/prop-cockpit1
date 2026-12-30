@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-30T15:42:18.360Z",
- "letzteKerze": "2026-12-30T14:00:00.000Z",
+ "lauf": "2026-12-30T16:39:51.931Z",
+ "letzteKerze": "2026-12-30T15:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4877.906767661564,
+    "balance": 4877.344108669131,
     "dayFloor": 4845.02200520501,
     "dayId": 20817,
     "staticFloor": 4850,
@@ -15,69 +15,66 @@
     "attempt": 21,
     "passes": 4,
     "fails": 16,
-    "trades": 1,
+    "trades": 2,
     "syms": [
-     "XRP"
+     "XRP",
+     "LDO"
     ],
     "attemptStart": "2026-12-29T07:00:00.000Z",
-    "lastBar": 1798639200000
-   },
-   "pos": []
-  },
-  "k2": {
-   "acc": {
-    "proto": 2,
-    "start": 5000,
-    "balance": 4996.839181527887,
-    "dayFloor": 4850,
-    "dayId": 20817,
-    "staticFloor": 4850,
-    "target": 5450,
-    "attempt": 5,
-    "passes": 1,
-    "fails": 3,
-    "trades": 1,
-    "syms": [
-     "LIGHTER"
-    ],
-    "attemptStart": "2026-12-25T11:00:00.000Z",
-    "lastBar": 1798639200000
+    "lastBar": 1798642800000
    },
    "pos": [
     {
-     "id": "k2-5-LIGHTER-1798606800000",
-     "attempt": 5,
-     "sym": "LIGHTER",
-     "side": 1,
-     "setup": "A15",
+     "id": "21-LDO-1798642800000",
+     "attempt": 21,
+     "sym": "LDO",
+     "side": -1,
+     "setup": "E",
      "tested": false,
-     "entry": 2.1783,
-     "stop": 2.1247834924430915,
-     "stop0": 2.1247834924430915,
-     "s": 0.024568015221461056,
-     "qty": 2757.970059441108,
-     "notional": 6007.686180480566,
+     "entry": 0.22251,
+     "stop": 0.22683541749215314,
+     "stop0": 0.22683541749215314,
+     "s": 0.019439204944286196,
+     "qty": 6321.727028370521,
+     "notional": 1406.6474810827247,
      "feeSide": 0.0004,
-     "lev": 2,
-     "riskUsd": 150,
+     "lev": 5,
+     "riskUsd": 27.906767661564118,
      "tp": null,
      "tpR": null,
      "beAt": 0,
      "rules": 7,
      "maxHold": 168,
-     "feeOpen": 2.4030744721922264,
-     "fund": 0.7577439999212661,
-     "hh": 2.3014,
-     "age": 9,
-     "lastc": 2.2939,
+     "feeOpen": 0.5626589924330899,
+     "fund": 0,
+     "hh": 0.22251,
+     "age": 0,
+     "lastc": 0.22251,
      "be": false,
-     "ts": "2026-12-30T06:00:00.000Z",
+     "ts": "2026-12-30T16:00:00.000Z",
      "status": "offen",
-     "note": "Dump −15,1 % und Umkehrkerze, Volumenspitze. Coin ungetestet.",
-     "_adv": 2.2245,
-     "_fav": 2.3014
+     "note": "Große rote Kerze, Schluss am Tief. Coin ungetestet."
     }
    ]
+  },
+  "k2": {
+   "acc": {
+    "proto": 2,
+    "start": 5000,
+    "balance": 5000,
+    "dayFloor": 4850,
+    "dayId": 20817,
+    "staticFloor": 4850,
+    "target": 5450,
+    "attempt": 6,
+    "passes": 2,
+    "fails": 3,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-30T16:00:00.000Z",
+    "lastBar": 1798642800000
+   },
+   "pos": []
   },
   "k3": {
    "acc": {
@@ -94,7 +91,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798639200000
+    "lastBar": 1798642800000
    },
    "pos": []
   },
@@ -113,7 +110,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798639200000
+    "lastBar": 1798642800000
    },
    "pos": []
   },
@@ -132,7 +129,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798639200000
+    "lastBar": 1798642800000
    },
    "pos": []
   },
@@ -151,7 +148,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798639200000
+    "lastBar": 1798642800000
    },
    "pos": []
   },
@@ -170,7 +167,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798639200000
+    "lastBar": 1798642800000
    },
    "pos": []
   },
@@ -191,7 +188,7 @@
      "XRP"
     ],
     "attemptStart": "2026-12-28T21:00:00.000Z",
-    "lastBar": 1798639200000
+    "lastBar": 1798642800000
    },
    "pos": []
   },
@@ -212,7 +209,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798639200000
+    "lastBar": 1798642800000
    },
    "pos": []
   },
@@ -220,56 +217,20 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.272600518736,
+    "balance": 5000,
     "dayFloor": 4850,
     "dayId": 20817,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 8,
+    "attempt": 9,
     "passes": 1,
-    "fails": 6,
-    "trades": 1,
-    "syms": [
-     "WIF"
-    ],
-    "attemptStart": "2026-12-23T01:00:00.000Z",
-    "lastBar": 1798639200000
+    "fails": 7,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-30T16:00:00.000Z",
+    "lastBar": 1798642800000
    },
-   "pos": [
-    {
-     "id": "k10-8-WIF-1798606800000",
-     "attempt": 8,
-     "sym": "WIF",
-     "side": 1,
-     "setup": "G",
-     "tested": false,
-     "entry": 0.12184,
-     "stop": 0.11838593642273597,
-     "stop0": 0.11838593642273597,
-     "s": 0.028349175781878164,
-     "qty": 42822.88971759038,
-     "notional": 5217.540883191212,
-     "feeSide": 0.0004,
-     "lev": 2,
-     "riskUsd": 150,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 7,
-     "maxHold": 168,
-     "feeOpen": 2.0870163532764847,
-     "fund": 0.640383127987033,
-     "hh": 0.12345,
-     "age": 9,
-     "lastc": 0.11956,
-     "be": false,
-     "ts": "2026-12-30T06:00:00.000Z",
-     "status": "offen",
-     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet.",
-     "_adv": 0.11881,
-     "_fav": 0.12047
-    }
-   ]
+   "pos": []
   }
  },
  "queue": [],
@@ -530,6 +491,12 @@
    "titel": "Demo: XRP Short −122 $ geschlossen",
    "text": "Ausstieg 0,75796 · −1,05 R · Dauer 14 h · Bruch (B)",
    "zeit": "30.12. 07:53",
+   "mail": true
+  },
+  {
+   "titel": "Demo: LDO Short eröffnet · Abriss (E)",
+   "text": "Einstieg 0,22251 · Stop 0,22684 (+1,9 %) · Ziel 0,13192\n6.322 Stück = 1.407 $ · Risiko 28 $ · Versuch 21 · seit 30.12. 17:00 Uhr\nGroße rote Kerze, Schluss am Tief. Coin ungetestet. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
+   "zeit": "30.12. 17:39",
    "mail": true
   }
  ],
@@ -5636,6 +5603,15 @@
    "kurs": 2.2939,
    "stop": 2.2426694705961325,
    "top": false
+  },
+  {
+   "k": "1798642800000-LDO-E",
+   "zeit": "2026-12-30T16:00:00.000Z",
+   "coin": "LDO",
+   "setup": "E",
+   "kurs": 0.22251,
+   "stop": 0.22683541749215314,
+   "top": true
   }
  ]
 }
