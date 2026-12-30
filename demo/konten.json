@@ -1,7 +1,7 @@
 {
  "v": 1,
- "lauf": "2026-12-30T10:41:26.343Z",
- "letzteKerze": "2026-12-30T09:00:00.000Z",
+ "lauf": "2026-12-30T11:36:37.117Z",
+ "letzteKerze": "2026-12-30T10:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
@@ -20,7 +20,7 @@
      "XRP"
     ],
     "attemptStart": "2026-12-29T07:00:00.000Z",
-    "lastBar": 1798621200000
+    "lastBar": 1798624800000
    },
    "pos": []
   },
@@ -28,7 +28,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.263404553266,
+    "balance": 4997.178258088367,
     "dayFloor": 4850,
     "dayId": 20817,
     "staticFloor": 4850,
@@ -41,7 +41,7 @@
      "LIGHTER"
     ],
     "attemptStart": "2026-12-25T11:00:00.000Z",
-    "lastBar": 1798621200000
+    "lastBar": 1798624800000
    },
    "pos": [
     {
@@ -66,16 +66,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 2.4030744721922264,
-     "fund": 0.3335209745419558,
-     "hh": 2.2297,
-     "age": 4,
-     "lastc": 2.1848,
+     "fund": 0.4186674394408237,
+     "hh": 2.2524,
+     "age": 5,
+     "lastc": 2.2453,
      "be": false,
      "ts": "2026-12-30T06:00:00.000Z",
      "status": "offen",
      "note": "Dump −15,1 % und Umkehrkerze, Volumenspitze. Coin ungetestet.",
-     "_adv": 2.1848,
-     "_fav": 2.2297
+     "_adv": 2.1822,
+     "_fav": 2.2524
     }
    ]
   },
@@ -94,7 +94,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798621200000
+    "lastBar": 1798624800000
    },
    "pos": []
   },
@@ -113,7 +113,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798621200000
+    "lastBar": 1798624800000
    },
    "pos": []
   },
@@ -132,7 +132,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798621200000
+    "lastBar": 1798624800000
    },
    "pos": []
   },
@@ -151,7 +151,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798621200000
+    "lastBar": 1798624800000
    },
    "pos": []
   },
@@ -170,7 +170,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798621200000
+    "lastBar": 1798624800000
    },
    "pos": []
   },
@@ -191,7 +191,7 @@
      "XRP"
     ],
     "attemptStart": "2026-12-28T21:00:00.000Z",
-    "lastBar": 1798621200000
+    "lastBar": 1798624800000
    },
    "pos": []
   },
@@ -212,7 +212,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798621200000
+    "lastBar": 1798624800000
    },
    "pos": []
   },
@@ -220,7 +220,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.62647817364,
+    "balance": 4997.555160933104,
     "dayFloor": 4850,
     "dayId": 20817,
     "staticFloor": 4850,
@@ -233,7 +233,7 @@
      "WIF"
     ],
     "attemptStart": "2026-12-23T01:00:00.000Z",
-    "lastBar": 1798621200000
+    "lastBar": 1798624800000
    },
    "pos": [
     {
@@ -258,16 +258,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 2.0870163532764847,
-     "fund": 0.2865054730832955,
+     "fund": 0.3578227136189705,
      "hh": 0.12345,
-     "age": 4,
-     "lastc": 0.1209,
+     "age": 5,
+     "lastc": 0.12112,
      "be": false,
      "ts": "2026-12-30T06:00:00.000Z",
      "status": "offen",
      "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet.",
-     "_adv": 0.12076,
-     "_fav": 0.12327
+     "_adv": 0.12035,
+     "_fav": 0.12121
     }
    ]
   }
@@ -5599,6 +5599,15 @@
    "setup": "G",
    "kurs": 2.3982,
    "stop": 2.328425187378526,
+   "top": false
+  },
+  {
+   "k": "1798624800000-LIGHTER-A12",
+   "zeit": "2026-12-30T11:00:00.000Z",
+   "coin": "LIGHTER",
+   "setup": "A12",
+   "kurs": 2.2453,
+   "stop": 2.1922586983096193,
    "top": false
   }
  ]
