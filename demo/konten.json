@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-30T19:44:26.971Z",
- "letzteKerze": "2026-12-30T18:00:00.000Z",
+ "lauf": "2026-12-30T20:36:56.177Z",
+ "letzteKerze": "2026-12-30T19:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4877.287103206847,
+    "balance": 4877.268192945766,
     "dayFloor": 4845.02200520501,
     "dayId": 20817,
     "staticFloor": 4850,
@@ -21,7 +21,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-29T07:00:00.000Z",
-    "lastBar": 1798653600000
+    "lastBar": 1798657200000
    },
    "pos": [
     {
@@ -46,16 +46,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 0.5626589924330899,
-     "fund": 0.05700546228404048,
-     "hh": 0.21658,
-     "age": 3,
-     "lastc": 0.21658,
+     "fund": 0.07591572336559307,
+     "hh": 0.21555,
+     "age": 4,
+     "lastc": 0.21755,
      "be": false,
      "ts": "2026-12-30T16:00:00.000Z",
      "status": "offen",
      "note": "Große rote Kerze, Schluss am Tief. Coin ungetestet.",
-     "_adv": 0.21826,
-     "_fav": 0.21658
+     "_adv": 0.21772,
+     "_fav": 0.21555
     }
    ]
   },
@@ -74,7 +74,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-30T16:00:00.000Z",
-    "lastBar": 1798653600000
+    "lastBar": 1798657200000
    },
    "pos": []
   },
@@ -93,7 +93,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798653600000
+    "lastBar": 1798657200000
    },
    "pos": []
   },
@@ -112,7 +112,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798653600000
+    "lastBar": 1798657200000
    },
    "pos": []
   },
@@ -131,7 +131,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798653600000
+    "lastBar": 1798657200000
    },
    "pos": []
   },
@@ -150,7 +150,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798653600000
+    "lastBar": 1798657200000
    },
    "pos": []
   },
@@ -169,7 +169,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798653600000
+    "lastBar": 1798657200000
    },
    "pos": []
   },
@@ -177,7 +177,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4877.23408197789,
+    "balance": 4877.2110388447645,
     "dayFloor": 4845.02200520501,
     "dayId": 20817,
     "staticFloor": 4850,
@@ -191,7 +191,7 @@
      "SUI"
     ],
     "attemptStart": "2026-12-28T21:00:00.000Z",
-    "lastBar": 1798653600000
+    "lastBar": 1798657200000
    },
    "pos": [
     {
@@ -216,14 +216,16 @@
      "rules": 6,
      "maxHold": 168,
      "feeOpen": 0.6726856836743892,
-     "fund": 0,
-     "hh": 0.54045,
-     "age": 0,
-     "lastc": 0.54045,
+     "fund": 0.02304313312529879,
+     "hh": 0.53218,
+     "age": 1,
+     "lastc": 0.53857,
      "be": false,
      "ts": "2026-12-30T19:00:00.000Z",
      "status": "offen",
-     "note": "Schluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet."
+     "note": "Schluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet.",
+     "_adv": 0.541,
+     "_fav": 0.53218
     }
    ]
   },
@@ -244,7 +246,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798653600000
+    "lastBar": 1798657200000
    },
    "pos": []
   },
@@ -263,7 +265,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-30T16:00:00.000Z",
-    "lastBar": 1798653600000
+    "lastBar": 1798657200000
    },
    "pos": []
   }
@@ -5691,6 +5693,42 @@
    "setup": "B",
    "kurs": 0.10648,
    "stop": 0.10792541786141574,
+   "top": false
+  },
+  {
+   "k": "1798657200000-APT-B",
+   "zeit": "2026-12-30T20:00:00.000Z",
+   "coin": "APT",
+   "setup": "B",
+   "kurs": 0.32,
+   "stop": 0.32574669337667894,
+   "top": true
+  },
+  {
+   "k": "1798657200000-SUI-B",
+   "zeit": "2026-12-30T20:00:00.000Z",
+   "coin": "SUI",
+   "setup": "B",
+   "kurs": 0.53857,
+   "stop": 0.5476420210487436,
+   "top": true
+  },
+  {
+   "k": "1798657200000-NEAR-G",
+   "zeit": "2026-12-30T20:00:00.000Z",
+   "coin": "NEAR",
+   "setup": "G",
+   "kurs": 2.5393,
+   "stop": 2.4561331352318163,
+   "top": false
+  },
+  {
+   "k": "1798657200000-STX-B",
+   "zeit": "2026-12-30T20:00:00.000Z",
+   "coin": "STX",
+   "setup": "B",
+   "kurs": 0.16868,
+   "stop": 0.17196289339017945,
    "top": false
   }
  ]
