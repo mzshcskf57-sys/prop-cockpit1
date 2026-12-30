@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-30T18:40:06.872Z",
- "letzteKerze": "2026-12-30T17:00:00.000Z",
+ "lauf": "2026-12-30T19:44:26.971Z",
+ "letzteKerze": "2026-12-30T18:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4877.305929151894,
+    "balance": 4877.287103206847,
     "dayFloor": 4845.02200520501,
     "dayId": 20817,
     "staticFloor": 4850,
@@ -21,7 +21,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-29T07:00:00.000Z",
-    "lastBar": 1798650000000
+    "lastBar": 1798653600000
    },
    "pos": [
     {
@@ -46,16 +46,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 0.5626589924330899,
-     "fund": 0.03817951723672878,
-     "hh": 0.218,
-     "age": 2,
-     "lastc": 0.21875,
+     "fund": 0.05700546228404048,
+     "hh": 0.21658,
+     "age": 3,
+     "lastc": 0.21658,
      "be": false,
      "ts": "2026-12-30T16:00:00.000Z",
      "status": "offen",
      "note": "Große rote Kerze, Schluss am Tief. Coin ungetestet.",
-     "_adv": 0.22069,
-     "_fav": 0.218
+     "_adv": 0.21826,
+     "_fav": 0.21658
     }
    ]
   },
@@ -74,7 +74,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-30T16:00:00.000Z",
-    "lastBar": 1798650000000
+    "lastBar": 1798653600000
    },
    "pos": []
   },
@@ -93,7 +93,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798650000000
+    "lastBar": 1798653600000
    },
    "pos": []
   },
@@ -112,7 +112,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798650000000
+    "lastBar": 1798653600000
    },
    "pos": []
   },
@@ -131,7 +131,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798650000000
+    "lastBar": 1798653600000
    },
    "pos": []
   },
@@ -150,7 +150,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798650000000
+    "lastBar": 1798653600000
    },
    "pos": []
   },
@@ -169,7 +169,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798650000000
+    "lastBar": 1798653600000
    },
    "pos": []
   },
@@ -177,7 +177,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4877.906767661564,
+    "balance": 4877.23408197789,
     "dayFloor": 4845.02200520501,
     "dayId": 20817,
     "staticFloor": 4850,
@@ -185,14 +185,47 @@
     "attempt": 12,
     "passes": 2,
     "fails": 9,
-    "trades": 1,
+    "trades": 2,
     "syms": [
-     "XRP"
+     "XRP",
+     "SUI"
     ],
     "attemptStart": "2026-12-28T21:00:00.000Z",
-    "lastBar": 1798650000000
+    "lastBar": 1798653600000
    },
-   "pos": []
+   "pos": [
+    {
+     "id": "k8-12-SUI-1798653600000",
+     "attempt": 12,
+     "sym": "SUI",
+     "side": -1,
+     "setup": "B",
+     "tested": false,
+     "entry": 0.54045,
+     "stop": 0.5492021765140315,
+     "stop0": 0.5492021765140315,
+     "s": 0.016194239086005154,
+     "qty": 3111.692495487044,
+     "notional": 1681.714209185973,
+     "feeSide": 0.0004,
+     "lev": 5,
+     "riskUsd": 27.906767661564118,
+     "tp": null,
+     "tpR": null,
+     "beAt": 0,
+     "rules": 6,
+     "maxHold": 168,
+     "feeOpen": 0.6726856836743892,
+     "fund": 0,
+     "hh": 0.54045,
+     "age": 0,
+     "lastc": 0.54045,
+     "be": false,
+     "ts": "2026-12-30T19:00:00.000Z",
+     "status": "offen",
+     "note": "Schluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet."
+    }
+   ]
   },
   "k9": {
    "acc": {
@@ -211,7 +244,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798650000000
+    "lastBar": 1798653600000
    },
    "pos": []
   },
@@ -230,7 +263,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-30T16:00:00.000Z",
-    "lastBar": 1798650000000
+    "lastBar": 1798653600000
    },
    "pos": []
   }
@@ -5622,6 +5655,42 @@
    "setup": "B",
    "kurs": 0.10805,
    "stop": 0.10946814734223362,
+   "top": false
+  },
+  {
+   "k": "1798653600000-SUI-B",
+   "zeit": "2026-12-30T19:00:00.000Z",
+   "coin": "SUI",
+   "setup": "B",
+   "kurs": 0.54045,
+   "stop": 0.5492021765140315,
+   "top": true
+  },
+  {
+   "k": "1798653600000-ONDO-B",
+   "zeit": "2026-12-30T19:00:00.000Z",
+   "coin": "ONDO",
+   "setup": "B",
+   "kurs": 0.14074,
+   "stop": 0.14423500953978374,
+   "top": false
+  },
+  {
+   "k": "1798653600000-MON-E",
+   "zeit": "2026-12-30T19:00:00.000Z",
+   "coin": "MON",
+   "setup": "E",
+   "kurs": 0.008908,
+   "stop": 0.00920090123909419,
+   "top": false
+  },
+  {
+   "k": "1798653600000-XLM-B",
+   "zeit": "2026-12-30T19:00:00.000Z",
+   "coin": "XLM",
+   "setup": "B",
+   "kurs": 0.10648,
+   "stop": 0.10792541786141574,
    "top": false
   }
  ]
