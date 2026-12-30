@@ -1,22 +1,23 @@
 # Demo-Konten
 
-Stand 30.12. 06:46 Uhr, letzte Kerze bis 30.12. 06:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 30.12. 07:53 Uhr, letzte Kerze bis 30.12. 07:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
-| Vollgas (Hauptkonto) | A15, C, G, E, B | 4 | 16 | 21 | 4.994 $ | XRP Short seit 29.12. 17:00 |
-| Schnell auf allen Coins | A15, C, alle Coins | 1 | 3 | 5 | 5.000 $ | – |
+| Vollgas (Hauptkonto) | A15, C, G, E, B | 4 | 16 | 21 | 4.878 $ | – |
+| Schnell auf allen Coins | A15, C, alle Coins | 1 | 3 | 5 | 4.998 $ | LIGHTER Long seit 30.12. 07:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 1 | 2 | 5.000 $ | – |
 | Schwung nur bei starkem BTC | A15, C | 0 | 1 | 2 | 5.000 $ | – |
 | Drei Positionen | A15, C | 0 | 1 | 2 | 5.000 $ | – |
 | Ohne Shorts | A15, C | 0 | 1 | 2 | 5.000 $ | – |
-| Schnell ohne Füller | A15, C, B | 2 | 9 | 12 | 4.994 $ | XRP Short seit 29.12. 17:00 |
+| Schnell ohne Füller | A15, C, B | 2 | 9 | 12 | 4.878 $ | – |
 | Ruhig 50 $ | A15, C | 0 | 0 | 1 | 4.950 $ | – |
-| Meme-Ausbruch | G, nur 12 Memecoins | 1 | 6 | 8 | 5.000 $ | – |
+| Meme-Ausbruch | G, nur 12 Memecoins | 1 | 6 | 8 | 4.998 $ | WIF Long seit 30.12. 07:00 |
 
 ## Letzte Meldungen des Hauptkontos
 
+- 30.12. 07:53: **Demo: XRP Short −122 $ geschlossen** Ausstieg 0,75796 · −1,05 R · Dauer 14 h · Bruch (B)
 - 29.12. 17:41: **Demo: XRP Short eröffnet · Bruch (B)** Einstieg 0,74936 · Stop 0,75796 (+1,1 %) · Ziel 0,71465
 - 29.12. 08:06: **Demo: Versuch 20 geplatzt · UNI Long −153 $** Ausstieg 4,7211 · −1,02 R · Dauer 3 h · Wochenhoch (G)
 - 29.12. 06:45: **Demo: UNI Long eröffnet · Wochenhoch (G)** Einstieg 4,8347 · Stop 4,7211 (−2,3 %) · Ziel 5,1832
@@ -28,13 +29,12 @@ Stand 30.12. 06:46 Uhr, letzte Kerze bis 30.12. 06:00 Uhr. Start aller Konten: 0
 - 25.12. 16:36: **Demo: AAVE Short eröffnet · Abriss (E)** Einstieg 94,608 · Stop 96,464 (+2,0 %) · Ziel 88,890
 - 25.12. 15:40: **Demo: Versuch 16 geplatzt · BTC Long −155 $** Ausstieg 49.665 · −1,03 R · Dauer 4 h · Wochenhoch (G)
 - 25.12. 11:39: **Demo: BTC Long eröffnet · Wochenhoch (G)** Einstieg 50.352 · Stop 49.665 (−1,4 %) · Ziel 52.495
-- 24.12. 20:38: **Demo: Versuch 15 geplatzt · INJ Long −154 $** Ausstieg 5,1647 · −1,03 R · Dauer 10 h · Wochenhoch (G)
 
 ## Korb-Konto: 10 Coins gleichzeitig
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 10 · nicht bestanden 35 · Versuch 46 · Equity 5.002 $ · offen: Long BTC, TAO, TRX, BNB, ETH, ASTER, BCH, XRP, LDO, SOL seit 28.12., 09:00
+Bestanden 10 · nicht bestanden 35 · Versuch 46 · Equity 5.146 $ · offen: Long BTC, TAO, TRX, BNB, ETH, ASTER, BCH, XRP, LDO, SOL seit 28.12., 09:00
 
 - Versuch 45: geplatzt (Long, 28.12., 08:00, Equity 4.850 $)
 - Versuch 44: geplatzt (Long, 28.12., 03:00, Equity 4.850 $)
