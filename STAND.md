@@ -1,11 +1,11 @@
 # Demo-Konten
 
-Stand 31.12. 01:38 Uhr, letzte Kerze bis 31.12. 01:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 31.12. 02:53 Uhr, letzte Kerze bis 31.12. 02:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
-| Vollgas (Hauptkonto) | A15, C, G, E, B | 4 | 16 | 21 | 4.877 $ | LDO Short seit 30.12. 17:00 |
-| Schnell auf allen Coins | A15, C, alle Coins | 2 | 3 | 6 | 5.000 $ | – |
+| Vollgas (Hauptkonto) | A15, C, G, E, B | 4 | 17 | 22 | 5.000 $ | – |
+| Schnell auf allen Coins | A15, C, alle Coins | 2 | 3 | 6 | 4.998 $ | ZEC Long seit 31.12. 02:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 1 | 2 | 5.000 $ | – |
 | Schwung nur bei starkem BTC | A15, C | 0 | 1 | 2 | 5.000 $ | – |
@@ -17,6 +17,7 @@ Stand 31.12. 01:38 Uhr, letzte Kerze bis 31.12. 01:00 Uhr. Start aller Konten: 0
 
 ## Letzte Meldungen des Hauptkontos
 
+- 31.12. 02:53: **Demo: Versuch 21 geplatzt · LDO Short −29 $** Ausstieg 0,22684 · −1,03 R · Dauer 9 h · Abriss (E)
 - 30.12. 17:39: **Demo: LDO Short eröffnet · Abriss (E)** Einstieg 0,22251 · Stop 0,22684 (+1,9 %) · Ziel 0,13192
 - 30.12. 07:53: **Demo: XRP Short −122 $ geschlossen** Ausstieg 0,75796 · −1,05 R · Dauer 14 h · Bruch (B)
 - 29.12. 17:41: **Demo: XRP Short eröffnet · Bruch (B)** Einstieg 0,74936 · Stop 0,75796 (+1,1 %) · Ziel 0,71465
@@ -28,13 +29,12 @@ Stand 31.12. 01:38 Uhr, letzte Kerze bis 31.12. 01:00 Uhr. Start aller Konten: 0
 - 27.12. 22:27: **Demo: ETH Short eröffnet · Abriss (E)** Einstieg 1.589,5 · Stop 1.607,0 (+1,1 %) · Ziel 1.534,3
 - 27.12. 19:31: **Demo: Versuch 17 geplatzt · AAVE Short −158 $** Ausstieg 96,464 · −1,05 R · Dauer 2,1 Tage · Abriss (E)
 - 25.12. 16:36: **Demo: AAVE Short eröffnet · Abriss (E)** Einstieg 94,608 · Stop 96,464 (+2,0 %) · Ziel 88,890
-- 25.12. 15:40: **Demo: Versuch 16 geplatzt · BTC Long −155 $** Ausstieg 49.665 · −1,03 R · Dauer 4 h · Wochenhoch (G)
 
 ## Korb-Konto: 10 Coins gleichzeitig
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 11 · nicht bestanden 36 · Versuch 48 · Equity 5.000 $ · flach
+Bestanden 11 · nicht bestanden 36 · Versuch 48 · Equity 4.992 $ · offen: Long UNI, BTC, LDO, AAVE, ETH, INJ, BCH, SOL, CRV, BNB seit 31.12., 02:00
 
 - Versuch 47: bestanden (Long, 31.12., 01:00, Equity 5.578 $)
 - Versuch 46: geplatzt (Long, 30.12., 19:00, Equity 4.850 $)

@@ -1,82 +1,79 @@
 {
  "v": 1,
- "lauf": "2026-12-31T00:38:22.999Z",
- "letzteKerze": "2026-12-30T23:00:00.000Z",
+ "lauf": "2026-12-31T01:53:49.105Z",
+ "letzteKerze": "2026-12-31T00:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4877.1913167150005,
-    "dayFloor": 4845.02200520501,
-    "dayId": 20817,
+    "balance": 5000,
+    "dayFloor": 4850,
+    "dayId": 20818,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 21,
+    "attempt": 22,
     "passes": 4,
-    "fails": 16,
-    "trades": 2,
-    "syms": [
-     "XRP",
-     "LDO"
-    ],
-    "attemptStart": "2026-12-29T07:00:00.000Z",
-    "lastBar": 1798671600000
+    "fails": 17,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-31T01:00:00.000Z",
+    "lastBar": 1798675200000
    },
-   "pos": [
-    {
-     "id": "21-LDO-1798642800000",
-     "attempt": 21,
-     "sym": "LDO",
-     "side": -1,
-     "setup": "E",
-     "tested": false,
-     "entry": 0.22251,
-     "stop": 0.22683541749215314,
-     "stop0": 0.22683541749215314,
-     "s": 0.019439204944286196,
-     "qty": 6321.727028370521,
-     "notional": 1406.6474810827247,
-     "feeSide": 0.0004,
-     "lev": 5,
-     "riskUsd": 27.906767661564118,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 7,
-     "maxHold": 168,
-     "feeOpen": 0.5626589924330899,
-     "fund": 0.15279195413155922,
-     "hh": 0.21555,
-     "age": 8,
-     "lastc": 0.22416,
-     "be": false,
-     "ts": "2026-12-30T16:00:00.000Z",
-     "status": "offen",
-     "note": "Große rote Kerze, Schluss am Tief. Coin ungetestet.",
-     "_adv": 0.22416,
-     "_fav": 0.22121
-    }
-   ]
+   "pos": []
   },
   "k2": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 5000,
+    "balance": 4998.1973309394625,
     "dayFloor": 4850,
-    "dayId": 20817,
+    "dayId": 20818,
     "staticFloor": 4850,
     "target": 5450,
     "attempt": 6,
     "passes": 2,
     "fails": 3,
-    "trades": 0,
-    "syms": [],
+    "trades": 1,
+    "syms": [
+     "ZEC"
+    ],
     "attemptStart": "2026-12-30T16:00:00.000Z",
-    "lastBar": 1798671600000
+    "lastBar": 1798675200000
    },
-   "pos": []
+   "pos": [
+    {
+     "id": "k2-6-ZEC-1798675200000",
+     "attempt": 6,
+     "sym": "ZEC",
+     "side": 1,
+     "setup": "C",
+     "tested": false,
+     "entry": 1004.5,
+     "stop": 971.4680426235685,
+     "stop0": 971.4680426235685,
+     "s": 0.03288397946882178,
+     "qty": 4.486483475702308,
+     "notional": 4506.6726513429685,
+     "feeSide": 0.0004,
+     "lev": 3,
+     "riskUsd": 150,
+     "tp": null,
+     "tpR": null,
+     "beAt": 0,
+     "rules": 7,
+     "maxHold": 168,
+     "feeOpen": 1.8026690605371876,
+     "fund": 0,
+     "hh": 1004.5,
+     "age": 0,
+     "lastc": 1004.5,
+     "be": false,
+     "ts": "2026-12-31T01:00:00.000Z",
+     "status": "offen",
+     "note": "4-h-RSI über 75, Schluss über 48-h-Hoch. Coin ungetestet."
+    }
+   ]
   },
   "k3": {
    "acc": {
@@ -93,7 +90,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798671600000
+    "lastBar": 1798675200000
    },
    "pos": []
   },
@@ -112,7 +109,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798671600000
+    "lastBar": 1798675200000
    },
    "pos": []
   },
@@ -131,7 +128,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798671600000
+    "lastBar": 1798675200000
    },
    "pos": []
   },
@@ -150,7 +147,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798671600000
+    "lastBar": 1798675200000
    },
    "pos": []
   },
@@ -169,7 +166,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798671600000
+    "lastBar": 1798675200000
    },
    "pos": []
   },
@@ -188,7 +185,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-30T23:00:00.000Z",
-    "lastBar": 1798671600000
+    "lastBar": 1798675200000
    },
    "pos": []
   },
@@ -209,7 +206,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798671600000
+    "lastBar": 1798675200000
    },
    "pos": []
   },
@@ -228,7 +225,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-30T16:00:00.000Z",
-    "lastBar": 1798671600000
+    "lastBar": 1798675200000
    },
    "pos": []
   }
@@ -497,6 +494,12 @@
    "titel": "Demo: LDO Short eröffnet · Abriss (E)",
    "text": "Einstieg 0,22251 · Stop 0,22684 (+1,9 %) · Ziel 0,13192\n6.322 Stück = 1.407 $ · Risiko 28 $ · Versuch 21 · seit 30.12. 17:00 Uhr\nGroße rote Kerze, Schluss am Tief. Coin ungetestet. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
    "zeit": "30.12. 17:39",
+   "mail": true
+  },
+  {
+   "titel": "Demo: Versuch 21 geplatzt · LDO Short −29 $",
+   "text": "Ausstieg 0,22684 · −1,03 R · Dauer 9 h · Abriss (E)\nKonto 4.849 $ nach 2 Trades in 42 h. Bilanz: 4 bestanden, 17 geplatzt. Der nächste Versuch läuft.",
+   "zeit": "31.12. 02:53",
    "mail": true
   }
  ],
@@ -5756,6 +5759,87 @@
    "kurs": 156.43,
    "stop": 152.09301185800103,
    "top": true
+  },
+  {
+   "k": "1798675200000-BTC-G",
+   "zeit": "2026-12-31T01:00:00.000Z",
+   "coin": "BTC",
+   "setup": "G",
+   "kurs": 51042,
+   "stop": 50283.30688827605,
+   "top": true
+  },
+  {
+   "k": "1798675200000-ETH-G",
+   "zeit": "2026-12-31T01:00:00.000Z",
+   "coin": "ETH",
+   "setup": "G",
+   "kurs": 1635.9,
+   "stop": 1609.284573384393,
+   "top": true
+  },
+  {
+   "k": "1798675200000-TAO-A12",
+   "zeit": "2026-12-31T01:00:00.000Z",
+   "coin": "TAO",
+   "setup": "A12",
+   "kurs": 158.8,
+   "stop": 154.57851101100096,
+   "top": true
+  },
+  {
+   "k": "1798675200000-UNI-G",
+   "zeit": "2026-12-31T01:00:00.000Z",
+   "coin": "UNI",
+   "setup": "G",
+   "kurs": 5.0052,
+   "stop": 4.888815615190753,
+   "top": true
+  },
+  {
+   "k": "1798675200000-PUMP-G",
+   "zeit": "2026-12-31T01:00:00.000Z",
+   "coin": "PUMP",
+   "setup": "G",
+   "kurs": 0.003646,
+   "stop": 0.003518868948938237,
+   "top": false
+  },
+  {
+   "k": "1798675200000-ZEC-C",
+   "zeit": "2026-12-31T01:00:00.000Z",
+   "coin": "ZEC",
+   "setup": "C",
+   "kurs": 1004.5,
+   "stop": 971.4680426235685,
+   "top": false
+  },
+  {
+   "k": "1798675200000-ZEC-G",
+   "zeit": "2026-12-31T01:00:00.000Z",
+   "coin": "ZEC",
+   "setup": "G",
+   "kurs": 1004.5,
+   "stop": 971.4680426235685,
+   "top": false
+  },
+  {
+   "k": "1798675200000-OP-G",
+   "zeit": "2026-12-31T01:00:00.000Z",
+   "coin": "OP",
+   "setup": "G",
+   "kurs": 0.06766,
+   "stop": 0.06605887633994774,
+   "top": false
+  },
+  {
+   "k": "1798675200000-POL-G",
+   "zeit": "2026-12-31T01:00:00.000Z",
+   "coin": "POL",
+   "setup": "G",
+   "kurs": 0.058587,
+   "stop": 0.05769735130658644,
+   "top": false
   }
  ]
 }
