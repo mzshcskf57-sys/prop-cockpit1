@@ -1,68 +1,32 @@
 {
  "v": 1,
- "lauf": "2026-12-31T14:46:01.683Z",
- "letzteKerze": "2026-12-31T13:00:00.000Z",
+ "lauf": "2026-12-31T15:41:43.187Z",
+ "letzteKerze": "2026-12-31T14:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4995.529600121583,
+    "balance": 5000,
     "dayFloor": 4850,
     "dayId": 20818,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 22,
+    "attempt": 23,
     "passes": 4,
-    "fails": 17,
-    "trades": 1,
-    "syms": [
-     "FIL"
-    ],
-    "attemptStart": "2026-12-31T01:00:00.000Z",
-    "lastBar": 1798722000000
+    "fails": 18,
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2026-12-31T15:00:00.000Z",
+    "lastBar": 1798725600000
    },
-   "pos": [
-    {
-     "id": "22-FIL-1798678800000",
-     "attempt": 22,
-     "sym": "FIL",
-     "side": 1,
-     "setup": "G",
-     "tested": false,
-     "entry": 0.45985,
-     "stop": 0.4513254761748825,
-     "stop0": 0.4513254761748825,
-     "s": 0.018537618408432054,
-     "qty": 17224.622276934868,
-     "notional": 7920.742554048498,
-     "feeSide": 0.0004,
-     "lev": 5,
-     "riskUsd": 150,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 7,
-     "maxHold": 168,
-     "feeOpen": 3.1682970216193995,
-     "fund": 1.3021028567971373,
-     "hh": 0.46132,
-     "age": 12,
-     "lastc": 0.45752,
-     "be": false,
-     "ts": "2026-12-31T02:00:00.000Z",
-     "status": "offen",
-     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet.",
-     "_adv": 0.45485,
-     "_fav": 0.45829
-    }
-   ]
+   "pos": []
   },
   "k2": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.365495963905,
+    "balance": 4997.301764905323,
     "dayFloor": 4850,
     "dayId": 20818,
     "staticFloor": 4850,
@@ -75,7 +39,7 @@
      "ZEC"
     ],
     "attemptStart": "2026-12-30T16:00:00.000Z",
-    "lastBar": 1798722000000
+    "lastBar": 1798725600000
    },
    "pos": [
     {
@@ -100,16 +64,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 1.8026690605371876,
-     "fund": 0.8318349755569238,
+     "fund": 0.8955660341397095,
      "hh": 1077,
-     "age": 13,
-     "lastc": 1064,
+     "age": 14,
+     "lastc": 1033.1,
      "be": false,
      "ts": "2026-12-31T01:00:00.000Z",
      "status": "offen",
      "note": "4-h-RSI über 75, Schluss über 48-h-Hoch. Coin ungetestet.",
-     "_adv": 1055.3,
-     "_fav": 1065.9
+     "_adv": 1016.8,
+     "_fav": 1068.6
     }
    ]
   },
@@ -128,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798722000000
+    "lastBar": 1798725600000
    },
    "pos": []
   },
@@ -147,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798722000000
+    "lastBar": 1798725600000
    },
    "pos": []
   },
@@ -166,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798722000000
+    "lastBar": 1798725600000
    },
    "pos": []
   },
@@ -185,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798722000000
+    "lastBar": 1798725600000
    },
    "pos": []
   },
@@ -204,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798722000000
+    "lastBar": 1798725600000
    },
    "pos": []
   },
@@ -223,7 +187,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-30T23:00:00.000Z",
-    "lastBar": 1798722000000
+    "lastBar": 1798725600000
    },
    "pos": []
   },
@@ -244,7 +208,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798722000000
+    "lastBar": 1798725600000
    },
    "pos": []
   },
@@ -263,7 +227,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-31T06:00:00.000Z",
-    "lastBar": 1798722000000
+    "lastBar": 1798725600000
    },
    "pos": []
   }
@@ -544,6 +508,12 @@
    "titel": "Demo: FIL Long eröffnet · Wochenhoch (G)",
    "text": "Einstieg 0,45985 · Stop 0,45133 (−1,9 %) · Ziel 0,48616\n17.225 Stück = 7.921 $ · Risiko 150 $ · Versuch 22 · seit 31.12. 03:00 Uhr\nSchluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet. So handelt die Regel ein 5k-Konto. Kein Anlagerat.",
    "zeit": "31.12. 03:44",
+   "mail": true
+  },
+  {
+   "titel": "Demo: Versuch 22 geplatzt · FIL Long −154 $",
+   "text": "Ausstieg 0,45133 · −1,03 R · Dauer 13 h · Wochenhoch (G)\nKonto 4.846 $ nach 1 Trade in 14 h. Bilanz: 4 bestanden, 18 geplatzt. Der nächste Versuch läuft.",
+   "zeit": "31.12. 16:41",
    "mail": true
   }
  ],
@@ -6027,6 +5997,69 @@
    "setup": "E",
    "kurs": 0.009,
    "stop": 0.009299393924699181,
+   "top": false
+  },
+  {
+   "k": "1798725600000-AVAX-E",
+   "zeit": "2026-12-31T15:00:00.000Z",
+   "coin": "AVAX",
+   "setup": "E",
+   "kurs": 5.6015,
+   "stop": 5.689463804060411,
+   "top": true
+  },
+  {
+   "k": "1798725600000-LTC-E",
+   "zeit": "2026-12-31T15:00:00.000Z",
+   "coin": "LTC",
+   "setup": "E",
+   "kurs": 41.076,
+   "stop": 41.662805952844636,
+   "top": true
+  },
+  {
+   "k": "1798725600000-TRUMP-E",
+   "zeit": "2026-12-31T15:00:00.000Z",
+   "coin": "TRUMP",
+   "setup": "E",
+   "kurs": 0.73878,
+   "stop": 0.7527145211786984,
+   "top": true
+  },
+  {
+   "k": "1798725600000-WLD-E",
+   "zeit": "2026-12-31T15:00:00.000Z",
+   "coin": "WLD",
+   "setup": "E",
+   "kurs": 0.2358,
+   "stop": 0.2428664940317644,
+   "top": false
+  },
+  {
+   "k": "1798725600000-MOODENG-E",
+   "zeit": "2026-12-31T15:00:00.000Z",
+   "coin": "MOODENG",
+   "setup": "E",
+   "kurs": 0.024158,
+   "stop": 0.02452310680413817,
+   "top": false
+  },
+  {
+   "k": "1798725600000-SOL-E",
+   "zeit": "2026-12-31T15:00:00.000Z",
+   "coin": "SOL",
+   "setup": "E",
+   "kurs": 61.565,
+   "stop": 62.65187310419749,
+   "top": true
+  },
+  {
+   "k": "1798725600000-ZRO-E",
+   "zeit": "2026-12-31T15:00:00.000Z",
+   "coin": "ZRO",
+   "setup": "E",
+   "kurs": 0.60052,
+   "stop": 0.6196080019578133,
    "top": false
   }
  ]
