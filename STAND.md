@@ -1,6 +1,6 @@
 # Demo-Konten
 
-Stand 31.12. 03:44 Uhr, letzte Kerze bis 31.12. 03:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 31.12. 04:44 Uhr, letzte Kerze bis 31.12. 04:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Stand 31.12. 03:44 Uhr, letzte Kerze bis 31.12. 03:00 Uhr. Start aller Konten: 0
 | Ohne Shorts | A15, C | 0 | 1 | 2 | 5.000 $ | – |
 | Schnell ohne Füller | A15, C, B | 2 | 10 | 13 | 5.000 $ | – |
 | Ruhig 50 $ | A15, C | 0 | 0 | 1 | 4.950 $ | – |
-| Meme-Ausbruch | G, nur 12 Memecoins | 1 | 7 | 9 | 5.000 $ | – |
+| Meme-Ausbruch | G, nur 12 Memecoins | 1 | 7 | 9 | 4.998 $ | PENGU Long seit 31.12. 04:00 |
 
 ## Letzte Meldungen des Hauptkontos
 
@@ -34,7 +34,7 @@ Stand 31.12. 03:44 Uhr, letzte Kerze bis 31.12. 03:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 11 · nicht bestanden 36 · Versuch 48 · Equity 4.888 $ · offen: Long UNI, BTC, LDO, AAVE, ETH, INJ, BCH, SOL, CRV, BNB seit 31.12., 02:00
+Bestanden 11 · nicht bestanden 36 · Versuch 48 · Equity 4.974 $ · offen: Long UNI, BTC, LDO, AAVE, ETH, INJ, BCH, SOL, CRV, BNB seit 31.12., 02:00
 
 - Versuch 47: bestanden (Long, 31.12., 01:00, Equity 5.578 $)
 - Versuch 46: geplatzt (Long, 30.12., 19:00, Equity 4.850 $)
