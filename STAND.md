@@ -1,22 +1,23 @@
 # Demo-Konten
 
-Stand 31.12. 16:41 Uhr, letzte Kerze bis 31.12. 16:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 31.12. 17:42 Uhr, letzte Kerze bis 31.12. 17:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
-| Vollgas (Hauptkonto) | A15, C, G, E, B | 4 | 18 | 23 | 5.000 $ | – |
+| Vollgas (Hauptkonto) | A15, C, G, E, B | 4 | 18 | 23 | 4.996 $ | BTC Short seit 31.12. 17:00 |
 | Schnell auf allen Coins | A15, C, alle Coins | 2 | 3 | 6 | 4.997 $ | ZEC Long seit 31.12. 02:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 1 | 2 | 5.000 $ | – |
 | Schwung nur bei starkem BTC | A15, C | 0 | 1 | 2 | 5.000 $ | – |
 | Drei Positionen | A15, C | 0 | 1 | 2 | 5.000 $ | – |
 | Ohne Shorts | A15, C | 0 | 1 | 2 | 5.000 $ | – |
-| Schnell ohne Füller | A15, C, B | 2 | 10 | 13 | 5.000 $ | – |
+| Schnell ohne Füller | A15, C, B | 2 | 10 | 13 | 4.998 $ | CRV Short seit 31.12. 17:00 |
 | Ruhig 50 $ | A15, C | 0 | 0 | 1 | 4.950 $ | – |
 | Meme-Ausbruch | G, nur 12 Memecoins | 1 | 8 | 10 | 5.000 $ | – |
 
 ## Letzte Meldungen des Hauptkontos
 
+- 31.12. 17:42: **Demo: BTC Short eröffnet · Abriss (E)** Einstieg 49.649 · Stop 50.411 (+1,5 %) · Ziel 47.283
 - 31.12. 16:41: **Demo: Versuch 22 geplatzt · FIL Long −154 $** Ausstieg 0,45133 · −1,03 R · Dauer 13 h · Wochenhoch (G)
 - 31.12. 03:44: **Demo: FIL Long eröffnet · Wochenhoch (G)** Einstieg 0,45985 · Stop 0,45133 (−1,9 %) · Ziel 0,48616
 - 31.12. 02:53: **Demo: Versuch 21 geplatzt · LDO Short −29 $** Ausstieg 0,22684 · −1,03 R · Dauer 9 h · Abriss (E)
@@ -28,13 +29,12 @@ Stand 31.12. 16:41 Uhr, letzte Kerze bis 31.12. 16:00 Uhr. Start aller Konten: 0
 - 28.12. 22:32: **Demo: Versuch 19 geplatzt · ARB Short −154 $** Ausstieg 0,097020 · −1,03 R · Dauer 9 h · Bruch (B)
 - 28.12. 13:47: **Demo: ARB Short eröffnet · Bruch (B)** Einstieg 0,095320 · Stop 0,097020 (+1,8 %) · Ziel 0,090068
 - 28.12. 09:30: **Demo: Versuch 18 BESTANDEN · ETH Short +445 $** Ausstieg 1.534,1 · +2,97 R · Dauer 11 h · Abriss (E)
-- 27.12. 22:27: **Demo: ETH Short eröffnet · Abriss (E)** Einstieg 1.589,5 · Stop 1.607,0 (+1,1 %) · Ziel 1.534,3
 
 ## Korb-Konto: 10 Coins gleichzeitig
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 11 · nicht bestanden 38 · Versuch 50 · Equity 5.000 $ · flach
+Bestanden 11 · nicht bestanden 38 · Versuch 50 · Equity 4.992 $ · offen: Long UNI, ETH, BTC, TRX, BNB, BCH, LDO, AAVE, FIL, SOL seit 31.12., 17:00
 
 - Versuch 49: geplatzt (Long, 31.12., 16:00, Equity 4.850 $)
 - Versuch 48: geplatzt (Long, 31.12., 10:00, Equity 4.850 $)
