@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2026-12-31T19:38:51.001Z",
- "letzteKerze": "2026-12-31T18:00:00.000Z",
+ "lauf": "2026-12-31T20:31:43.320Z",
+ "letzteKerze": "2026-12-31T19:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4995.802481211233,
+    "balance": 4995.672381133448,
     "dayFloor": 4850,
     "dayId": 20818,
     "staticFloor": 4850,
@@ -20,7 +20,7 @@
      "BTC"
     ],
     "attemptStart": "2026-12-31T15:00:00.000Z",
-    "lastBar": 1798740000000
+    "lastBar": 1798743600000
    },
    "pos": [
     {
@@ -45,16 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 3.8086636137386045,
-     "fund": 0.3888551750287075,
+     "fund": 0.5189552528135846,
      "hh": 48881,
-     "age": 3,
-     "lastc": 49132,
+     "age": 4,
+     "lastc": 49337,
      "be": false,
      "ts": "2026-12-31T16:00:00.000Z",
      "status": "offen",
      "note": "Große rote Kerze, Schluss am Tief.",
-     "_adv": 49241,
-     "_fav": 49056
+     "_adv": 49409,
+     "_fav": 49127
     }
    ]
   },
@@ -62,7 +62,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.049480966517,
+    "balance": 4996.985978157781,
     "dayFloor": 4850,
     "dayId": 20818,
     "staticFloor": 4850,
@@ -75,7 +75,7 @@
      "ZEC"
     ],
     "attemptStart": "2026-12-30T16:00:00.000Z",
-    "lastBar": 1798740000000
+    "lastBar": 1798743600000
    },
    "pos": [
     {
@@ -100,16 +100,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 1.8026690605371876,
-     "fund": 1.1478499729454017,
+     "fund": 1.2113527816813612,
      "hh": 1077,
-     "age": 18,
-     "lastc": 1028,
+     "age": 19,
+     "lastc": 1029.4,
      "be": false,
      "ts": "2026-12-31T01:00:00.000Z",
      "status": "offen",
      "note": "4-h-RSI über 75, Schluss über 48-h-Hoch. Coin ungetestet.",
-     "_adv": 1015,
-     "_fav": 1036.2
+     "_adv": 1022.6,
+     "_fav": 1036.4
     }
    ]
   },
@@ -128,7 +128,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798740000000
+    "lastBar": 1798743600000
    },
    "pos": []
   },
@@ -147,7 +147,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798740000000
+    "lastBar": 1798743600000
    },
    "pos": []
   },
@@ -166,7 +166,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798740000000
+    "lastBar": 1798743600000
    },
    "pos": []
   },
@@ -185,7 +185,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798740000000
+    "lastBar": 1798743600000
    },
    "pos": []
   },
@@ -204,7 +204,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798740000000
+    "lastBar": 1798743600000
    },
    "pos": []
   },
@@ -212,7 +212,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4997.262020540918,
+    "balance": 4997.176960454791,
     "dayFloor": 4850,
     "dayId": 20818,
     "staticFloor": 4850,
@@ -225,7 +225,7 @@
      "CRV"
     ],
     "attemptStart": "2026-12-30T23:00:00.000Z",
-    "lastBar": 1798740000000
+    "lastBar": 1798743600000
    },
    "pos": [
     {
@@ -250,16 +250,16 @@
      "rules": 6,
      "maxHold": 168,
      "feeOpen": 2.483718623026911,
-     "fund": 0.2542608360550279,
+     "fund": 0.33932092218223775,
      "hh": 0.1246,
-     "age": 3,
-     "lastc": 0.12517,
+     "age": 4,
+     "lastc": 0.12582,
      "be": false,
      "ts": "2026-12-31T16:00:00.000Z",
      "status": "offen",
      "note": "Schluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet.",
-     "_adv": 0.12613,
-     "_fav": 0.1246
+     "_adv": 0.12604,
+     "_fav": 0.1251
     }
    ]
   },
@@ -280,7 +280,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798740000000
+    "lastBar": 1798743600000
    },
    "pos": []
   },
@@ -299,7 +299,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-31T06:00:00.000Z",
-    "lastBar": 1798740000000
+    "lastBar": 1798743600000
    },
    "pos": []
   }
