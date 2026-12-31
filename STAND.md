@@ -1,11 +1,11 @@
 # Demo-Konten
 
-Stand 31.12. 12:40 Uhr, letzte Kerze bis 31.12. 12:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 31.12. 13:44 Uhr, letzte Kerze bis 31.12. 13:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
 | Vollgas (Hauptkonto) | A15, C, G, E, B | 4 | 17 | 22 | 4.996 $ | FIL Long seit 31.12. 03:00 |
-| Schnell auf allen Coins | A15, C, alle Coins | 2 | 3 | 6 | 4.998 $ | ZEC Long seit 31.12. 02:00 |
+| Schnell auf allen Coins | A15, C, alle Coins | 2 | 3 | 6 | 4.997 $ | ZEC Long seit 31.12. 02:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 1 | 2 | 5.000 $ | – |
 | Schwung nur bei starkem BTC | A15, C | 0 | 1 | 2 | 5.000 $ | – |
@@ -34,7 +34,7 @@ Stand 31.12. 12:40 Uhr, letzte Kerze bis 31.12. 12:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 11 · nicht bestanden 37 · Versuch 49 · Equity 4.962 $ · offen: Long UNI, BTC, ETH, BCH, AAVE, BNB, FIL, LDO, SOL, CRV seit 31.12., 11:00
+Bestanden 11 · nicht bestanden 37 · Versuch 49 · Equity 5.054 $ · offen: Long UNI, BTC, ETH, BCH, AAVE, BNB, FIL, LDO, SOL, CRV seit 31.12., 11:00
 
 - Versuch 48: geplatzt (Long, 31.12., 10:00, Equity 4.850 $)
 - Versuch 47: bestanden (Long, 31.12., 01:00, Equity 5.578 $)
