@@ -1,10 +1,10 @@
 # Demo-Konten
 
-Stand 01.01. 13:43 Uhr, letzte Kerze bis 01.01. 13:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 01.01. 14:51 Uhr, letzte Kerze bis 01.01. 14:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
-| Vollgas (Hauptkonto) | A15, C, G, E, B | 4 | 18 | 23 | 4.994 $ | BTC Short seit 31.12. 17:00 |
+| Vollgas (Hauptkonto) | A15, C, G, E, B | 4 | 18 | 23 | 4.993 $ | BTC Short seit 31.12. 17:00 |
 | Schnell auf allen Coins | A15, C, alle Coins | 2 | 3 | 6 | 4.996 $ | ZEC Long seit 31.12. 02:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 1 | 2 | 5.000 $ | – |
@@ -34,7 +34,7 @@ Stand 01.01. 13:43 Uhr, letzte Kerze bis 01.01. 13:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 11 · nicht bestanden 42 · Versuch 54 · Equity 4.988 $ · offen: Short ARB, TAO, XRP, HBAR, DOGE, APT, AVAX, CRV, ETC, SUI seit 01.01., 12:00
+Bestanden 11 · nicht bestanden 42 · Versuch 54 · Equity 4.984 $ · offen: Short ARB, TAO, XRP, HBAR, DOGE, APT, AVAX, CRV, ETC, SUI seit 01.01., 12:00
 
 - Versuch 53: geplatzt (Short, 01.01., 11:00, Equity 4.850 $)
 - Versuch 52: geplatzt (Long, 01.01., 03:00, Equity 4.850 $)
