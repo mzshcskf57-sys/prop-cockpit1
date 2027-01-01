@@ -1,17 +1,17 @@
 # Demo-Konten
 
-Stand 01.01. 04:48 Uhr, letzte Kerze bis 01.01. 04:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 01.01. 05:53 Uhr, letzte Kerze bis 01.01. 05:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
 | Vollgas (Hauptkonto) | A15, C, G, E, B | 4 | 18 | 23 | 4.995 $ | BTC Short seit 31.12. 17:00 |
-| Schnell auf allen Coins | A15, C, alle Coins | 2 | 3 | 6 | 4.997 $ | ZEC Long seit 31.12. 02:00 |
+| Schnell auf allen Coins | A15, C, alle Coins | 2 | 3 | 6 | 4.996 $ | ZEC Long seit 31.12. 02:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 1 | 2 | 5.000 $ | – |
 | Schwung nur bei starkem BTC | A15, C | 0 | 1 | 2 | 5.000 $ | – |
 | Drei Positionen | A15, C | 0 | 1 | 2 | 5.000 $ | – |
 | Ohne Shorts | A15, C | 0 | 1 | 2 | 5.000 $ | – |
-| Schnell ohne Füller | A15, C, B | 2 | 10 | 13 | 4.997 $ | CRV Short seit 31.12. 17:00 |
+| Schnell ohne Füller | A15, C, B | 2 | 10 | 13 | 4.996 $ | CRV Short seit 31.12. 17:00 |
 | Ruhig 50 $ | A15, C | 0 | 0 | 1 | 4.950 $ | – |
 | Meme-Ausbruch | G, nur 12 Memecoins | 1 | 8 | 10 | 5.000 $ | – |
 
@@ -34,7 +34,7 @@ Stand 01.01. 04:48 Uhr, letzte Kerze bis 01.01. 04:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 11 · nicht bestanden 41 · Versuch 53 · Equity 4.992 $ · offen: Short ARB, HBAR, APT, XRP, DOGE, AVAX, TAO, ETC, CRV, LINK seit 01.01., 04:00
+Bestanden 11 · nicht bestanden 41 · Versuch 53 · Equity 5.057 $ · offen: Short ARB, HBAR, APT, XRP, DOGE, AVAX, TAO, ETC, CRV, LINK seit 01.01., 04:00
 
 - Versuch 52: geplatzt (Long, 01.01., 03:00, Equity 4.850 $)
 - Versuch 51: geplatzt (Short, 31.12., 23:00, Equity 4.850 $)
