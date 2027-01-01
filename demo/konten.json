@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2027-01-01T20:31:06.949Z",
- "letzteKerze": "2027-01-01T19:00:00.000Z",
+ "lauf": "2027-01-01T21:28:37.130Z",
+ "letzteKerze": "2027-01-01T20:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4992.553359859262,
+    "balance": 4992.42459145019,
     "dayFloor": 4845.17062066753,
     "dayId": 20819,
     "staticFloor": 4850,
@@ -20,7 +20,7 @@
      "BTC"
     ],
     "attemptStart": "2026-12-31T15:00:00.000Z",
-    "lastBar": 1798830000000
+    "lastBar": 1798833600000
    },
    "pos": [
     {
@@ -45,16 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 3.8086636137386045,
-     "fund": 3.637976526997654,
+     "fund": 3.766744936069773,
      "hh": 48631,
-     "age": 28,
-     "lastc": 49081,
+     "age": 29,
+     "lastc": 48832,
      "be": false,
      "ts": "2026-12-31T16:00:00.000Z",
      "status": "offen",
      "note": "Große rote Kerze, Schluss am Tief.",
-     "_adv": 49144,
-     "_fav": 48926
+     "_adv": 49123,
+     "_fav": 48681
     }
    ]
   },
@@ -62,7 +62,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4995.475199207443,
+    "balance": 4995.412115884912,
     "dayFloor": 4846.771174728146,
     "dayId": 20819,
     "staticFloor": 4850,
@@ -75,7 +75,7 @@
      "ZEC"
     ],
     "attemptStart": "2026-12-30T16:00:00.000Z",
-    "lastBar": 1798830000000
+    "lastBar": 1798833600000
    },
    "pos": [
     {
@@ -100,16 +100,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 1.8026690605371876,
-     "fund": 2.722131732018749,
+     "fund": 2.78521505454973,
      "hh": 1077,
-     "age": 43,
-     "lastc": 1029.5,
+     "age": 44,
+     "lastc": 1022.6,
      "be": false,
      "ts": "2026-12-31T01:00:00.000Z",
      "status": "offen",
      "note": "4-h-RSI über 75, Schluss über 48-h-Hoch. Coin ungetestet.",
-     "_adv": 1015.1,
-     "_fav": 1035.4
+     "_adv": 1017.4,
+     "_fav": 1034
     }
    ]
   },
@@ -128,7 +128,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798830000000
+    "lastBar": 1798833600000
    },
    "pos": []
   },
@@ -147,7 +147,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798830000000
+    "lastBar": 1798833600000
    },
    "pos": []
   },
@@ -166,7 +166,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798830000000
+    "lastBar": 1798833600000
    },
    "pos": []
   },
@@ -185,7 +185,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798830000000
+    "lastBar": 1798833600000
    },
    "pos": []
   },
@@ -204,7 +204,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798830000000
+    "lastBar": 1798833600000
    },
    "pos": []
   },
@@ -223,7 +223,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2027-01-01T11:00:00.000Z",
-    "lastBar": 1798830000000
+    "lastBar": 1798833600000
    },
    "pos": []
   },
@@ -244,7 +244,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798830000000
+    "lastBar": 1798833600000
    },
    "pos": []
   },
@@ -252,7 +252,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4998.073470448308,
+    "balance": 4998.020054112324,
     "dayFloor": 4850,
     "dayId": 20819,
     "staticFloor": 4850,
@@ -265,7 +265,7 @@
      "FARTCOIN"
     ],
     "attemptStart": "2026-12-31T06:00:00.000Z",
-    "lastBar": 1798830000000
+    "lastBar": 1798833600000
    },
    "pos": [
     {
@@ -290,16 +290,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 1.6020370147598781,
-     "fund": 0.3244925369309778,
+     "fund": 0.3779088729151943,
      "hh": 0.07432,
-     "age": 6,
-     "lastc": 0.07128,
+     "age": 7,
+     "lastc": 0.07074,
      "be": false,
      "ts": "2027-01-01T14:00:00.000Z",
      "status": "offen",
      "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet.",
-     "_adv": 0.07025,
-     "_fav": 0.0721
+     "_adv": 0.07053,
+     "_fav": 0.07215
     }
    ]
   }
