@@ -1,6 +1,6 @@
 # Demo-Konten
 
-Stand 01.01. 14:51 Uhr, letzte Kerze bis 01.01. 14:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 01.01. 15:44 Uhr, letzte Kerze bis 01.01. 15:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Stand 01.01. 14:51 Uhr, letzte Kerze bis 01.01. 14:00 Uhr. Start aller Konten: 0
 | Ohne Shorts | A15, C | 0 | 1 | 2 | 5.000 $ | – |
 | Schnell ohne Füller | A15, C, B | 2 | 11 | 14 | 5.000 $ | – |
 | Ruhig 50 $ | A15, C | 0 | 0 | 1 | 4.950 $ | – |
-| Meme-Ausbruch | G, nur 12 Memecoins | 1 | 8 | 10 | 5.000 $ | – |
+| Meme-Ausbruch | G, nur 12 Memecoins | 1 | 8 | 10 | 4.998 $ | FARTCOIN Long seit 01.01. 15:00 |
 
 ## Letzte Meldungen des Hauptkontos
 
@@ -34,10 +34,10 @@ Stand 01.01. 14:51 Uhr, letzte Kerze bis 01.01. 14:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 11 · nicht bestanden 42 · Versuch 54 · Equity 4.984 $ · offen: Short ARB, TAO, XRP, HBAR, DOGE, APT, AVAX, CRV, ETC, SUI seit 01.01., 12:00
+Bestanden 11 · nicht bestanden 43 · Versuch 55 · Equity 5.000 $ · flach
 
+- Versuch 54: geplatzt (Short, 01.01., 15:00, Equity 4.850 $)
 - Versuch 53: geplatzt (Short, 01.01., 11:00, Equity 4.850 $)
 - Versuch 52: geplatzt (Long, 01.01., 03:00, Equity 4.850 $)
 - Versuch 51: geplatzt (Short, 31.12., 23:00, Equity 4.850 $)
 - Versuch 50: geplatzt (Long, 31.12., 18:00, Equity 4.850 $)
-- Versuch 49: geplatzt (Long, 31.12., 16:00, Equity 4.850 $)

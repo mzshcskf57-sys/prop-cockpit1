@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2027-01-01T13:51:36.039Z",
- "letzteKerze": "2027-01-01T12:00:00.000Z",
+ "lauf": "2027-01-01T14:44:30.204Z",
+ "letzteKerze": "2027-01-01T13:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4993.4602842659415,
+    "balance": 4993.329717444865,
     "dayFloor": 4845.17062066753,
     "dayId": 20819,
     "staticFloor": 4850,
@@ -20,7 +20,7 @@
      "BTC"
     ],
     "attemptStart": "2026-12-31T15:00:00.000Z",
-    "lastBar": 1798804800000
+    "lastBar": 1798808400000
    },
    "pos": [
     {
@@ -45,16 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 3.8086636137386045,
-     "fund": 2.731052120318702,
+     "fund": 2.8616189413949815,
      "hh": 48881,
-     "age": 21,
-     "lastc": 49360,
+     "age": 22,
+     "lastc": 49514,
      "be": false,
      "ts": "2026-12-31T16:00:00.000Z",
      "status": "offen",
      "note": "Große rote Kerze, Schluss am Tief.",
-     "_adv": 49511,
-     "_fav": 49250
+     "_adv": 49582,
+     "_fav": 49359
     }
    ]
   },
@@ -62,7 +62,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4995.919527632238,
+    "balance": 4995.856142032882,
     "dayFloor": 4846.771174728146,
     "dayId": 20819,
     "staticFloor": 4850,
@@ -75,7 +75,7 @@
      "ZEC"
     ],
     "attemptStart": "2026-12-30T16:00:00.000Z",
-    "lastBar": 1798804800000
+    "lastBar": 1798808400000
    },
    "pos": [
     {
@@ -100,16 +100,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 1.8026690605371876,
-     "fund": 2.277803307225184,
+     "fund": 2.341188906580341,
      "hh": 1077,
-     "age": 36,
-     "lastc": 1023,
+     "age": 37,
+     "lastc": 1027.5,
      "be": false,
      "ts": "2026-12-31T01:00:00.000Z",
      "status": "offen",
      "note": "4-h-RSI über 75, Schluss über 48-h-Hoch. Coin ungetestet.",
      "_adv": 1021.3,
-     "_fav": 1030.7
+     "_fav": 1028.1
     }
    ]
   },
@@ -128,7 +128,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798804800000
+    "lastBar": 1798808400000
    },
    "pos": []
   },
@@ -147,7 +147,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798804800000
+    "lastBar": 1798808400000
    },
    "pos": []
   },
@@ -166,7 +166,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798804800000
+    "lastBar": 1798808400000
    },
    "pos": []
   },
@@ -185,7 +185,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798804800000
+    "lastBar": 1798808400000
    },
    "pos": []
   },
@@ -204,7 +204,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798804800000
+    "lastBar": 1798808400000
    },
    "pos": []
   },
@@ -223,7 +223,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2027-01-01T11:00:00.000Z",
-    "lastBar": 1798804800000
+    "lastBar": 1798808400000
    },
    "pos": []
   },
@@ -244,7 +244,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798804800000
+    "lastBar": 1798808400000
    },
    "pos": []
   },
@@ -252,7 +252,7 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 5000,
+    "balance": 4998.39796298524,
     "dayFloor": 4850,
     "dayId": 20819,
     "staticFloor": 4850,
@@ -260,12 +260,46 @@
     "attempt": 10,
     "passes": 1,
     "fails": 8,
-    "trades": 0,
-    "syms": [],
+    "trades": 1,
+    "syms": [
+     "FARTCOIN"
+    ],
     "attemptStart": "2026-12-31T06:00:00.000Z",
-    "lastBar": 1798804800000
+    "lastBar": 1798808400000
    },
-   "pos": []
+   "pos": [
+    {
+     "id": "k10-10-FARTCOIN-1798808400000",
+     "attempt": 10,
+     "sym": "FARTCOIN",
+     "side": 1,
+     "setup": "G",
+     "tested": false,
+     "entry": 0.07293,
+     "stop": 0.07022777443572095,
+     "stop0": 0.07022777443572095,
+     "s": 0.03705231817193258,
+     "qty": 54916.94140819547,
+     "notional": 4005.092536899695,
+     "feeSide": 0.0004,
+     "lev": 2,
+     "riskUsd": 150,
+     "tp": null,
+     "tpR": null,
+     "beAt": 0,
+     "rules": 7,
+     "maxHold": 168,
+     "feeOpen": 1.6020370147598781,
+     "fund": 0,
+     "hh": 0.07293,
+     "age": 0,
+     "lastc": 0.07293,
+     "be": false,
+     "ts": "2027-01-01T14:00:00.000Z",
+     "status": "offen",
+     "note": "Schluss über 7-Tage-Hoch mit doppeltem Volumen. Coin ungetestet."
+    }
+   ]
   }
  },
  "queue": [],
@@ -6471,6 +6505,33 @@
    "setup": "E",
    "kurs": 0.01071,
    "stop": 0.010843068515623298,
+   "top": false
+  },
+  {
+   "k": "1798808400000-HYPE-G",
+   "zeit": "2027-01-01T14:00:00.000Z",
+   "coin": "HYPE",
+   "setup": "G",
+   "kurs": 72.476,
+   "stop": 71.39005425555229,
+   "top": false
+  },
+  {
+   "k": "1798808400000-FARTCOIN-G",
+   "zeit": "2027-01-01T14:00:00.000Z",
+   "coin": "FARTCOIN",
+   "setup": "G",
+   "kurs": 0.07293,
+   "stop": 0.07022777443572095,
+   "top": false
+  },
+  {
+   "k": "1798808400000-KAITO-E",
+   "zeit": "2027-01-01T14:00:00.000Z",
+   "coin": "KAITO",
+   "setup": "E",
+   "kurs": 0.10936,
+   "stop": 0.11122229748329537,
    "top": false
   }
  ]
