@@ -1,137 +1,137 @@
 {
  "BTC": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 42359,
-  "monate_ohne_datei": 1
+  "monate_ohne_datei": 2
  },
  "ETH": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 42359,
-  "monate_ohne_datei": 1
+  "monate_ohne_datei": 2
  },
  "AAVE": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 43079,
-  "monate_ohne_datei": 0
+  "monate_ohne_datei": 1
  },
  "ADA": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 43079,
-  "monate_ohne_datei": 0
+  "monate_ohne_datei": 1
  },
  "APT": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 36094,
-  "monate_ohne_datei": 9
+  "monate_ohne_datei": 10
  },
  "ARB": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 32360,
-  "monate_ohne_datei": 14
+  "monate_ohne_datei": 15
  },
  "ASTER": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 9372,
-  "monate_ohne_datei": 46
+  "monate_ohne_datei": 47
  },
  "AVAX": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 42359,
-  "monate_ohne_datei": 1
+  "monate_ohne_datei": 2
  },
  "BCH": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 42359,
-  "monate_ohne_datei": 1
+  "monate_ohne_datei": 2
  },
  "CRV": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 43079,
-  "monate_ohne_datei": 0
+  "monate_ohne_datei": 1
  },
  "DOGE": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 42359,
-  "monate_ohne_datei": 1
+  "monate_ohne_datei": 2
  },
  "DOT": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 43079,
-  "monate_ohne_datei": 0
+  "monate_ohne_datei": 1
  },
  "ETC": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 43079,
-  "monate_ohne_datei": 0
+  "monate_ohne_datei": 1
  },
  "FIL": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 43079,
-  "monate_ohne_datei": 0
+  "monate_ohne_datei": 1
  },
  "HBAR": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 43079,
-  "monate_ohne_datei": 0
+  "monate_ohne_datei": 1
  },
  "INJ": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 42359,
-  "monate_ohne_datei": 1
+  "monate_ohne_datei": 2
  },
  "LDO": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 39996,
-  "monate_ohne_datei": 4
+  "monate_ohne_datei": 5
  },
  "LINK": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 43079,
-  "monate_ohne_datei": 0
- },
- "LTC": {
-  "bis": "2026-11",
-  "kerzen": 42359,
   "monate_ohne_datei": 1
  },
+ "LTC": {
+  "bis": "2026-12",
+  "kerzen": 42359,
+  "monate_ohne_datei": 2
+ },
  "SUI": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 31380,
-  "monate_ohne_datei": 16
+  "monate_ohne_datei": 17
  },
  "TAO": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 23124,
-  "monate_ohne_datei": 27
+  "monate_ohne_datei": 28
  },
  "TRUMP": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 15616,
-  "monate_ohne_datei": 37
+  "monate_ohne_datei": 38
  },
  "TRX": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 43079,
-  "monate_ohne_datei": 0
+  "monate_ohne_datei": 1
  },
  "UNI": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 43079,
-  "monate_ohne_datei": 0
+  "monate_ohne_datei": 1
  },
  "BNB": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 43079,
-  "monate_ohne_datei": 0
+  "monate_ohne_datei": 1
  },
  "SOL": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 43079,
-  "monate_ohne_datei": 0
+  "monate_ohne_datei": 1
  },
  "XRP": {
-  "bis": "2026-11",
+  "bis": "2026-12",
   "kerzen": 43079,
-  "monate_ohne_datei": 0
+  "monate_ohne_datei": 1
  }
 }
