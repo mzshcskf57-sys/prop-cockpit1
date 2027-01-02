@@ -1,13 +1,13 @@
 {
  "v": 1,
- "lauf": "2027-01-02T15:26:56.958Z",
- "letzteKerze": "2027-01-02T14:00:00.000Z",
+ "lauf": "2027-01-02T16:29:34.778Z",
+ "letzteKerze": "2027-01-02T15:00:00.000Z",
  "konten": {
   "k1": {
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4995.512364193701,
+    "balance": 4995.4081395932435,
     "dayFloor": 4850,
     "dayId": 20820,
     "staticFloor": 4850,
@@ -20,7 +20,7 @@
      "ETC"
     ],
     "attemptStart": "2027-01-01T23:00:00.000Z",
-    "lastBar": 1798898400000
+    "lastBar": 1798902000000
    },
    "pos": [
     {
@@ -45,16 +45,16 @@
      "rules": 7,
      "maxHold": 168,
      "feeOpen": 3.0271390533058202,
-     "fund": 1.4604967529932165,
-     "hh": 4.4033,
-     "age": 14,
-     "lastc": 4.4363,
+     "fund": 1.5647213534505244,
+     "hh": 4.3578,
+     "age": 15,
+     "lastc": 4.4392,
      "be": false,
      "ts": "2027-01-02T01:00:00.000Z",
      "status": "offen",
      "note": "Große rote Kerze, Schluss am Tief. Coin ungetestet.",
-     "_adv": 4.459,
-     "_fav": 4.4121
+     "_adv": 4.4474,
+     "_fav": 4.3578
     }
    ]
   },
@@ -73,7 +73,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2027-01-02T02:00:00.000Z",
-    "lastBar": 1798898400000
+    "lastBar": 1798902000000
    },
    "pos": []
   },
@@ -92,7 +92,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798898400000
+    "lastBar": 1798902000000
    },
    "pos": []
   },
@@ -111,7 +111,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798898400000
+    "lastBar": 1798902000000
    },
    "pos": []
   },
@@ -130,7 +130,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798898400000
+    "lastBar": 1798902000000
    },
    "pos": []
   },
@@ -149,7 +149,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798898400000
+    "lastBar": 1798902000000
    },
    "pos": []
   },
@@ -168,7 +168,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2026-12-19T13:00:00.000Z",
-    "lastBar": 1798898400000
+    "lastBar": 1798902000000
    },
    "pos": []
   },
@@ -176,56 +176,20 @@
    "acc": {
     "proto": 2,
     "start": 5000,
-    "balance": 4995.343003382836,
-    "dayFloor": 4846.822172903852,
+    "balance": 5000,
+    "dayFloor": 4850,
     "dayId": 20820,
     "staticFloor": 4850,
     "target": 5450,
-    "attempt": 14,
-    "passes": 2,
+    "attempt": 15,
+    "passes": 3,
     "fails": 11,
-    "trades": 1,
-    "syms": [
-     "APT"
-    ],
-    "attemptStart": "2027-01-01T11:00:00.000Z",
-    "lastBar": 1798898400000
+    "trades": 0,
+    "syms": [],
+    "attemptStart": "2027-01-02T16:00:00.000Z",
+    "lastBar": 1798902000000
    },
-   "pos": [
-    {
-     "id": "k8-14-APT-1798837200000",
-     "attempt": 14,
-     "sym": "APT",
-     "side": -1,
-     "setup": "B",
-     "tested": false,
-     "entry": 0.3134,
-     "stop": 0.3195955808165578,
-     "stop0": 0.3195955808165578,
-     "s": 0.019768924111543712,
-     "qty": 23730.644591240714,
-     "notional": 7437.18401489484,
-     "feeSide": 0.0004,
-     "lev": 5,
-     "riskUsd": 150,
-     "tp": null,
-     "tpR": null,
-     "beAt": 0,
-     "rules": 6,
-     "maxHold": 168,
-     "feeOpen": 2.9748736059579364,
-     "fund": 1.6821230112055068,
-     "hh": 0.297,
-     "age": 17,
-     "lastc": 0.2998,
-     "be": false,
-     "ts": "2027-01-01T22:00:00.000Z",
-     "status": "offen",
-     "note": "Schluss unter 48-h-Tief im Abwärtstrend. Coin ungetestet.",
-     "_adv": 0.3023,
-     "_fav": 0.297
-    }
-   ]
+   "pos": []
   },
   "k9": {
    "acc": {
@@ -244,7 +208,7 @@
      "LDO"
     ],
     "attemptStart": "2026-12-08T01:00:00.000Z",
-    "lastBar": 1798898400000
+    "lastBar": 1798902000000
    },
    "pos": []
   },
@@ -263,7 +227,7 @@
     "trades": 0,
     "syms": [],
     "attemptStart": "2027-01-01T22:00:00.000Z",
-    "lastBar": 1798898400000
+    "lastBar": 1798902000000
    },
    "pos": []
   }
@@ -7338,6 +7302,69 @@
    "setup": "B",
    "kurs": 0.10146,
    "stop": 0.10264291950053049,
+   "top": false
+  },
+  {
+   "k": "1798902000000-AAVE-B",
+   "zeit": "2027-01-02T16:00:00.000Z",
+   "coin": "AAVE",
+   "setup": "B",
+   "kurs": 89.109,
+   "stop": 90.78626187875888,
+   "top": true
+  },
+  {
+   "k": "1798902000000-TRUMP-B",
+   "zeit": "2027-01-02T16:00:00.000Z",
+   "coin": "TRUMP",
+   "setup": "B",
+   "kurs": 0.67433,
+   "stop": 0.6879216453072142,
+   "top": true
+  },
+  {
+   "k": "1798902000000-ENA-A12",
+   "zeit": "2027-01-02T16:00:00.000Z",
+   "coin": "ENA",
+   "setup": "A12",
+   "kurs": 0.11334,
+   "stop": 0.11105618476760248,
+   "top": false
+  },
+  {
+   "k": "1798902000000-ONDO-B",
+   "zeit": "2027-01-02T16:00:00.000Z",
+   "coin": "ONDO",
+   "setup": "B",
+   "kurs": 0.12529,
+   "stop": 0.12821498881811222,
+   "top": false
+  },
+  {
+   "k": "1798902000000-ICP-B",
+   "zeit": "2027-01-02T16:00:00.000Z",
+   "coin": "ICP",
+   "setup": "B",
+   "kurs": 1.2969,
+   "stop": 1.3221017854643715,
+   "top": false
+  },
+  {
+   "k": "1798902000000-KAITO-B",
+   "zeit": "2027-01-02T16:00:00.000Z",
+   "coin": "KAITO",
+   "setup": "B",
+   "kurs": 0.097217,
+   "stop": 0.09918737936391891,
+   "top": false
+  },
+  {
+   "k": "1798902000000-POL-B",
+   "zeit": "2027-01-02T16:00:00.000Z",
+   "coin": "POL",
+   "setup": "B",
+   "kurs": 0.051012,
+   "stop": 0.051741829860928595,
    "top": false
   }
  ]
