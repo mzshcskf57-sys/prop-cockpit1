@@ -1,11 +1,11 @@
 # Demo-Konten
 
-Stand 02.01. 18:26 Uhr, letzte Kerze bis 02.01. 18:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
+Stand 02.01. 19:32 Uhr, letzte Kerze bis 02.01. 19:00 Uhr. Start aller Konten: 08.12.2026, 02:00 Uhr. Jedes Konto: 5.000 $, Ziel 5.450 $, Grenze 4.850 $.
 
 | Konto | Regel | Bestanden | Geplatzt | Versuch | Stand | Offen |
 |---|---|---|---|---|---|---|
 | Vollgas (Hauptkonto) | A15, C, G, E, B | 5 | 18 | 24 | 4.995 $ | ETC Short seit 02.01. 02:00 |
-| Schnell auf allen Coins | A15, C, alle Coins | 2 | 4 | 7 | 5.000 $ | – |
+| Schnell auf allen Coins | A15, C, alle Coins | 2 | 4 | 7 | 4.998 $ | POPCAT Long seit 02.01. 19:00 |
 | Nur Bounce | A15 | 0 | 0 | 1 | 5.000 $ | – |
 | Nur Schwung | C | 0 | 1 | 2 | 5.000 $ | – |
 | Schwung nur bei starkem BTC | A15, C | 0 | 1 | 2 | 5.000 $ | – |
@@ -34,7 +34,7 @@ Stand 02.01. 18:26 Uhr, letzte Kerze bis 02.01. 18:00 Uhr. Start aller Konten: 0
 
 Seit 11.12., 08:00 Uhr. Regel: BTC 7 Tage hoch -> Long auf die 10 stärksten Coins, sonst Short auf die 10 schwächsten, je 2.000 $ Volumen, halten bis Ziel oder Grenze.
 
-Bestanden 13 · nicht bestanden 44 · Versuch 58 · Equity 5.000 $ · flach
+Bestanden 13 · nicht bestanden 44 · Versuch 58 · Equity 4.992 $ · offen: Short TAO, ARB, INJ, APT, CRV, HBAR, DOGE, XRP, LINK, SUI seit 02.01., 19:00
 
 - Versuch 57: bestanden (Short, 02.01., 18:00, Equity 5.503 $)
 - Versuch 56: bestanden (Short, 01.01., 23:00, Equity 5.680 $)
